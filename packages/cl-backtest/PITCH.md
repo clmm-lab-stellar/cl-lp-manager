@@ -61,4 +61,4 @@ Concentrated liquidity (CL) arrived on Stellar through two venues, Sushi Stellar
 
 ## What launch needs
 
-Static hosting for `web/dist` (no server). An npm package for the backtester (`@sik/cl-lp-manager`, currently private). Crates for the contracts stay unpublished until audited. Then an external audit and an audit scope document before any mainnet discussion. Details: `DEPLOY.md`.
+Static hosting for `web/dist` (no server). An npm package for the backtester (`@sik/cl-backtest`, currently private). Crates for the contracts stay unpublished until audited. Then an external audit and an audit scope document before any mainnet discussion. Details: `DEPLOY.md`.

@@ -1,5 +1,7 @@
 # lending-risk-lab
 
+> Since 2026-12-08 this is a package of [cl-lp-manager](../../README.md). Tests today: 32, run by the root `bash scripts/check.sh` (also in CI on every push). The status table below is from 2026-11-08 unless a row says otherwise.
+
 A **read-only oracle-manipulability scanner** for mainnet Blend (v1 / v2 / v2.1) and Blend-fork
 lending pools on Stellar. For every pool it enumerates the reserves, reads the oracle configuration
 behind each one, measures the liquidity behind that feed on the **SDEX order book, classic AMM pools
@@ -15,7 +17,7 @@ It **never signs or submits a transaction** and never runs a manipulation. Mainn
 read-only (RPC simulation + `getLedgerEntries`, Horizon order-book and liquidity-pool GETs, the
 Aquarius public pool list for discovery).
 
-Ticket prefix: `LRL`. Package: `@sik/lending-risk-lab` (private). TypeScript, Node ≥ 22.18.
+Ticket prefix: `LRL`. Package: `@sik/lending-risk` (private; was `@sik/lending-risk-lab`). TypeScript, Node ≥ 22.18.
 MVP docs: [`MVP-PLAN.md`](MVP-PLAN.md), [`DEMO.md`](DEMO.md), [`PITCH.md`](PITCH.md), [`DEPLOY.md`](DEPLOY.md).
 
 ## Status (2026-11-08)

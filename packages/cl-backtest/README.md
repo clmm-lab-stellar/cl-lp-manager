@@ -1,5 +1,7 @@
 # cl-lp-manager
 
+> Since 2026-12-08 this is a package of [cl-lp-manager](../../README.md). Tests today: 30, run by the root `bash scripts/check.sh` (also in CI on every push). The status table below is from 2026-11-08 unless a row says otherwise.
+
 Concentrated-liquidity LP research kit for Stellar: a read-only data layer and swap-by-swap backtester over real **Sushi Stellar V3** and **Aquarius concentrated** pool history, plus a **testnet-only, unaudited** stable-pair vault that rebalances only when an oracle-bounded check passes.
 
 > **UNAUDITED. TESTNET ONLY. DEMO-ONLY.** The vault in `contracts/vault` must not hold mainnet value (gate G-VALUE). Nothing in this project signs or sends a mainnet transaction.

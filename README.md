@@ -21,7 +21,7 @@ Node 24 (`>= 22.18`), pnpm 10.22.0. Rust 1.97.1 only for the retired contracts.
 
 ```
 pnpm install                     # one workspace, one lockfile
-bash scripts/check.sh            # everything: demo data replay, 106 TS tests, 3 web builds, contract tests
+bash scripts/check.sh            # everything: demo data replay, 128 TS tests, 3 web builds, contract tests
 pnpm --dir packages/lending-risk scan           # live read-only Blend scan (public RPC and Horizon)
 pnpm --dir packages/dex-volume dla              # volume harness CLI
 pnpm --dir packages/cl-backtest cli backtest <pool history fixture>

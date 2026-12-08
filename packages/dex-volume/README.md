@@ -1,8 +1,10 @@
 # defillama-adapters (#14, ticket prefix DLA)
 
+> Since 2026-12-08 this is a package of [cl-lp-manager](../../README.md). Tests today: 53, run by the root `bash scripts/check.sh` (also in CI on every push). The status table below is from 2026-11-08 unless a row says otherwise.
+
 Stellar DEX volume measurement shaped as DefiLlama dimension adapters: a local harness that mimics the upstream `FetchOptions → dailyVolume` interface, adapters for Stellar DEX (SDEX), Stellar AMM, Sushi Stellar (V3) and Phoenix DeFi Hub, offline fixtures with provenance, and upstream-shaped drafts plus PR descriptions in `drafts/` for the user to submit. Not affiliated with DefiLlama. Nothing has been posted upstream.
 
-Package `@sik/defillama-adapters` (private). Node ≥ 22.18 (type stripping), pnpm 10.22.0, TypeScript ^7, `@stellar/stellar-sdk` ^17.3.
+Package `@sik/dex-volume` (private; was `@sik/defillama-adapters`). Node ≥ 22.18 (type stripping), pnpm 10.22.0, TypeScript ^7, `@stellar/stellar-sdk` ^17.3.
 
 ## Status (2026-11-08)
 

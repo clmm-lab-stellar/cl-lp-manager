@@ -20,9 +20,9 @@ Status (2026-11-09): the repo is public at https://github.com/clmm-lab-stellar/c
 
 | Item | Value |
 |---|---|
-| Package | `@sik/cl-lp-manager` (root `package.json`; currently `"private": true`, version `0.0.0`) |
+| Package | `@sik/cl-backtest` (`packages/cl-backtest/package.json`; currently `"private": true`, version `0.0.0`) |
 | To publish | set `private: false`, version, `files` (`src/`, `README.md`, `SPEC.md`), `exports` for `src/backtest/*.ts`, `src/math/clmm.ts`, `src/types.ts`; decide whether to ship `.ts` (type stripping, Node >= 22.18) or add a `tsc` emit step |
-| Checks | `pnpm check` (typecheck, 27 tests, lint) |
+| Checks | `pnpm check` (typecheck, 30 tests, lint) |
 | Not to ship | `.cache/`, `fixtures/` (large; publish separately as a data release if wanted), `web/`, `contracts/target/` |
 
 ## 3. Contracts (`contracts/`)

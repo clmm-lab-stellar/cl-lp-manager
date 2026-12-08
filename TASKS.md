@@ -14,7 +14,7 @@ The loop and the tiers are in `ENGINEERING.md` sections 3-4. Each ticket's audit
 | LLR-003 | M2 | B | Move lending-risk-lab, defillama-adapters and cl-lp-manager into one workspace here | LLR-001 | REVIEW (2026-12-08, committed) |
 | LLR-004 | M3 | B | CI on every push, Pages from new paths, module doc links, claims check | LLR-003 | REVIEW (2026-12-08) |
 | LLR-005 | M3 | B→user | `docs/METHOD.md` v0: transcribe today's flag rule as the code applies it | LLR-003 | REVIEW (2026-12-08; needs the user's approval of METHOD 0.1.0) |
-| LLR-006 | M4 | B | `packages/net` and `packages/venues`: one read-only client, one venue layer; replays byte-identical | LLR-003 | TODO |
+| LLR-006 | M4 | B | `packages/net` and `packages/venues`: one read-only client, one venue layer; replays byte-identical | LLR-003 | REVIEW (2026-12-08, committed) |
 | LLR-007 | M4 | B | `scripts/hubble/`: recorded BigQuery captures with provenance; first query USTRY/USDC offers at the YieldBlox ledger | LLR-003 | BLOCKED(needs the user's Google Cloud login) (2026-12-08) |
 | LLR-008 | M5 | A | Every venue the feed reads (CL tick depth, stable-swap, Reflector connector record) | LLR-006 | TODO (contract first) |
 | LLR-009 | M6 | A | Every pool, every oracle build | LLR-007 | TODO (contract first) |
