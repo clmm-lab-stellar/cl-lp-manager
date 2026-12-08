@@ -1,0 +1,35 @@
+2026-11-28 07:10:14 +0100
+tar_src_exit=0
+tar_cache_exit=0
+== entries total
+  3858 work/LLR-001/logs/02-sources-list.txt
+  1707 work/LLR-001/logs/02-caches-list.txt
+  5565 total
+== sources: entries per top-level
+    673 cl-lp-manager
+   1719 defillama-adapters
+    459 lending-risk-lab
+   1007 sdex-orderbook
+== sources: files only per top-level
+    447 cl-lp-manager
+   1161 defillama-adapters
+    435 lending-risk-lab
+    734 sdex-orderbook
+== caches: per top-level
+    628 cl-lp-manager
+   1033 defillama-adapters
+     46 lending-risk-lab
+== caches: second-level
+    628 cl-lp-manager/.cache
+   1033 defillama-adapters/.cache
+     46 lending-risk-lab/.cache
+== sources excluded-dir hits (expect 0)
+0
+0
+4
+== sources .git/HEAD
+cl-lp-manager/.git/HEAD
+sdex-orderbook/.git/HEAD
+== secret-like names (both tarballs)
+secret-name grep exit=1 (1 = none)
+== caches: any entry outside .cache/

@@ -1,30 +1,14 @@
 {
-  "name": "@sik/cl-lp-manager",
-  "version": "0.0.0",
+  "name": "cl-lp-manager",
+  "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Concentrated-liquidity LP backtester over real Sushi Stellar V3 and Aquarius concentrated pool history, plus a testnet-only stable-pair rebalancing vault. Unaudited; no mainnet value (gate G-VALUE).",
+  "description": "Read-only liquidity and lending-risk analysis for Stellar: depth behind each price on every venue the oracle reads, measured DEX volume, per-reserve risk for every Blend pool, and concentrated-liquidity backtests. Mainnet is read-only; the CL vault is testnet-only, unaudited and retired.",
   "license": "Apache-2.0",
-  "engines": {
-    "node": ">=22.18"
-  },
   "packageManager": "pnpm@10.22.0",
+  "engines": { "node": ">=22.18" },
   "scripts": {
-    "typecheck": "tsc --noEmit",
-    "test": "node --test test/*.test.ts",
-    "lint": "node scripts/lint.ts",
-    "check": "pnpm typecheck && pnpm test && pnpm lint",
-    "cli": "node src/cli.ts",
-    "testnet:vault": "node scripts/testnet-vault.ts",
-    "contracts:build": "cd contracts && CARGO_BUILD_JOBS=2 nice -n 10 stellar contract build",
-    "demo:data": "cd web && node scripts/build-data.ts",
-    "web:build": "cd web && pnpm build"
-  },
-  "dependencies": {
-    "@stellar/stellar-sdk": "^17.3.0"
-  },
-  "devDependencies": {
-    "@types/node": "^24.0.0",
-    "typescript": "^7.0.2"
+    "check": "pnpm -r --workspace-concurrency=1 run check",
+    "check:all": "bash scripts/check.sh"
   }
 }

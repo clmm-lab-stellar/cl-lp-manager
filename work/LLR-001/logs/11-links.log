@@ -1,0 +1,12 @@
+2026-11-28 07:12:58 +0100
+relative links checked=0 broken=0
+link_check_exit=0
+== also: backtick-quoted repo paths in docs (informational)
+docs/adr/ADR-0001-monorepo.md:24:`scripts/check.sh`
+docs/adr/ADR-0001-monorepo.md:25:`docs/METHOD.md`
+docs/adr/ADR-0001-monorepo.md:25:`ENGINEERING.md`
+docs/adr/ADR-0001-monorepo.md:40:`docs/GATES.md`
+README.md:14:`MILESTONES.md`
+README.md:15:`ENGINEERING.md`
+README.md:16:`MIGRATION.md`
+README.md:17:`docs/GATES.md`

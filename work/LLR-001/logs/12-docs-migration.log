@@ -1,0 +1,84 @@
+2026-11-28 07:13:14 +0100
+== backticked in-project paths in README/ADR/MIGRATION header; existence
+OK MILESTONES.md
+OK ENGINEERING.md
+OK MIGRATION.md
+OK docs/GATES.md
+OK scripts/check.sh
+OK LICENSE
+OK NOTICE
+ABSENT docs/METHOD.md
+ABSENT work/LLR-001/EVIDENCE.md
+OK ../../backups/llr-sources-2026-11-28.tar.gz
+OK ../../backups/llr-caches-2026-11-28.tar.gz
+== markdown links count in the three docs: docs/adr/ADR-0001-monorepo.md:0 README.md:0 MIGRATION.md:0 
+== MIGRATION: source paths (first-column backticked, left of arrow) exist in sibling projects?
+OK     lending-risk-lab/src/
+OK     lending-risk-lab/scripts/
+OK     lending-risk-lab/fixtures/
+OK     lending-risk-lab/schemas/report.schema.json
+OK     lending-risk-lab/out/report.json
+OK     lending-risk-lab/out/report.md
+OK     lending-risk-lab/*.md
+OK     lending-risk-lab/AGENTS.md
+OK     lending-risk-lab/web/
+OK     lending-risk-lab/LICENSE
+OK     lending-risk-lab/pnpm-lock.yaml
+OK     lending-risk-lab/.gitignore
+OK     lending-risk-lab/.cache/
+OK     defillama-adapters/src/
+OK     defillama-adapters/scripts/
+OK     defillama-adapters/fixtures/
+OK     defillama-adapters/drafts/
+OK     defillama-adapters/prior-art-raw/
+OK     defillama-adapters/*.md
+OK     defillama-adapters/AGENTS.md
+OK     defillama-adapters/web/
+OK     defillama-adapters/pnpm-lock.yaml
+OK     defillama-adapters/.gitignore
+OK     defillama-adapters/.cache/
+OK     cl-lp-manager/src/
+OK     cl-lp-manager/scripts/
+OK     cl-lp-manager/contracts/vault
+OK     cl-lp-manager/contracts/demo-pool
+OK     cl-lp-manager/contracts/demo-oracle
+OK     cl-lp-manager/fixtures/aquarius
+OK     cl-lp-manager/fixtures/sushi
+OK     cl-lp-manager/fixtures/testnet
+OK     cl-lp-manager/reports/
+OK     cl-lp-manager/drafts/
+OK     cl-lp-manager/.github/workflows/
+OK     cl-lp-manager/*.md
+OK     cl-lp-manager/AGENTS.md
+OK     cl-lp-manager/web/
+OK     cl-lp-manager/.git
+OK     cl-lp-manager/LICENSE
+OK     cl-lp-manager/pnpm-lock.yaml
+OK     cl-lp-manager/.gitignore
+OK     cl-lp-manager/.cache/
+OK     sdex-orderbook/crates/core
+OK     sdex-orderbook/crates/cli
+OK     sdex-orderbook/Cargo.toml
+OK     sdex-orderbook/Cargo.lock
+OK     sdex-orderbook/rust-toolchain.toml
+OK     sdex-orderbook/NOTICE
+OK     sdex-orderbook/.gitignore
+OK     sdex-orderbook/fixtures/buckets
+OK     sdex-orderbook/fixtures/diff
+OK     sdex-orderbook/fixtures/lake
+OK     sdex-orderbook/fixtures/probes
+OK     sdex-orderbook/fixtures/runs
+OK     sdex-orderbook/scripts/
+OK     sdex-orderbook/deploy/
+OK     sdex-orderbook/site/
+OK     sdex-orderbook/web/
+OK     sdex-orderbook/.github/workflows/
+OK     sdex-orderbook/*.md
+OK     sdex-orderbook/AGENTS.md
+OK     sdex-orderbook/.git
+missing= 0
+== top-level entries in each source project (for coverage reading)
+-- lending-risk-lab: AGENTS.md ARCHITECTURE.md BUILD-PLAN.md .cache DEMO.md DEPLOY.md docs fixtures .gitignore LICENSE MVP-PLAN.md node_modules out package.json PITCH.md pnpm-lock.yaml PRIOR-ART.md README.md RISKS.md schemas scripts SOURCES.md SPEC.md src TASKS.md test TESTING.md tsconfig.json web 
+-- defillama-adapters: AGENTS.md ARCHITECTURE.md BUILD-PLAN.md .cache DEMO.md DEPLOY.md docs drafts fixtures .gitignore MVP-PLAN.md node_modules package.json PITCH.md pnpm-lock.yaml PRIOR-ART.md prior-art-raw README.md RISKS.md scripts SOURCES.md SPEC.md src TASKS.md test TESTING.md tsconfig.json web 
+-- cl-lp-manager: AGENTS.md ARCHITECTURE.md BUILD-PLAN.md .cache contracts DEMO.md DEPLOY.md docs drafts fixtures .git .github .gitignore LICENSE MVP-PLAN.md node_modules package.json PITCH.md pnpm-lock.yaml PRIOR-ART.md README.md reports RISKS.md scripts SOURCES.md SPEC.md src TASKS.md test TESTING.md tsconfig.json web 
+-- sdex-orderbook: AGENTS.md ARCHITECTURE.md BUILD-PLAN.md Cargo.lock Cargo.toml crates data demo-dist DEMO.md deploy DEPLOY.md docs fixtures .git .github .gitignore MVP-PLAN.md NOTICE PITCH.md PRIOR-ART.md README.md RISKS.md rustfmt.toml rust-toolchain.toml scripts site SOURCES.md SPEC.md target TASKS.md TESTING.md web 

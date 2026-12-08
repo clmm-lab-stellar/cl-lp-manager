@@ -1,0 +1,184 @@
+=== q: repo:DefiLlama/dimension-adapters stellar  (run 2026-11-03T20:06:55Z)
+total=74
+9572	open	2026-09-19	Update HoudiniSwap supported chain coverage	https://github.com/DefiLlama/dimension-adapters/issues/9572
+10411	closed	2026-10-24	Add Alula fees and revenue (Stellar)	https://github.com/DefiLlama/dimension-adapters/pull/10411
+10101	closed	2026-10-12	fix stellar new users	https://github.com/DefiLlama/dimension-adapters/pull/10101
+10334	closed	2026-10-21	soroswap: read swaps from raw Stellar events (fixes $0 volume since May), request refill	https://github.com/DefiLlama/dimension-adapters/pull/10334
+10335	closed	2026-10-21	soroswap-aggregator: track aggregator v3, dedupe events; please list Soroswap Aggregator	https://github.com/DefiLlama/dimension-adapters/pull/10335
+10069	closed	2026-10-10	allbridge-classic: full on-chain rebuild	https://github.com/DefiLlama/dimension-adapters/pull/10069
+9473	closed	2026-09-16	fix stellar and swaap v2 spikes	https://github.com/DefiLlama/dimension-adapters/pull/9473
+10058	open	2026-10-10	defa: published volume is a revolving loop, $61.5m of inflow against $19,200 net retained, and 3 of 4 chains have never published a nonzero day	https://github.com/DefiLlama/dimension-adapters/issues/10058
+9505	closed	2026-09-17	replace dead starknet rpc	https://github.com/DefiLlama/dimension-adapters/pull/9505
+9205	closed	2026-09-03	[feat] allbridge - update Core fees and add Next volume and fees	https://github.com/DefiLlama/dimension-adapters/pull/9205
+9075	closed	2026-08-31	fix(xoxno-lending): report gross fees, and add MultiversX	https://github.com/DefiLlama/dimension-adapters/pull/9075
+10023	closed	2026-10-08	[feat] BIM - add Citrea, Robinhood, and Arc chains	https://github.com/DefiLlama/dimension-adapters/pull/10023
+10051	closed	2026-10-09	add bim buybacks	https://github.com/DefiLlama/dimension-adapters/pull/10051
+8330	closed	2026-07-22	Add LumAgg (Stellar DEX aggregator)	https://github.com/DefiLlama/dimension-adapters/pull/8330
+9041	closed	2026-08-28	feat(xoxno-lending): add liquidations, active-users and new-users adapters	https://github.com/DefiLlama/dimension-adapters/pull/9041
+10075	closed	2026-10-10	Soheil.fi: map all 84 supported networks	https://github.com/DefiLlama/dimension-adapters/pull/10075
+10148	closed	2026-10-13	Thorswap: source volume from Thorswap stats API per input chain	https://github.com/DefiLlama/dimension-adapters/pull/10148
+8502	closed	2026-07-30	[fees]cctp  - add stellar,starknet and solana for fee tracking	https://github.com/DefiLlama/dimension-adapters/pull/8502
+9599	closed	2026-09-21	Add Arc and Ink chains to Definitive fees adapter	https://github.com/DefiLlama/dimension-adapters/pull/9599
+7878	closed	2026-06-29	add xonxo lending fees	https://github.com/DefiLlama/dimension-adapters/pull/7878
+7765	closed	2026-06-22	Add XOXNO Lending fees adapter	https://github.com/DefiLlama/dimension-adapters/pull/7765
+7965	closed	2026-07-04	[add] defa - track daily USDC inflow (volume) into invoice-backed pools	https://github.com/DefiLlama/dimension-adapters/pull/7965
+7736	closed	2026-06-19	ondo: add stellar, sei and xrpl	https://github.com/DefiLlama/dimension-adapters/pull/7736
+9193	closed	2026-09-03	wisdomtree: read the 1 month t-bill yield from the treasury, hermes now needs an api key	https://github.com/DefiLlama/dimension-adapters/pull/9193
+9256	closed	2026-09-05	fix allbridge core, track allbridge next bridge aggregator fees and volume	https://github.com/DefiLlama/dimension-adapters/pull/9256
+8344	closed	2026-07-22	Spiko	https://github.com/DefiLlama/dimension-adapters/pull/8344
+8675	closed	2026-08-10	limitless-exchange: book trader rewards as supply side	https://github.com/DefiLlama/dimension-adapters/pull/8675
+7489	closed	2026-06-06	Integrate stellar chain for BIM Protocol	https://github.com/DefiLlama/dimension-adapters/pull/7489
+7289	closed	2026-05-29	[feat] Stellar-Stats: track users and txcount for stellar chain via allium	https://github.com/DefiLlama/dimension-adapters/pull/7289
+7761	closed	2026-06-21	spiko: expand to 7 chains, fix stale NAV oracle, correct per-fund fees	https://github.com/DefiLlama/dimension-adapters/pull/7761
+8400	closed	2026-07-25	Update bridgeAndSwap fees receiver address for bim	https://github.com/DefiLlama/dimension-adapters/pull/8400
+10167	closed	2026-10-14	Thorswap: source volume from Thorswap stats API per input chain	https://github.com/DefiLlama/dimension-adapters/pull/10167
+8170	closed	2026-07-16	aqua: fix user fees	https://github.com/DefiLlama/dimension-adapters/pull/8170
+9066	closed	2026-08-30	fix: use calendar day for Rubic API queries	https://github.com/DefiLlama/dimension-adapters/pull/9066
+7499	closed	2026-06-07	Bim pr	https://github.com/DefiLlama/dimension-adapters/pull/7499
+7295	closed	2026-05-29	track active, new users and txns for near, ton stellar and ripple	https://github.com/DefiLlama/dimension-adapters/pull/7295
+7177	closed	2026-05-24	feat: Track Soroswap volume, fees and revenue	https://github.com/DefiLlama/dimension-adapters/pull/7177
+6772	closed	2026-05-02	Fix franklin templeton fees and revenue (Benji & iBenji)	https://github.com/DefiLlama/dimension-adapters/pull/6772
+6831	closed	2026-05-06	Track blend fees/revenue across v1 pools, v2 pools and backstop insurance 	https://github.com/DefiLlama/dimension-adapters/pull/6831
+8148	closed	2026-07-15	Fix Bim aggregators and add fees	https://github.com/DefiLlama/dimension-adapters/pull/8148
+7179	closed	2026-05-24	feat: Track Soroswap Aggregator volume	https://github.com/DefiLlama/dimension-adapters/pull/7179
+8321	closed	2026-07-21	add missing chains to bim aggregator	https://github.com/DefiLlama/dimension-adapters/pull/8321
+7617	closed	2026-06-14	Add fees breakdown for BIM	https://github.com/DefiLlama/dimension-adapters/pull/7617
+7296	closed	2026-05-29	[feat] User-Stats: add chains coverage via coinmetrics	https://github.com/DefiLlama/dimension-adapters/pull/7296
+7523	closed	2026-06-09	[feat] Tezos-Stats: tracks chain stats via explorer api	https://github.com/DefiLlama/dimension-adapters/pull/7523
+5687	closed	2026-01-22	allbridge-core fees data for Stellar, Tron	https://github.com/DefiLlama/dimension-adapters/pull/5687
+7461	closed	2026-06-05	migrate v1 adapters to single options fetch signature	https://github.com/DefiLlama/dimension-adapters/pull/7461
+9562	closed	2026-09-18	Add Foci (Arc): fees/revenue and launchpad volume adapters	https://github.com/DefiLlama/dimension-adapters/pull/9562
+7299	closed	2026-05-29	fix: migrate deprecated dailyBribesRevenue / dailyTokenTaxes across 6 adapters	https://github.com/DefiLlama/dimension-adapters/pull/7299
+4887	closed	2025-12-02	track stellar chain fees	https://github.com/DefiLlama/dimension-adapters/pull/4887
+4840	closed	2025-12-01	Track Stellar chain Fee/Revenue	https://github.com/DefiLlama/dimension-adapters/issues/4840
+8029	closed	2026-07-08	Add 7.exchange aggregator adapter	https://github.com/DefiLlama/dimension-adapters/pull/8029
+5844	closed	2026-02-08	fix wisdomtree fees	https://github.com/DefiLlama/dimension-adapters/pull/5844
+4983	closed	2025-12-10	track wisdom tree fees	https://github.com/DefiLlama/dimension-adapters/pull/4983
+6392	closed	2026-04-14	rubic-updates-14_04_26	https://github.com/DefiLlama/dimension-adapters/pull/6392
+4122	closed	2025-08-29	Add: Aqua-network new data, move adapter to v2	https://github.com/DefiLlama/dimension-adapters/pull/4122
+7591	closed	2026-06-11	rug dailyBribesRevenue and dailyTokenTax	https://github.com/DefiLlama/dimension-adapters/pull/7591
+3507	closed	2025-06-20	Wrong dex volume calc (aqua-network)	https://github.com/DefiLlama/dimension-adapters/issues/3507
+3518	closed	2025-06-22	fix: wrong decimals cal	https://github.com/DefiLlama/dimension-adapters/pull/3518
+3897	closed	2025-07-31	rubic-exchange: add "hemi" chain	https://github.com/DefiLlama/dimension-adapters/pull/3897
+3123	closed	2025-05-07	rubic fix bridgevolume key	https://github.com/DefiLlama/dimension-adapters/pull/3123
+4548	closed	2025-10-29	Nordstern-Finance aggregator adapter: added volume metrics for all su…	https://github.com/DefiLlama/dimension-adapters/pull/4548
+2976	closed	2025-04-21	Fix: rubic adapters apis	https://github.com/DefiLlama/dimension-adapters/pull/2976
+2723	closed	2025-03-28	Rubic: upd on-chain networks list/add cross-chain statistic	https://github.com/DefiLlama/dimension-adapters/pull/2723
+1814	closed	2024-08-22	Add aqua-network adapter	https://github.com/DefiLlama/dimension-adapters/pull/1814
+1824	closed	2024-08-26	feat:Adapter, Franklin-templeton (Fees)	https://github.com/DefiLlama/dimension-adapters/pull/1824
+1245	closed	2024-02-27	Scopuly Vol	https://github.com/DefiLlama/dimension-adapters/pull/1245
+1248	closed	2024-02-28	Scopuly patch 2	https://github.com/DefiLlama/dimension-adapters/pull/1248
+1854	closed	2024-09-03	rebase	https://github.com/DefiLlama/dimension-adapters/pull/1854
+1104	closed	2024-01-05	add fees adapter, volume adapter for Allbridge Classic	https://github.com/DefiLlama/dimension-adapters/pull/1104
+1545	closed	2024-06-04	V2 migrate	https://github.com/DefiLlama/dimension-adapters/pull/1545
+1181	closed	2024-02-03	[Dont Merge] Refactor-runAdapter	https://github.com/DefiLlama/dimension-adapters/pull/1181
+130	closed	2022-12-28	add lumenswa dexsp	https://github.com/DefiLlama/dimension-adapters/pull/130
+64	closed	2022-11-22	fix check date	https://github.com/DefiLlama/dimension-adapters/pull/64
+=== q: repo:DefiLlama/dimension-adapters is:open stellar  (run 2026-11-03T20:07:09Z)
+total=2
+9572	open	2026-09-19	Update HoudiniSwap supported chain coverage	https://github.com/DefiLlama/dimension-adapters/issues/9572
+10058	open	2026-10-10	defa: published volume is a revolving loop, $61.5m of inflow against $19,200 net retained, and 3 of 4 chains have never published a nonzero day	https://github.com/DefiLlama/dimension-adapters/issues/10058
+=== q: repo:DefiLlama/dimension-adapters "stellar dex"  (run 2026-11-03T20:07:22Z)
+total=10
+8330	closed	2026-07-22	Add LumAgg (Stellar DEX aggregator)	https://github.com/DefiLlama/dimension-adapters/pull/8330
+10335	closed	2026-10-21	soroswap-aggregator: track aggregator v3, dedupe events; please list Soroswap Aggregator	https://github.com/DefiLlama/dimension-adapters/pull/10335
+9473	closed	2026-09-16	fix stellar and swaap v2 spikes	https://github.com/DefiLlama/dimension-adapters/pull/9473
+10069	closed	2026-10-10	allbridge-classic: full on-chain rebuild	https://github.com/DefiLlama/dimension-adapters/pull/10069
+7177	closed	2026-05-24	feat: Track Soroswap volume, fees and revenue	https://github.com/DefiLlama/dimension-adapters/pull/7177
+7591	closed	2026-06-11	rug dailyBribesRevenue and dailyTokenTax	https://github.com/DefiLlama/dimension-adapters/pull/7591
+1245	closed	2024-02-27	Scopuly Vol	https://github.com/DefiLlama/dimension-adapters/pull/1245
+1248	closed	2024-02-28	Scopuly patch 2	https://github.com/DefiLlama/dimension-adapters/pull/1248
+130	closed	2022-12-28	add lumenswa dexsp	https://github.com/DefiLlama/dimension-adapters/pull/130
+64	closed	2022-11-22	fix check date	https://github.com/DefiLlama/dimension-adapters/pull/64
+=== q: repo:DefiLlama/dimension-adapters "stellar-dex"  (run 2026-11-03T20:07:35Z)
+total=10
+8330	closed	2026-07-22	Add LumAgg (Stellar DEX aggregator)	https://github.com/DefiLlama/dimension-adapters/pull/8330
+10335	closed	2026-10-21	soroswap-aggregator: track aggregator v3, dedupe events; please list Soroswap Aggregator	https://github.com/DefiLlama/dimension-adapters/pull/10335
+9473	closed	2026-09-16	fix stellar and swaap v2 spikes	https://github.com/DefiLlama/dimension-adapters/pull/9473
+10069	closed	2026-10-10	allbridge-classic: full on-chain rebuild	https://github.com/DefiLlama/dimension-adapters/pull/10069
+7177	closed	2026-05-24	feat: Track Soroswap volume, fees and revenue	https://github.com/DefiLlama/dimension-adapters/pull/7177
+7591	closed	2026-06-11	rug dailyBribesRevenue and dailyTokenTax	https://github.com/DefiLlama/dimension-adapters/pull/7591
+1245	closed	2024-02-27	Scopuly Vol	https://github.com/DefiLlama/dimension-adapters/pull/1245
+1248	closed	2024-02-28	Scopuly patch 2	https://github.com/DefiLlama/dimension-adapters/pull/1248
+130	closed	2022-12-28	add lumenswa dexsp	https://github.com/DefiLlama/dimension-adapters/pull/130
+64	closed	2022-11-22	fix check date	https://github.com/DefiLlama/dimension-adapters/pull/64
+=== q: repo:DefiLlama/dimension-adapters sdex  (run 2026-11-03T20:07:49Z)
+total=1
+382	closed	2023-04-05	SmarDex add volumes and fees	https://github.com/DefiLlama/dimension-adapters/pull/382
+=== q: repo:DefiLlama/dimension-adapters "stellar amm"  (run 2026-11-03T20:07:58Z)
+total=1
+7177	closed	2026-05-24	feat: Track Soroswap volume, fees and revenue	https://github.com/DefiLlama/dimension-adapters/pull/7177
+=== q: repo:DefiLlama/dimension-adapters "liquidity pool" stellar  (run 2026-11-03T20:08:08Z)
+total=1
+9205	closed	2026-09-03	[feat] allbridge - update Core fees and add Next volume and fees	https://github.com/DefiLlama/dimension-adapters/pull/9205
+=== q: repo:DefiLlama/dimension-adapters "sushi-stellar"  (run 2026-11-03T20:08:18Z)
+total=0
+=== q: repo:DefiLlama/dimension-adapters sushi stellar  (run 2026-11-03T20:08:27Z)
+Get "https://api.github.com/search/issues?per_page=100&q=repo%3ADefiLlama%2Fdimension-adapters+sushi+stellar": net/http: TLS handshake timeout
+=== q: repo:DefiLlama/dimension-adapters "phoenix-hub"  (run 2026-11-03T20:08:57Z)
+Get "https://api.github.com/search/issues?per_page=100&q=repo%3ADefiLlama%2Fdimension-adapters+%22phoenix-hub%22": net/http: TLS handshake timeout
+=== q: repo:DefiLlama/dimension-adapters "phoenix defi hub"  (run 2026-11-03T20:09:23Z)
+total=0
+=== q: repo:DefiLlama/dimension-adapters soroban  (run 2026-11-03T20:09:51Z)
+total=4
+10058	open	2026-10-10	defa: published volume is a revolving loop, $61.5m of inflow against $19,200 net retained, and 3 of 4 chains have never published a nonzero day	https://github.com/DefiLlama/dimension-adapters/issues/10058
+7761	closed	2026-06-21	spiko: expand to 7 chains, fix stale NAV oracle, correct per-fund fees	https://github.com/DefiLlama/dimension-adapters/pull/7761
+8502	closed	2026-07-30	[fees]cctp  - add stellar,starknet and solana for fee tracking	https://github.com/DefiLlama/dimension-adapters/pull/8502
+7965	closed	2026-07-04	[add] defa - track daily USDC inflow (volume) into invoice-backed pools	https://github.com/DefiLlama/dimension-adapters/pull/7965
+=== q: repo:DefiLlama/dimension-adapters stellarbroker  (run 2026-11-03T20:10:14Z)
+total=0
+=== q: repo:DefiLlama/dimension-adapters "stellar broker"  (run 2026-11-03T20:10:35Z)
+total=0
+=== q: repo:DefiLlama/dimension-adapters stellarx  (run 2026-11-03T20:10:52Z)
+total=1
+64	closed	2022-11-22	fix check date	https://github.com/DefiLlama/dimension-adapters/pull/64
+=== q: repo:DefiLlama/dimension-adapters zenex  (run 2026-11-03T20:11:09Z)
+total=0
+=== q: repo:DefiLlama/dimension-adapters hoops  (run 2026-11-03T20:11:29Z)
+total=0
+=== q: repo:DefiLlama/DefiLlama-Adapters is:open stellar  (run 2026-11-03T20:11:40Z)
+total=2
+21995	open	2026-11-03	templar-precept: add Precept lending markets on Stellar	https://github.com/DefiLlama/DefiLlama-Adapters/pull/21995
+17760	open	2026-01-21	Protocol's TVL is missing on Stellar chain page	https://github.com/DefiLlama/DefiLlama-Adapters/issues/17760
+=== q: repo:DefiLlama/DefiLlama-Adapters stellarbroker  (run 2026-11-03T20:11:50Z)
+total=0
+=== q: repo:DefiLlama/DefiLlama-Adapters "stellar broker"  (run 2026-11-03T20:12:00Z)
+total=0
+=== q: repo:DefiLlama/DefiLlama-Adapters zenex  (run 2026-11-03T20:12:08Z)
+total=1
+20727	closed	2026-08-27	Add Reflect Tranches TVL adapter (Solana)	https://github.com/DefiLlama/DefiLlama-Adapters/pull/20727
+=== q: repo:DefiLlama/DefiLlama-Adapters hoops stellar  (run 2026-11-03T20:12:18Z)
+total=0
+=== q: repo:DefiLlama/DefiLlama-Adapters "orbit cdp"  (run 2026-11-03T20:12:29Z)
+total=0
+=== q: repo:DefiLlama/DefiLlama-Adapters "sushi-stellar"  (run 2026-11-03T20:12:43Z)
+total=5
+21956	closed	2026-10-31	fix(sushi-stellar, valdora, eris-protocol): remove silent .catch() handlers that swallow balance/vault query failures	https://github.com/DefiLlama/DefiLlama-Adapters/pull/21956
+21958	closed	2026-10-31	fix(valdora, eris-protocol): remove silent .catch() handlers that swallow vault/arb query failures	https://github.com/DefiLlama/DefiLlama-Adapters/pull/21958
+18950	closed	2026-04-28	add sushiswap stellar (refactor)	https://github.com/DefiLlama/DefiLlama-Adapters/pull/18950
+18871	closed	2026-04-23	feat: add sushiswap stellar adapter	https://github.com/DefiLlama/DefiLlama-Adapters/pull/18871
+19629	closed	2026-06-10	Add Upshift Stellar vaults (Gami earnUSDC, earnXLM)	https://github.com/DefiLlama/DefiLlama-Adapters/pull/19629
+=== q: repo:DefiLlama/DefiLlama-Adapters "stellar-amm"  (run 2026-11-03T20:12:55Z)
+total=3
+18878	closed	2026-04-23	Create stellar dex and amm adapters	https://github.com/DefiLlama/DefiLlama-Adapters/pull/18878
+18547	closed	2026-03-26	Update the stellar-dex adapter to use coingecko pricing	https://github.com/DefiLlama/DefiLlama-Adapters/pull/18547
+11374	closed	2024-08-21	Add aqua-network adapter	https://github.com/DefiLlama/DefiLlama-Adapters/pull/11374
+=== q: repo:DefiLlama/DefiLlama-Adapters "phoenix-hub"  (run 2026-11-03T20:13:07Z)
+total=6
+20372	closed	2026-08-05	sodax: TVL adapter	https://github.com/DefiLlama/DefiLlama-Adapters/pull/20372
+18952	closed	2026-04-28	feat(soroban): factory-walk helper + Phoenix DEX adapter + Soroswap upgrade (25 → 194 pools)	https://github.com/DefiLlama/DefiLlama-Adapters/pull/18952
+15226	closed	2025-06-25	Fix API endpoint for Phoenix Hub	https://github.com/DefiLlama/DefiLlama-Adapters/pull/15226
+14385	closed	2025-04-19	Phoenix DeFi Hub disappeared from the Page	https://github.com/DefiLlama/DefiLlama-Adapters/issues/14385
+13867	closed	2025-03-14	Update Phoenix DeFi Hub to latest indexer domain	https://github.com/DefiLlama/DefiLlama-Adapters/pull/13867
+11047	closed	2024-07-19	Phoenix DeFi Hub TVL Adapter	https://github.com/DefiLlama/DefiLlama-Adapters/pull/11047
+=== q: repo:DefiLlama/dimension-adapters sushi stellar  (run 2026-11-03T20:13:45Z)
+total=1
+9562	closed	2026-09-18	Add Foci (Arc): fees/revenue and launchpad volume adapters	https://github.com/DefiLlama/dimension-adapters/pull/9562
+=== q: repo:DefiLlama/dimension-adapters "phoenix-hub"  (run 2026-11-03T20:13:59Z)
+total=0
+=== q: repo:DefiLlama/dimension-adapters phoenix stellar  (run 2026-11-03T20:14:09Z)
+total=4
+10335	closed	2026-10-21	soroswap-aggregator: track aggregator v3, dedupe events; please list Soroswap Aggregator	https://github.com/DefiLlama/dimension-adapters/pull/10335
+8029	closed	2026-07-08	Add 7.exchange aggregator adapter	https://github.com/DefiLlama/dimension-adapters/pull/8029
+4548	closed	2025-10-29	Nordstern-Finance aggregator adapter: added volume metrics for all su…	https://github.com/DefiLlama/dimension-adapters/pull/4548
+1181	closed	2024-02-03	[Dont Merge] Refactor-runAdapter	https://github.com/DefiLlama/dimension-adapters/pull/1181

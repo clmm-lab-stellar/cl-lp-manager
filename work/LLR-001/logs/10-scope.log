@@ -1,0 +1,84 @@
+2026-11-28 07:12:47 +0100
+== files in scope
+OK   ../../backups/llr-sources-2026-11-28.tar.gz
+OK   ../../backups/llr-sources-2026-11-28.tar.gz.sha256
+OK   ../../backups/llr-caches-2026-11-28.tar.gz
+OK   ../../backups/llr-caches-2026-11-28.tar.gz.sha256
+OK   package.json
+OK   pnpm-workspace.yaml
+OK   tsconfig.base.json
+OK   tsconfig.json
+OK   Cargo.toml
+OK   rust-toolchain.toml
+OK   rustfmt.toml
+OK   .gitignore
+OK   LICENSE
+OK   NOTICE
+OK   README.md
+OK   MIGRATION.md
+OK   TASKS.md
+OK   docs/GATES.md
+OK   docs/adr/ADR-0001-monorepo.md
+OK   scripts/check.sh
+OK   contracts/README.md
+OK   packages/.gitkeep
+OK   crates/.gitkeep
+OK   work/LLR-001/
+OK   work/LLR-001/CONTRACT.md
+OK   work/LLR-001/REVIEW-model.md
+== package.json / pnpm-workspace
+{
+  "name": "@sik/liquidity-lending-risk",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Read-only liquidity and lending-risk analysis for Stellar: depth behind each price on every venue the oracle reads, measured volume, per-reserve risk for every Blend pool, history at any ledger, and concentrated-liquidity backtests. Mainnet is read-only; the CL vault is testnet-only and unaudited.",
+  "license": "Apache-2.0",
+  "packageManager": "pnpm@10.22.0",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "check": "pnpm -r --if-present run check",
+    "check:all": "bash scripts/check.sh"
+  }
+}
+packages:
+  - "packages/*"
+  - "web"
+package.json jq exit=0
+== other files in tree (not in scope list)
+./AGENTS.md
+./Cargo.toml
+./.claude/agents/capture-runner.md
+./.claude/agents/claims-auditor.md
+./.claude/agents/implementer.md
+./.claude/agents/method-owner.md
+./.claude/agents/model-reviewer.md
+./.claude/agents/safety-reviewer.md
+./.claude/agents/test-author.md
+./.claude/agents/verifier.md
+./.claude/hooks/guard-bash.sh
+./.claude/hooks/guard-edit.sh
+./CLAUDE.md
+./.claude/settings.json
+./contracts/README.md
+./crates/.gitkeep
+./docs/adr/ADR-0001-monorepo.md
+./docs/GATES.md
+./drafts/.gitkeep
+./ENGINEERING.md
+./fixtures/.gitkeep
+./.gitignore
+./LICENSE
+./MIGRATION.md
+./MILESTONES.md
+./NOTICE
+./package.json
+./packages/.gitkeep
+./pnpm-workspace.yaml
+./README.md
+./rustfmt.toml
+./rust-toolchain.toml
+./scripts/check.sh
+./TASKS.md
+./tsconfig.base.json
+./tsconfig.json

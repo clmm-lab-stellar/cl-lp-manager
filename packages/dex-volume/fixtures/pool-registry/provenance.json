@@ -1,0 +1,23 @@
+{
+  "capturedAt": "2026-11-03T21:59:39.163Z",
+  "script": "node scripts/pool-registry-snapshot.ts soroban-2026-11-03T15-17",
+  "derivedFrom": "fixtures/soroban-2026-11-03T15-17/http (recorded Stellar Expert responses)",
+  "endpoints": {
+    "stellarExpertUrl": "https://api.stellar.expert/explorer/public"
+  },
+  "coveredThroughLedger": 65287832,
+  "coverageRule": "last ledger of the soroban-2026-11-03T15-17 capture window (window end 2026-11-03T17:00:00.000Z), which closed before the Stellar Expert responses were fetched",
+  "factories": [
+    {
+      "factory": "CD3KRKGDRVWPXVB3VXLUMQKMX6XZ6Q2H334IVZD4XXNAMKSRVQL5GLYF",
+      "events": 129,
+      "fetchedAt": "2026-11-03T22:01:31.837Z"
+    },
+    {
+      "factory": "CB4SVAWJA6TSRNOJZ7W2AWFW46D5VR4ZMFZKDIKXEINZCZEGZCJZCKMI",
+      "events": 25,
+      "fetchedAt": "2026-11-03T21:59:39.163Z"
+    }
+  ],
+  "note": "Snapshot of public mainnet factory events, used for pool discovery when Stellar Expert refuses (HTTP 402 since 2026-11-08). Events after coveredThroughLedger come from RPC getEvents (src/adapters/soroban.ts)."
+}

@@ -1,0 +1,20 @@
+2026-11-28 07:15:47 +0100
+SCRATCH COPIES ONLY; real tree untouched
+=== (a) site/package.json with build script, no node_modules
+== shell syntax
+== TypeScript packages: none yet, skipped
+== Web apps and site
+FAIL: site has no node_modules; run 'pnpm --dir site install --frozen-lockfile' first
+(a) exit=1
+=== (b) crates/x/Cargo.toml not in members
+== shell syntax
+== TypeScript packages: none yet, skipped
+== Web apps and site: none yet, skipped
+== Rust
+FAIL: crates/x/Cargo.toml is not a workspace member (Cargo.toml members)
+(b) exit=1
+=== (c) packages/x/package.json without check script
+== shell syntax
+== TypeScript packages
+FAIL: packages/x has no 'check' script
+(c) exit=1

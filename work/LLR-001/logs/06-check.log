@@ -1,0 +1,6 @@
+2026-11-28 07:12:01 +0100
+== shell syntax
+== TypeScript packages: none yet, skipped
+== Web apps and site
+FAIL: site has no node_modules; run 'pnpm --dir site install --frozen-lockfile' first
+check_exit=1

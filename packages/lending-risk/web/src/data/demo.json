@@ -1,0 +1,2834 @@
+{
+  "schema": "https://sik/lending-risk-lab/demo/v1",
+  "builtBy": "pnpm demo:data (scripts/demo-data.ts), replay only, no network",
+  "capture": {
+    "kind": "recorded",
+    "startedAt": "2026-11-08T07:57:48.028Z",
+    "finishedAt": "2026-11-08T08:00:30.631Z",
+    "ledger": 65367757,
+    "discovery": "backstop reward zones (on-chain, via each factory PoolMeta.backstop) + Blend-published pools (blend-utils mainnet.contracts.json)",
+    "capturedBy": "node scripts/capture.ts --fixtures fixtures/mainnet (one pool per scan, shared recording Fetcher)",
+    "sources": [
+      "Soroban RPC simulateTransaction + getLedgerEntries: https://mainnet.sorobanrpc.com, https://soroban-rpc.mainnet.stellar.gateway.fm, https://rpc.lightsail.network",
+      "Horizon /order_book and /liquidity_pools: https://horizon.stellar.org",
+      "Aquarius public pool list (discovery only; reserves re-read on-chain): https://amm-api.aqua.network/pools/"
+    ],
+    "failedPools": [],
+    "fixtureDir": "fixtures/mainnet"
+  },
+  "discovered": [
+    {
+      "pool": "CAQF5KNOFIGRI24NQRRGUPD46Q45MGMXZMRTQFXS25Y4NZVNPT34GM6S",
+      "factory": "CCZD6ESMOGMPWH2KRO4O7RGTAPGTUPFWFQBELQSS7ZUK63V3TZWETGAG",
+      "factoryLabel": "poolFactory v1",
+      "backstop": "CAO3AGAMZVRMHITL36EJ2VZQWKYRPWMQAPDQD5YEOF3GIF7T44U4JAL3",
+      "via": "reward-zone"
+    },
+    {
+      "pool": "CDE65QK2ROZ32V2LVLBOKYPX47TYMYO37Z6ASQTBRTBNK53C7C6QF4Y7",
+      "factory": "CCZD6ESMOGMPWH2KRO4O7RGTAPGTUPFWFQBELQSS7ZUK63V3TZWETGAG",
+      "factoryLabel": "poolFactory v1",
+      "backstop": "CAO3AGAMZVRMHITL36EJ2VZQWKYRPWMQAPDQD5YEOF3GIF7T44U4JAL3",
+      "via": "reward-zone"
+    },
+    {
+      "pool": "CBVOPI6QC6OWVCOEZDCFELAGQNAOHUS4CWOKAVADKQZXVSWR2R5IAKO7",
+      "factory": "CCZD6ESMOGMPWH2KRO4O7RGTAPGTUPFWFQBELQSS7ZUK63V3TZWETGAG",
+      "factoryLabel": "poolFactory v1",
+      "backstop": "CAO3AGAMZVRMHITL36EJ2VZQWKYRPWMQAPDQD5YEOF3GIF7T44U4JAL3",
+      "via": "reward-zone"
+    },
+    {
+      "pool": "CBP7NO6F7FRDHSOFQBT2L2UWYIZ2PU76JKVRYAQTG3KZSQLYAOKIF2WB",
+      "factory": "CCZD6ESMOGMPWH2KRO4O7RGTAPGTUPFWFQBELQSS7ZUK63V3TZWETGAG",
+      "factoryLabel": "poolFactory v1",
+      "backstop": "CAO3AGAMZVRMHITL36EJ2VZQWKYRPWMQAPDQD5YEOF3GIF7T44U4JAL3",
+      "via": "reward-zone"
+    },
+    {
+      "pool": "CDVQVKOY2YSXS2IC7KN6MNASSHPAO7UN2UR2ON4OI2SKMFJNVAMDX6DP",
+      "factory": "CCZD6ESMOGMPWH2KRO4O7RGTAPGTUPFWFQBELQSS7ZUK63V3TZWETGAG",
+      "factoryLabel": "poolFactory v1",
+      "backstop": "CAO3AGAMZVRMHITL36EJ2VZQWKYRPWMQAPDQD5YEOF3GIF7T44U4JAL3",
+      "via": "reward-zone"
+    },
+    {
+      "pool": "CBAKAZUEJBAFA2DCGBRS2WKJT3FNIMJBHTFL76AY7XMAVEINQNNIQWAO",
+      "factory": "CACUXRNBUFV7BFPKUDLVJFQI6H7EHHNSJPOFJSCWJCYUUYMORM6C63AL",
+      "factoryLabel": "poolFactory v2.1",
+      "backstop": "CCS4AZ5ORM6VLLPJTJUFRNXWBMHOO3L5WHHRPL2ZMILE35ZDMQFHOQMJ",
+      "via": "reward-zone"
+    },
+    {
+      "pool": "CAJJZSGMMM3PD7N33TAPHGBUGTB43OC73HVIK2L2G6BNGGGYOSSYBXBD",
+      "factory": "published",
+      "factoryLabel": "FixedV2",
+      "backstop": null,
+      "via": "published"
+    },
+    {
+      "pool": "CCCCIQSDILITHMM7PBSLVDT5MISSY7R26MNZXCX4H7J5JQ5FPIYOGYFS",
+      "factory": "published",
+      "factoryLabel": "YieldBloxV2",
+      "backstop": null,
+      "via": "published"
+    }
+  ],
+  "report": {
+    "schema": "https://sik/lending-risk-lab/report/v0",
+    "generatedAt": "2026-11-08T08:00:30.631Z",
+    "network": "public",
+    "mode": "replay",
+    "asOfLedger": 65367757,
+    "params": {
+      "movePct": 0.5,
+      "thinAskDepthUsd": 25000,
+      "cheapToMoveMaxUsd": 1000,
+      "wideStaleSeconds": 600
+    },
+    "factories": [
+      "CCZD6ESMOGMPWH2KRO4O7RGTAPGTUPFWFQBELQSS7ZUK63V3TZWETGAG",
+      "CDSYOAVXFY7SM5S64IZPPPYB4GVGGLMQVFREPSQQEZVIWXX5R23G4QSU",
+      "CACUXRNBUFV7BFPKUDLVJFQI6H7EHHNSJPOFJSCWJCYUUYMORM6C63AL"
+    ],
+    "poolCount": 8,
+    "pools": [
+      {
+        "pool": "CAQF5KNOFIGRI24NQRRGUPD46Q45MGMXZMRTQFXS25Y4NZVNPT34GM6S",
+        "version": "v1",
+        "name": "ReflectorFusion",
+        "statusName": "admin_frozen",
+        "borrowingEnabled": false,
+        "oracle": "CCG7LQDH6VA2T6XNM3XAOFEORHNPZNXLP4QQSXACYXBO7D42U3DGBKP5",
+        "oracleResolution": {
+          "oracle": "CCG7LQDH6VA2T6XNM3XAOFEORHNPZNXLP4QQSXACYXBO7D42U3DGBKP5",
+          "kind": "sep40-other",
+          "wasmHash": "b9984bb4355dc0502e9bf2447a9b821b93649285d8d56a1a11fa51e9060d06d0",
+          "baseAsset": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+          "decimals": 14,
+          "maxAgeSeconds": null,
+          "resolutionSeconds": null,
+          "sourceCount": null,
+          "crossSourceMedian": null,
+          "perAsset": {},
+          "notes": [
+            "SEP-40-shaped oracle of an unrecognised build; window/source semantics not determined"
+          ]
+        },
+        "reserves": [
+          {
+            "asset": "CBLLEW7HD2RWATVSMLAGWM4G3WCHSHDJ25ALP4DI6LULV5TU35N2CIZA",
+            "symbol": "XRF",
+            "index": 0,
+            "enabled": true,
+            "usableAsCollateral": false,
+            "cFactor": 0,
+            "suppliedUsd": 23.831755575596127,
+            "borrowedUsd": 0.011227917272731182,
+            "borrowableAgainstUsd": 0,
+            "priceUsd": 0.06118268830582,
+            "depth": {
+              "asset": "CBLLEW7HD2RWATVSMLAGWM4G3WCHSHDJ25ALP4DI6LULV5TU35N2CIZA",
+              "quote": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+              "referencePrice": 0.04274495,
+              "askDepthAsset": 2693.7412861861203,
+              "bidDepthAsset": 0,
+              "costToMoveUp": 169.24276549499976,
+              "sdexCostToMoveUp": 0,
+              "costToMoveDown": null,
+              "venues": [
+                {
+                  "venue": "sdex",
+                  "id": "orderbook",
+                  "poolType": "orderbook",
+                  "modelled": true,
+                  "feeFraction": null,
+                  "reserveAsset": null,
+                  "reserveQuote": null,
+                  "spotPrice": 0.04274495,
+                  "costToMoveUp": 0,
+                  "depthAsset": 0,
+                  "note": "SDEX resting asks consumed cheapest-first up to the target"
+                },
+                {
+                  "venue": "classic-amm",
+                  "id": "ca86b534198c097c4cf3a03f04e069b3c2a4bf8ab13d904aa6123b16c54b79b0",
+                  "poolType": "constant_product",
+                  "modelled": true,
+                  "feeFraction": 0.003,
+                  "reserveAsset": 3990.5395972,
+                  "reserveQuote": 243.4588724,
+                  "spotPrice": 0.06100901055356654,
+                  "costToMoveUp": 6.1342779801611576,
+                  "depthAsset": 97.78890766184213,
+                  "note": "classic constant-product pool (Horizon), fee retained in pool"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CB7FKGSTHP75ORTIZGGMVUTQLEMVTSEOI4QORQPCABJSGTAATDFCE2YV",
+                  "feeFraction": 0.003,
+                  "reserveAsset": 113247.6186676,
+                  "reserveQuote": 6931.5914269,
+                  "spotPrice": 0.061207392335951336,
+                  "poolType": "constant_product",
+                  "modelled": true,
+                  "costToMoveUp": 163.1084875148386,
+                  "depthAsset": 2595.952378524278,
+                  "note": "Aquarius constant-product pool, reserves read on-chain"
+                }
+              ],
+              "method": "sum over venues of quote spent to move each venue's marginal price to ref*(1+0.5); SDEX asks cheapest-first, constant-product pools in closed form (fee retained)",
+              "source": "sdex+amm",
+              "notes": [
+                "direct pairs only; excludes unmodelled AMM pools, multi-hop routes and the feed's volume-weighting window; a sum over modelled venues, not a floor on moving a volume-weighted feed"
+              ]
+            },
+            "costToManipulateUsd": 169.24276549499976,
+            "movePct": 0.5,
+            "manipulabilityRatio": null,
+            "manipulable": false,
+            "flags": [
+              "NO_CROSS_SOURCE_MEDIAN",
+              "ORACLE_NOT_LEGIBLE",
+              "THIN_ASK_DEPTH",
+              "CHEAP_TO_MOVE"
+            ],
+            "estimates": [
+              "cost-to-move +50% ≈ $169.24 [E, lower bound: SDEX $0.00 + classic AMM $6.13 + Aquarius CP $163.11]",
+              "ask depth within band ≈ $164.81 [E, SDEX + modelled AMM pools]"
+            ]
+          },
+          {
+            "asset": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+            "symbol": "USDC",
+            "index": 1,
+            "enabled": true,
+            "usableAsCollateral": true,
+            "cFactor": 0.95,
+            "suppliedUsd": 1275.7014517875489,
+            "borrowedUsd": 212.86639000029578,
+            "borrowableAgainstUsd": 43.15471926410373,
+            "priceUsd": 1,
+            "depth": {
+              "asset": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+              "quote": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+              "referencePrice": 1,
+              "askDepthAsset": 0,
+              "bidDepthAsset": 0,
+              "costToMoveUp": null,
+              "sdexCostToMoveUp": null,
+              "costToMoveDown": null,
+              "venues": [],
+              "method": "none",
+              "source": "none",
+              "notes": [
+                "asset is the oracle base asset; priced at 1 by construction, no manipulation surface"
+              ]
+            },
+            "costToManipulateUsd": null,
+            "movePct": 0.5,
+            "manipulabilityRatio": null,
+            "manipulable": false,
+            "flags": [
+              "NO_CROSS_SOURCE_MEDIAN",
+              "ORACLE_NOT_LEGIBLE"
+            ],
+            "estimates": []
+          },
+          {
+            "asset": "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA",
+            "symbol": "XLM",
+            "index": 2,
+            "enabled": true,
+            "usableAsCollateral": true,
+            "cFactor": 0.75,
+            "suppliedUsd": 19.33419160578021,
+            "borrowedUsd": 0,
+            "borrowableAgainstUsd": 1086.6555894455767,
+            "priceUsd": 0.1506029982367,
+            "depth": {
+              "asset": "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA",
+              "quote": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+              "referencePrice": 0.150791,
+              "askDepthAsset": 7568020.601501408,
+              "bidDepthAsset": 0,
+              "costToMoveUp": 1322331.4645908314,
+              "sdexCostToMoveUp": 473242.36647726415,
+              "costToMoveDown": null,
+              "venues": [
+                {
+                  "venue": "sdex",
+                  "id": "orderbook",
+                  "poolType": "orderbook",
+                  "modelled": true,
+                  "feeFraction": null,
+                  "reserveAsset": null,
+                  "reserveQuote": null,
+                  "spotPrice": 0.150791,
+                  "costToMoveUp": 473242.36647726415,
+                  "depthAsset": 2976604.0504302923,
+                  "note": "SDEX resting asks consumed cheapest-first up to the target"
+                },
+                {
+                  "venue": "classic-amm",
+                  "id": "a468d41d8e9b8f3c7209651608b74b7db7ac9952dcae0cdf24871d1d9c7b0088",
+                  "poolType": "constant_product",
+                  "modelled": true,
+                  "feeFraction": 0.003,
+                  "reserveAsset": 14674891.5331448,
+                  "reserveQuote": 2208638.4547189,
+                  "spotPrice": 0.15050458463222408,
+                  "costToMoveUp": 499702.47097291175,
+                  "depthAsset": 2700963.267347276,
+                  "note": "classic constant-product pool (Horizon), fee retained in pool"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CBBMQBNHB2FYVZYV7VNHOJHUMTFJLR4PUMRVQYNW6RHIKZO2NQMIBUCV",
+                  "feeFraction": 0.001,
+                  "reserveAsset": 6015257.8018877,
+                  "reserveQuote": 280756.9057983,
+                  "spotPrice": 0.046674126869540526,
+                  "poolType": "concentrated",
+                  "modelled": false,
+                  "costToMoveUp": null,
+                  "depthAsset": null,
+                  "note": "Aquarius concentrated pool: present, cost not modelled (LRL-022); not counted, so the total stays a lower bound"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CAQXW3WZKODG7DXFDFQ2VRY4EVTBBJLJ4PEQW7DBSZHXEJC7542HIRQH",
+                  "feeFraction": 0.001,
+                  "reserveAsset": 0,
+                  "reserveQuote": 0,
+                  "spotPrice": null,
+                  "poolType": "stable",
+                  "modelled": false,
+                  "costToMoveUp": null,
+                  "depthAsset": null,
+                  "note": "Aquarius stable pool: present, cost not modelled (LRL-022); not counted, so the total stays a lower bound"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CARCLMAPEV4GYZ3TTFJDQHSNC7PH4G22UIMMER6BZW5H2TYZWWMW7FOS",
+                  "feeFraction": 0.003,
+                  "reserveAsset": 105.1823399,
+                  "reserveQuote": 15.8085309,
+                  "spotPrice": 0.15029643678805438,
+                  "poolType": "constant_product",
+                  "modelled": true,
+                  "costToMoveUp": 3.59010117608078,
+                  "depthAsset": 19.418458872260587,
+                  "note": "Aquarius constant-product pool, reserves read on-chain"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CA6PUJLBYKZKUEKLZJMKBZLEKP2OTHANDEOWSFF44FTSYLKQPIICCJBE",
+                  "feeFraction": 0.001,
+                  "reserveAsset": 10298160.9366091,
+                  "reserveQuote": 1552331.3221831,
+                  "spotPrice": 0.1507386932228542,
+                  "poolType": "constant_product",
+                  "modelled": true,
+                  "costToMoveUp": 349383.0370394794,
+                  "depthAsset": 1890433.865264967,
+                  "note": "Aquarius constant-product pool, reserves read on-chain"
+                }
+              ],
+              "method": "sum over venues of quote spent to move each venue's marginal price to ref*(1+0.5); SDEX asks cheapest-first, constant-product pools in closed form (fee retained)",
+              "source": "sdex+amm",
+              "notes": [
+                "SDEX ask ladder exhausted before +50%: the standing book cannot reach the target; its share is the cost to clear the whole ask side",
+                "2 AMM pool(s) present but not modelled (stable/concentrated/disabled); not counted",
+                "direct pairs only; excludes unmodelled AMM pools, multi-hop routes and the feed's volume-weighting window; a sum over modelled venues, not a floor on moving a volume-weighted feed"
+              ]
+            },
+            "costToManipulateUsd": 1322331.4645908314,
+            "movePct": 0.5,
+            "manipulabilityRatio": 0.00082177246669527,
+            "manipulable": false,
+            "flags": [
+              "NO_CROSS_SOURCE_MEDIAN",
+              "ORACLE_NOT_LEGIBLE"
+            ],
+            "estimates": [
+              "cost-to-move +50% ≈ $1,322,331 [E, lower bound: SDEX $473,242 + classic AMM $499,702 + Aquarius CP $349,387; 2 unmodelled pool(s) not counted]",
+              "ask depth within band ≈ $1,139,767 [E, SDEX + modelled AMM pools]"
+            ]
+          }
+        ],
+        "flaggedReserves": 0,
+        "worstRatio": 0.00082177246669527
+      },
+      {
+        "pool": "CDE65QK2ROZ32V2LVLBOKYPX47TYMYO37Z6ASQTBRTBNK53C7C6QF4Y7",
+        "version": "v1",
+        "name": "FxDAO",
+        "statusName": "on_ice",
+        "borrowingEnabled": false,
+        "oracle": "CDCFT5QDCNRJFRXWTTQJSJPEILIKTH2AYBFBM5HJEXMEVRHT5CEM52D6",
+        "oracleResolution": {
+          "oracle": "CDCFT5QDCNRJFRXWTTQJSJPEILIKTH2AYBFBM5HJEXMEVRHT5CEM52D6",
+          "kind": "sep40-other",
+          "wasmHash": "1d1c90d3b0135abf7a31cfdd7ebc358eba9d6bf44bbdc7a04386318a19d8631e",
+          "baseAsset": null,
+          "decimals": 7,
+          "maxAgeSeconds": null,
+          "resolutionSeconds": null,
+          "sourceCount": null,
+          "crossSourceMedian": null,
+          "perAsset": {},
+          "notes": [
+            "SEP-40-shaped oracle of an unrecognised build; window/source semantics not determined",
+            "oracle base is a synthetic USD unit; SDEX depth measured against canonical USDC CCW67T…"
+          ]
+        },
+        "reserves": [
+          {
+            "asset": "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA",
+            "symbol": "XLM",
+            "index": 0,
+            "enabled": true,
+            "usableAsCollateral": true,
+            "cFactor": 0.8,
+            "suppliedUsd": 287.40032996140076,
+            "borrowedUsd": 0,
+            "borrowableAgainstUsd": 0,
+            "priceUsd": 0.1508647,
+            "depth": {
+              "asset": "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA",
+              "quote": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+              "referencePrice": 0.150791,
+              "askDepthAsset": 7568020.601501408,
+              "bidDepthAsset": 0,
+              "costToMoveUp": 1322331.4645908314,
+              "sdexCostToMoveUp": 473242.36647726415,
+              "costToMoveDown": null,
+              "venues": [
+                {
+                  "venue": "sdex",
+                  "id": "orderbook",
+                  "poolType": "orderbook",
+                  "modelled": true,
+                  "feeFraction": null,
+                  "reserveAsset": null,
+                  "reserveQuote": null,
+                  "spotPrice": 0.150791,
+                  "costToMoveUp": 473242.36647726415,
+                  "depthAsset": 2976604.0504302923,
+                  "note": "SDEX resting asks consumed cheapest-first up to the target"
+                },
+                {
+                  "venue": "classic-amm",
+                  "id": "a468d41d8e9b8f3c7209651608b74b7db7ac9952dcae0cdf24871d1d9c7b0088",
+                  "poolType": "constant_product",
+                  "modelled": true,
+                  "feeFraction": 0.003,
+                  "reserveAsset": 14674891.5331448,
+                  "reserveQuote": 2208638.4547189,
+                  "spotPrice": 0.15050458463222408,
+                  "costToMoveUp": 499702.47097291175,
+                  "depthAsset": 2700963.267347276,
+                  "note": "classic constant-product pool (Horizon), fee retained in pool"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CBBMQBNHB2FYVZYV7VNHOJHUMTFJLR4PUMRVQYNW6RHIKZO2NQMIBUCV",
+                  "feeFraction": 0.001,
+                  "reserveAsset": 6015257.8018877,
+                  "reserveQuote": 280756.9057983,
+                  "spotPrice": 0.046674126869540526,
+                  "poolType": "concentrated",
+                  "modelled": false,
+                  "costToMoveUp": null,
+                  "depthAsset": null,
+                  "note": "Aquarius concentrated pool: present, cost not modelled (LRL-022); not counted, so the total stays a lower bound"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CAQXW3WZKODG7DXFDFQ2VRY4EVTBBJLJ4PEQW7DBSZHXEJC7542HIRQH",
+                  "feeFraction": 0.001,
+                  "reserveAsset": 0,
+                  "reserveQuote": 0,
+                  "spotPrice": null,
+                  "poolType": "stable",
+                  "modelled": false,
+                  "costToMoveUp": null,
+                  "depthAsset": null,
+                  "note": "Aquarius stable pool: present, cost not modelled (LRL-022); not counted, so the total stays a lower bound"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CARCLMAPEV4GYZ3TTFJDQHSNC7PH4G22UIMMER6BZW5H2TYZWWMW7FOS",
+                  "feeFraction": 0.003,
+                  "reserveAsset": 105.1823399,
+                  "reserveQuote": 15.8085309,
+                  "spotPrice": 0.15029643678805438,
+                  "poolType": "constant_product",
+                  "modelled": true,
+                  "costToMoveUp": 3.59010117608078,
+                  "depthAsset": 19.418458872260587,
+                  "note": "Aquarius constant-product pool, reserves read on-chain"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CA6PUJLBYKZKUEKLZJMKBZLEKP2OTHANDEOWSFF44FTSYLKQPIICCJBE",
+                  "feeFraction": 0.001,
+                  "reserveAsset": 10298160.9366091,
+                  "reserveQuote": 1552331.3221831,
+                  "spotPrice": 0.1507386932228542,
+                  "poolType": "constant_product",
+                  "modelled": true,
+                  "costToMoveUp": 349383.0370394794,
+                  "depthAsset": 1890433.865264967,
+                  "note": "Aquarius constant-product pool, reserves read on-chain"
+                }
+              ],
+              "method": "sum over venues of quote spent to move each venue's marginal price to ref*(1+0.5); SDEX asks cheapest-first, constant-product pools in closed form (fee retained)",
+              "source": "sdex+amm",
+              "notes": [
+                "SDEX ask ladder exhausted before +50%: the standing book cannot reach the target; its share is the cost to clear the whole ask side",
+                "2 AMM pool(s) present but not modelled (stable/concentrated/disabled); not counted",
+                "direct pairs only; excludes unmodelled AMM pools, multi-hop routes and the feed's volume-weighting window; a sum over modelled venues, not a floor on moving a volume-weighted feed"
+              ]
+            },
+            "costToManipulateUsd": 1322331.4645908314,
+            "movePct": 0.5,
+            "manipulabilityRatio": null,
+            "manipulable": false,
+            "flags": [
+              "NO_CROSS_SOURCE_MEDIAN",
+              "ORACLE_NOT_LEGIBLE"
+            ],
+            "estimates": [
+              "cost-to-move +50% ≈ $1,322,331 [E, lower bound: SDEX $473,242 + classic AMM $499,702 + Aquarius CP $349,387; 2 unmodelled pool(s) not counted]",
+              "ask depth within band ≈ $1,141,747 [E, SDEX + modelled AMM pools]"
+            ]
+          },
+          {
+            "asset": "CDIKURWHYS4FFTR5KOQK6MBFZA2K3E26WGBQI6PXBYWZ4XIOPJHDFJKP",
+            "symbol": "USDx",
+            "index": 1,
+            "enabled": true,
+            "usableAsCollateral": true,
+            "cFactor": 0.8,
+            "suppliedUsd": null,
+            "borrowedUsd": null,
+            "borrowableAgainstUsd": 287.40032996140076,
+            "priceUsd": null,
+            "depth": null,
+            "costToManipulateUsd": null,
+            "movePct": 0.5,
+            "manipulabilityRatio": null,
+            "manipulable": false,
+            "flags": [
+              "NO_CROSS_SOURCE_MEDIAN",
+              "ORACLE_NOT_LEGIBLE",
+              "UNPRICEABLE"
+            ],
+            "estimates": []
+          },
+          {
+            "asset": "CBN3NCJSMOQTC6SPEYK3A44NU4VS3IPKTARJLI3Y77OH27EWBY36TP7U",
+            "symbol": "EURx",
+            "index": 2,
+            "enabled": true,
+            "usableAsCollateral": true,
+            "cFactor": 0.8,
+            "suppliedUsd": null,
+            "borrowedUsd": null,
+            "borrowableAgainstUsd": 287.40032996140076,
+            "priceUsd": null,
+            "depth": null,
+            "costToManipulateUsd": null,
+            "movePct": 0.5,
+            "manipulabilityRatio": null,
+            "manipulable": false,
+            "flags": [
+              "NO_CROSS_SOURCE_MEDIAN",
+              "ORACLE_NOT_LEGIBLE",
+              "UNPRICEABLE"
+            ],
+            "estimates": []
+          },
+          {
+            "asset": "CBCO65UOWXY2GR66GOCMCN6IU3Y45TXCPBY3FLUNL4AOUMOCKVIVV6JC",
+            "symbol": "GBPx",
+            "index": 3,
+            "enabled": true,
+            "usableAsCollateral": true,
+            "cFactor": 0.8,
+            "suppliedUsd": null,
+            "borrowedUsd": null,
+            "borrowableAgainstUsd": 287.40032996140076,
+            "priceUsd": null,
+            "depth": null,
+            "costToManipulateUsd": null,
+            "movePct": 0.5,
+            "manipulabilityRatio": null,
+            "manipulable": false,
+            "flags": [
+              "NO_CROSS_SOURCE_MEDIAN",
+              "ORACLE_NOT_LEGIBLE",
+              "UNPRICEABLE"
+            ],
+            "estimates": []
+          }
+        ],
+        "flaggedReserves": 0,
+        "worstRatio": null
+      },
+      {
+        "pool": "CBVOPI6QC6OWVCOEZDCFELAGQNAOHUS4CWOKAVADKQZXVSWR2R5IAKO7",
+        "version": "v1",
+        "name": "ClickPesa DebtFund Managed",
+        "statusName": "admin_frozen",
+        "borrowingEnabled": false,
+        "oracle": "CDJTUBIVR343FHRIYEYJVGMYROVZFMLBDCV74LOF3V565CYPRLEA4NXI",
+        "oracleResolution": {
+          "oracle": "CDJTUBIVR343FHRIYEYJVGMYROVZFMLBDCV74LOF3V565CYPRLEA4NXI",
+          "kind": "sep40-other",
+          "wasmHash": "7d0a101931e1321c8a9f54b616610b7b301d1930251d611c22b08d0cac8e1a5d",
+          "baseAsset": null,
+          "decimals": 14,
+          "maxAgeSeconds": null,
+          "resolutionSeconds": null,
+          "sourceCount": null,
+          "crossSourceMedian": null,
+          "perAsset": {},
+          "notes": [
+            "SEP-40-shaped oracle of an unrecognised build; window/source semantics not determined",
+            "oracle base is a synthetic USD unit; SDEX depth measured against canonical USDC CCW67T…"
+          ]
+        },
+        "reserves": [
+          {
+            "asset": "CA2Q5JMZZKOLVD3O446BP3IFU6EIZ5PKRHAJ22S67LTRVOYVLHLN2B3V",
+            "symbol": "CPCT",
+            "index": 0,
+            "enabled": true,
+            "usableAsCollateral": true,
+            "cFactor": 0.98,
+            "suppliedUsd": null,
+            "borrowedUsd": null,
+            "borrowableAgainstUsd": 0,
+            "priceUsd": null,
+            "depth": null,
+            "costToManipulateUsd": null,
+            "movePct": 0.5,
+            "manipulabilityRatio": null,
+            "manipulable": false,
+            "flags": [
+              "NO_CROSS_SOURCE_MEDIAN",
+              "ORACLE_NOT_LEGIBLE",
+              "UNPRICEABLE"
+            ],
+            "estimates": []
+          },
+          {
+            "asset": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+            "symbol": "USDC",
+            "index": 1,
+            "enabled": true,
+            "usableAsCollateral": false,
+            "cFactor": 0,
+            "suppliedUsd": null,
+            "borrowedUsd": null,
+            "borrowableAgainstUsd": 0,
+            "priceUsd": null,
+            "depth": null,
+            "costToManipulateUsd": null,
+            "movePct": 0.5,
+            "manipulabilityRatio": null,
+            "manipulable": false,
+            "flags": [
+              "NO_CROSS_SOURCE_MEDIAN",
+              "ORACLE_NOT_LEGIBLE",
+              "UNPRICEABLE"
+            ],
+            "estimates": []
+          }
+        ],
+        "flaggedReserves": 0,
+        "worstRatio": null
+      },
+      {
+        "pool": "CBP7NO6F7FRDHSOFQBT2L2UWYIZ2PU76JKVRYAQTG3KZSQLYAOKIF2WB",
+        "version": "v1",
+        "name": "YieldBlox",
+        "statusName": "frozen",
+        "borrowingEnabled": false,
+        "oracle": "CBWL56K3NK6XHUNTKDZNSEL37FR5CZMB6PF33KXSNHIDD5LLD4OT6IXB",
+        "oracleResolution": {
+          "oracle": "CBWL56K3NK6XHUNTKDZNSEL37FR5CZMB6PF33KXSNHIDD5LLD4OT6IXB",
+          "kind": "sep40-other",
+          "wasmHash": "bda5a770922d2974dc0ef0919c9b1c854baef96c1dc615a908ece4d63ef48cc9",
+          "baseAsset": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+          "decimals": 14,
+          "maxAgeSeconds": null,
+          "resolutionSeconds": null,
+          "sourceCount": null,
+          "crossSourceMedian": null,
+          "perAsset": {},
+          "notes": [
+            "SEP-40-shaped oracle of an unrecognised build; window/source semantics not determined"
+          ]
+        },
+        "reserves": [
+          {
+            "asset": "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA",
+            "symbol": "XLM",
+            "index": 0,
+            "enabled": true,
+            "usableAsCollateral": true,
+            "cFactor": 0.75,
+            "suppliedUsd": 55.46149167818165,
+            "borrowedUsd": 0.7659975768906693,
+            "borrowableAgainstUsd": 603.8497901451594,
+            "priceUsd": 0.1506029982367,
+            "depth": {
+              "asset": "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA",
+              "quote": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+              "referencePrice": 0.150791,
+              "askDepthAsset": 7568020.601501408,
+              "bidDepthAsset": 0,
+              "costToMoveUp": 1322331.4645908314,
+              "sdexCostToMoveUp": 473242.36647726415,
+              "costToMoveDown": null,
+              "venues": [
+                {
+                  "venue": "sdex",
+                  "id": "orderbook",
+                  "poolType": "orderbook",
+                  "modelled": true,
+                  "feeFraction": null,
+                  "reserveAsset": null,
+                  "reserveQuote": null,
+                  "spotPrice": 0.150791,
+                  "costToMoveUp": 473242.36647726415,
+                  "depthAsset": 2976604.0504302923,
+                  "note": "SDEX resting asks consumed cheapest-first up to the target"
+                },
+                {
+                  "venue": "classic-amm",
+                  "id": "a468d41d8e9b8f3c7209651608b74b7db7ac9952dcae0cdf24871d1d9c7b0088",
+                  "poolType": "constant_product",
+                  "modelled": true,
+                  "feeFraction": 0.003,
+                  "reserveAsset": 14674891.5331448,
+                  "reserveQuote": 2208638.4547189,
+                  "spotPrice": 0.15050458463222408,
+                  "costToMoveUp": 499702.47097291175,
+                  "depthAsset": 2700963.267347276,
+                  "note": "classic constant-product pool (Horizon), fee retained in pool"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CBBMQBNHB2FYVZYV7VNHOJHUMTFJLR4PUMRVQYNW6RHIKZO2NQMIBUCV",
+                  "feeFraction": 0.001,
+                  "reserveAsset": 6015257.8018877,
+                  "reserveQuote": 280756.9057983,
+                  "spotPrice": 0.046674126869540526,
+                  "poolType": "concentrated",
+                  "modelled": false,
+                  "costToMoveUp": null,
+                  "depthAsset": null,
+                  "note": "Aquarius concentrated pool: present, cost not modelled (LRL-022); not counted, so the total stays a lower bound"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CAQXW3WZKODG7DXFDFQ2VRY4EVTBBJLJ4PEQW7DBSZHXEJC7542HIRQH",
+                  "feeFraction": 0.001,
+                  "reserveAsset": 0,
+                  "reserveQuote": 0,
+                  "spotPrice": null,
+                  "poolType": "stable",
+                  "modelled": false,
+                  "costToMoveUp": null,
+                  "depthAsset": null,
+                  "note": "Aquarius stable pool: present, cost not modelled (LRL-022); not counted, so the total stays a lower bound"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CARCLMAPEV4GYZ3TTFJDQHSNC7PH4G22UIMMER6BZW5H2TYZWWMW7FOS",
+                  "feeFraction": 0.003,
+                  "reserveAsset": 105.1823399,
+                  "reserveQuote": 15.8085309,
+                  "spotPrice": 0.15029643678805438,
+                  "poolType": "constant_product",
+                  "modelled": true,
+                  "costToMoveUp": 3.59010117608078,
+                  "depthAsset": 19.418458872260587,
+                  "note": "Aquarius constant-product pool, reserves read on-chain"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CA6PUJLBYKZKUEKLZJMKBZLEKP2OTHANDEOWSFF44FTSYLKQPIICCJBE",
+                  "feeFraction": 0.001,
+                  "reserveAsset": 10298160.9366091,
+                  "reserveQuote": 1552331.3221831,
+                  "spotPrice": 0.1507386932228542,
+                  "poolType": "constant_product",
+                  "modelled": true,
+                  "costToMoveUp": 349383.0370394794,
+                  "depthAsset": 1890433.865264967,
+                  "note": "Aquarius constant-product pool, reserves read on-chain"
+                }
+              ],
+              "method": "sum over venues of quote spent to move each venue's marginal price to ref*(1+0.5); SDEX asks cheapest-first, constant-product pools in closed form (fee retained)",
+              "source": "sdex+amm",
+              "notes": [
+                "SDEX ask ladder exhausted before +50%: the standing book cannot reach the target; its share is the cost to clear the whole ask side",
+                "2 AMM pool(s) present but not modelled (stable/concentrated/disabled); not counted",
+                "direct pairs only; excludes unmodelled AMM pools, multi-hop routes and the feed's volume-weighting window; a sum over modelled venues, not a floor on moving a volume-weighted feed"
+              ]
+            },
+            "costToManipulateUsd": 1322331.4645908314,
+            "movePct": 0.5,
+            "manipulabilityRatio": 0.0004566553896015841,
+            "manipulable": false,
+            "flags": [
+              "NO_CROSS_SOURCE_MEDIAN",
+              "ORACLE_NOT_LEGIBLE"
+            ],
+            "estimates": [
+              "cost-to-move +50% ≈ $1,322,331 [E, lower bound: SDEX $473,242 + classic AMM $499,702 + Aquarius CP $349,387; 2 unmodelled pool(s) not counted]",
+              "ask depth within band ≈ $1,139,767 [E, SDEX + modelled AMM pools]"
+            ]
+          },
+          {
+            "asset": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+            "symbol": "USDC",
+            "index": 1,
+            "enabled": true,
+            "usableAsCollateral": true,
+            "cFactor": 0.95,
+            "suppliedUsd": 467.7439342786545,
+            "borrowedUsd": 60.54473094147316,
+            "borrowableAgainstUsd": 251.34608090926912,
+            "priceUsd": 1.0006000727598,
+            "depth": {
+              "asset": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+              "quote": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+              "referencePrice": 1,
+              "askDepthAsset": 0,
+              "bidDepthAsset": 0,
+              "costToMoveUp": null,
+              "sdexCostToMoveUp": null,
+              "costToMoveDown": null,
+              "venues": [],
+              "method": "none",
+              "source": "none",
+              "notes": [
+                "asset is the oracle base asset; priced at 1 by construction, no manipulation surface"
+              ]
+            },
+            "costToManipulateUsd": null,
+            "movePct": 0.5,
+            "manipulabilityRatio": null,
+            "manipulable": false,
+            "flags": [
+              "NO_CROSS_SOURCE_MEDIAN",
+              "ORACLE_NOT_LEGIBLE"
+            ],
+            "estimates": []
+          },
+          {
+            "asset": "CDTKPWPLOURQA2SGTKTUQOWRCBZEORB4BWBOMJ3D3ZTQQSGE5F6JBQLV",
+            "symbol": "EURC",
+            "index": 2,
+            "enabled": true,
+            "usableAsCollateral": true,
+            "cFactor": 0.9,
+            "suppliedUsd": 50.16678922324909,
+            "borrowedUsd": 0.37019425639953946,
+            "borrowableAgainstUsd": 608.7486892796009,
+            "priceUsd": 1.10244096345393,
+            "depth": {
+              "asset": "CDTKPWPLOURQA2SGTKTUQOWRCBZEORB4BWBOMJ3D3ZTQQSGE5F6JBQLV",
+              "quote": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+              "referencePrice": 1.1026650500000001,
+              "askDepthAsset": 220909.07039607517,
+              "bidDepthAsset": 0,
+              "costToMoveUp": 247028.16399452076,
+              "sdexCostToMoveUp": 246383.58666068083,
+              "costToMoveDown": null,
+              "venues": [
+                {
+                  "venue": "sdex",
+                  "id": "orderbook",
+                  "poolType": "orderbook",
+                  "modelled": true,
+                  "feeFraction": null,
+                  "reserveAsset": null,
+                  "reserveQuote": null,
+                  "spotPrice": 1.1026650500000001,
+                  "costToMoveUp": 246383.58666068083,
+                  "depthAsset": 220433.32365130004,
+                  "note": "SDEX resting asks consumed cheapest-first up to the target"
+                },
+                {
+                  "venue": "classic-amm",
+                  "id": "328306d8d623aa358415f29fca051afbbe8f0c591c28bbcb78e80907deffb2a7",
+                  "poolType": "constant_product",
+                  "modelled": true,
+                  "feeFraction": 0.003,
+                  "reserveAsset": 2156.6873009,
+                  "reserveQuote": 2381.0751862,
+                  "spotPrice": 1.10404284627,
+                  "costToMoveUp": 534.1155019830242,
+                  "depthAsset": 394.17523181004117,
+                  "note": "classic constant-product pool (Horizon), fee retained in pool"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CAJAQRYP5NQKLK6DJNTI4AVH3MXL3GYU7LYKT7JWMMRD7PFNF64RV6BM",
+                  "feeFraction": 0.0001,
+                  "reserveAsset": 21.0079546,
+                  "reserveQuote": 226.6907709,
+                  "spotPrice": 10.790711195653477,
+                  "poolType": "stable",
+                  "modelled": false,
+                  "costToMoveUp": null,
+                  "depthAsset": null,
+                  "note": "Aquarius stable pool: present, cost not modelled (LRL-022); not counted, so the total stays a lower bound"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CDTSE6RLRI7ZO25JSER6E4SQR4PHJJNONEGS5HDJ3Y6LAKECRZKYN5CA",
+                  "feeFraction": 0.003,
+                  "reserveAsset": 75926.500637,
+                  "reserveQuote": 26711.8734226,
+                  "spotPrice": 0.35181225525337784,
+                  "poolType": "concentrated",
+                  "modelled": false,
+                  "costToMoveUp": null,
+                  "depthAsset": null,
+                  "note": "Aquarius concentrated pool: present, cost not modelled (LRL-022); not counted, so the total stays a lower bound"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CB37QM6EHVBDDNK7MAVQESV7WPLKV6G36TR7MHAOYWPZXLPQUWSDOK4E",
+                  "feeFraction": 0.003,
+                  "reserveAsset": 445.0662177,
+                  "reserveQuote": 490.7575283,
+                  "spotPrice": 1.10266182600001,
+                  "poolType": "constant_product",
+                  "modelled": true,
+                  "costToMoveUp": 110.46183185689634,
+                  "depthAsset": 81.57151296508158,
+                  "note": "Aquarius constant-product pool, reserves read on-chain"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CCQ6SUAEW4REXTXI5ZL7F2UNXTZTQAORQIPCCNWQWT3SGNYWZTTDLFTT",
+                  "feeFraction": 0.005,
+                  "reserveAsset": 1.6199317,
+                  "reserveQuote": 2.0160064,
+                  "spotPrice": 1.244500863832716,
+                  "poolType": "stable",
+                  "modelled": false,
+                  "costToMoveUp": null,
+                  "depthAsset": null,
+                  "note": "Aquarius stable pool: present, cost not modelled (LRL-022); not counted, so the total stays a lower bound"
+                }
+              ],
+              "method": "sum over venues of quote spent to move each venue's marginal price to ref*(1+0.5); SDEX asks cheapest-first, constant-product pools in closed form (fee retained)",
+              "source": "sdex+amm",
+              "notes": [
+                "3 AMM pool(s) present but not modelled (stable/concentrated/disabled); not counted",
+                "direct pairs only; excludes unmodelled AMM pools, multi-hop routes and the feed's volume-weighting window; a sum over modelled venues, not a floor on moving a volume-weighted feed"
+              ]
+            },
+            "costToManipulateUsd": 247028.16399452076,
+            "movePct": 0.5,
+            "manipulabilityRatio": 0.002464288603517708,
+            "manipulable": false,
+            "flags": [
+              "NO_CROSS_SOURCE_MEDIAN",
+              "ORACLE_NOT_LEGIBLE"
+            ],
+            "estimates": [
+              "cost-to-move +50% ≈ $247,028 [E, lower bound: SDEX $246,384 + classic AMM $534.12 + Aquarius CP $110.46; 3 unmodelled pool(s) not counted]",
+              "ask depth within band ≈ $243,539 [E, SDEX + modelled AMM pools]"
+            ]
+          },
+          {
+            "asset": "CAUIKL3IYGMERDRUN6YSCLWVAKIFG5Q4YJHUKM4S4NJZQIA3BAS6OJPK",
+            "symbol": "AQUA",
+            "index": 3,
+            "enabled": true,
+            "usableAsCollateral": false,
+            "cFactor": 0,
+            "suppliedUsd": 147.04186645093432,
+            "borrowedUsd": 0.18787460980578757,
+            "borrowableAgainstUsd": 0,
+            "priceUsd": 0.00025234188758,
+            "depth": {
+              "asset": "CAUIKL3IYGMERDRUN6YSCLWVAKIFG5Q4YJHUKM4S4NJZQIA3BAS6OJPK",
+              "quote": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+              "referencePrice": 0.0002518,
+              "askDepthAsset": 251407004.32146448,
+              "bidDepthAsset": 0,
+              "costToMoveUp": 74542.43813466594,
+              "sdexCostToMoveUp": 23762.32551237132,
+              "costToMoveDown": null,
+              "venues": [
+                {
+                  "venue": "sdex",
+                  "id": "orderbook",
+                  "poolType": "orderbook",
+                  "modelled": true,
+                  "feeFraction": null,
+                  "reserveAsset": null,
+                  "reserveQuote": null,
+                  "spotPrice": 0.0002518,
+                  "costToMoveUp": 23762.32551237132,
+                  "depthAsset": 87342205.90637118,
+                  "note": "SDEX resting asks consumed cheapest-first up to the target"
+                },
+                {
+                  "venue": "classic-amm",
+                  "id": "0b8aafefa1a40476e886929db7ad9ea038a5ade60584737c04045c6d018871f4",
+                  "poolType": "constant_product",
+                  "modelled": true,
+                  "feeFraction": 0.003,
+                  "reserveAsset": 61154326.2520821,
+                  "reserveQuote": 15430.7713369,
+                  "spotPrice": 0.00025232509754572976,
+                  "costToMoveUp": 3453.492932934497,
+                  "depthAsset": 11156274.17415122,
+                  "note": "classic constant-product pool (Horizon), fee retained in pool"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CBRUQ7I6C6OGHMDYWD6XQUZFB6KJ3LLPNE34EPKSPFZ2YMBJ2GIWYYZ7",
+                  "feeFraction": 0.003,
+                  "reserveAsset": 198586625.1246065,
+                  "reserveQuote": 10081.6922454,
+                  "spotPrice": 0.00005076722684155629,
+                  "poolType": "concentrated",
+                  "modelled": false,
+                  "costToMoveUp": null,
+                  "depthAsset": null,
+                  "note": "Aquarius concentrated pool: present, cost not modelled (LRL-022); not counted, so the total stays a lower bound"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CCP3PPN6A5GRAGZTQAXYWSROV4QQMEE3FOR2IXSYYVOXCXPMZRB2QAWZ",
+                  "feeFraction": 0.01,
+                  "reserveAsset": 196308.1326633,
+                  "reserveQuote": 50.0134936,
+                  "spotPrice": 0.0002547703598494372,
+                  "poolType": "constant_product",
+                  "modelled": true,
+                  "costToMoveUp": 10.936860223180684,
+                  "depthAsset": 34935.737049901305,
+                  "note": "Aquarius constant-product pool, reserves read on-chain"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CA6GAFOJCW4MGQQBUCQUSA3CLIH25G4SNKB2JHYKZCVWZTNW5VXMSC4O",
+                  "feeFraction": 0.003,
+                  "reserveAsset": 837417859.6930288,
+                  "reserveQuote": 211236.688399,
+                  "spotPrice": 0.00025224765146092393,
+                  "poolType": "constant_product",
+                  "modelled": true,
+                  "costToMoveUp": 47315.68282913694,
+                  "depthAsset": 152873588.50389218,
+                  "note": "Aquarius constant-product pool, reserves read on-chain"
+                }
+              ],
+              "method": "sum over venues of quote spent to move each venue's marginal price to ref*(1+0.5); SDEX asks cheapest-first, constant-product pools in closed form (fee retained)",
+              "source": "sdex+amm",
+              "notes": [
+                "1 AMM pool(s) present but not modelled (stable/concentrated/disabled); not counted",
+                "direct pairs only; excludes unmodelled AMM pools, multi-hop routes and the feed's volume-weighting window; a sum over modelled venues, not a floor on moving a volume-weighted feed"
+              ]
+            },
+            "costToManipulateUsd": 74542.43813466594,
+            "movePct": 0.5,
+            "manipulabilityRatio": null,
+            "manipulable": false,
+            "flags": [
+              "NO_CROSS_SOURCE_MEDIAN",
+              "ORACLE_NOT_LEGIBLE"
+            ],
+            "estimates": [
+              "cost-to-move +50% ≈ $74,542 [E, lower bound: SDEX $23,762 + classic AMM $3,453 + Aquarius CP $47,327; 1 unmodelled pool(s) not counted]",
+              "ask depth within band ≈ $63,441 [E, SDEX + modelled AMM pools]"
+            ]
+          }
+        ],
+        "flaggedReserves": 0,
+        "worstRatio": 0.002464288603517708
+      },
+      {
+        "pool": "CDVQVKOY2YSXS2IC7KN6MNASSHPAO7UN2UR2ON4OI2SKMFJNVAMDX6DP",
+        "version": "v1",
+        "name": "Fixed XLM-USDC",
+        "statusName": "on_ice",
+        "borrowingEnabled": false,
+        "oracle": "CATKK5ZNJCKQQWTUWIUFZMY6V6MOQUGSTFSXMNQZHVJHYF7GVV36FB3Y",
+        "oracleResolution": {
+          "oracle": "CATKK5ZNJCKQQWTUWIUFZMY6V6MOQUGSTFSXMNQZHVJHYF7GVV36FB3Y",
+          "kind": "sep40-other",
+          "wasmHash": "a7463634674ca764401e713e4e29aef4e8521877f76ab78b1e91bea9d46ec6bb",
+          "baseAsset": null,
+          "decimals": 7,
+          "maxAgeSeconds": null,
+          "resolutionSeconds": null,
+          "sourceCount": null,
+          "crossSourceMedian": null,
+          "perAsset": {},
+          "notes": [
+            "SEP-40-shaped oracle of an unrecognised build; window/source semantics not determined",
+            "oracle base is a synthetic USD unit; SDEX depth measured against canonical USDC CCW67T…"
+          ]
+        },
+        "reserves": [
+          {
+            "asset": "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA",
+            "symbol": "XLM",
+            "index": 0,
+            "enabled": true,
+            "usableAsCollateral": true,
+            "cFactor": 0.75,
+            "suppliedUsd": 33273.024053442576,
+            "borrowedUsd": 38.32471121094041,
+            "borrowableAgainstUsd": 3945.534920214719,
+            "priceUsd": 0.1508647,
+            "depth": {
+              "asset": "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA",
+              "quote": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+              "referencePrice": 0.150791,
+              "askDepthAsset": 7568020.601501408,
+              "bidDepthAsset": 0,
+              "costToMoveUp": 1322331.4645908314,
+              "sdexCostToMoveUp": 473242.36647726415,
+              "costToMoveDown": null,
+              "venues": [
+                {
+                  "venue": "sdex",
+                  "id": "orderbook",
+                  "poolType": "orderbook",
+                  "modelled": true,
+                  "feeFraction": null,
+                  "reserveAsset": null,
+                  "reserveQuote": null,
+                  "spotPrice": 0.150791,
+                  "costToMoveUp": 473242.36647726415,
+                  "depthAsset": 2976604.0504302923,
+                  "note": "SDEX resting asks consumed cheapest-first up to the target"
+                },
+                {
+                  "venue": "classic-amm",
+                  "id": "a468d41d8e9b8f3c7209651608b74b7db7ac9952dcae0cdf24871d1d9c7b0088",
+                  "poolType": "constant_product",
+                  "modelled": true,
+                  "feeFraction": 0.003,
+                  "reserveAsset": 14674891.5331448,
+                  "reserveQuote": 2208638.4547189,
+                  "spotPrice": 0.15050458463222408,
+                  "costToMoveUp": 499702.47097291175,
+                  "depthAsset": 2700963.267347276,
+                  "note": "classic constant-product pool (Horizon), fee retained in pool"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CBBMQBNHB2FYVZYV7VNHOJHUMTFJLR4PUMRVQYNW6RHIKZO2NQMIBUCV",
+                  "feeFraction": 0.001,
+                  "reserveAsset": 6015257.8018877,
+                  "reserveQuote": 280756.9057983,
+                  "spotPrice": 0.046674126869540526,
+                  "poolType": "concentrated",
+                  "modelled": false,
+                  "costToMoveUp": null,
+                  "depthAsset": null,
+                  "note": "Aquarius concentrated pool: present, cost not modelled (LRL-022); not counted, so the total stays a lower bound"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CAQXW3WZKODG7DXFDFQ2VRY4EVTBBJLJ4PEQW7DBSZHXEJC7542HIRQH",
+                  "feeFraction": 0.001,
+                  "reserveAsset": 0,
+                  "reserveQuote": 0,
+                  "spotPrice": null,
+                  "poolType": "stable",
+                  "modelled": false,
+                  "costToMoveUp": null,
+                  "depthAsset": null,
+                  "note": "Aquarius stable pool: present, cost not modelled (LRL-022); not counted, so the total stays a lower bound"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CARCLMAPEV4GYZ3TTFJDQHSNC7PH4G22UIMMER6BZW5H2TYZWWMW7FOS",
+                  "feeFraction": 0.003,
+                  "reserveAsset": 105.1823399,
+                  "reserveQuote": 15.8085309,
+                  "spotPrice": 0.15029643678805438,
+                  "poolType": "constant_product",
+                  "modelled": true,
+                  "costToMoveUp": 3.59010117608078,
+                  "depthAsset": 19.418458872260587,
+                  "note": "Aquarius constant-product pool, reserves read on-chain"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CA6PUJLBYKZKUEKLZJMKBZLEKP2OTHANDEOWSFF44FTSYLKQPIICCJBE",
+                  "feeFraction": 0.001,
+                  "reserveAsset": 10298160.9366091,
+                  "reserveQuote": 1552331.3221831,
+                  "spotPrice": 0.1507386932228542,
+                  "poolType": "constant_product",
+                  "modelled": true,
+                  "costToMoveUp": 349383.0370394794,
+                  "depthAsset": 1890433.865264967,
+                  "note": "Aquarius constant-product pool, reserves read on-chain"
+                }
+              ],
+              "method": "sum over venues of quote spent to move each venue's marginal price to ref*(1+0.5); SDEX asks cheapest-first, constant-product pools in closed form (fee retained)",
+              "source": "sdex+amm",
+              "notes": [
+                "SDEX ask ladder exhausted before +50%: the standing book cannot reach the target; its share is the cost to clear the whole ask side",
+                "2 AMM pool(s) present but not modelled (stable/concentrated/disabled); not counted",
+                "direct pairs only; excludes unmodelled AMM pools, multi-hop routes and the feed's volume-weighting window; a sum over modelled venues, not a floor on moving a volume-weighted feed"
+              ]
+            },
+            "costToManipulateUsd": 1322331.4645908314,
+            "movePct": 0.5,
+            "manipulabilityRatio": 0.002983771486853022,
+            "manipulable": false,
+            "flags": [
+              "NO_CROSS_SOURCE_MEDIAN",
+              "ORACLE_NOT_LEGIBLE"
+            ],
+            "estimates": [
+              "cost-to-move +50% ≈ $1,322,331 [E, lower bound: SDEX $473,242 + classic AMM $499,702 + Aquarius CP $349,387; 2 unmodelled pool(s) not counted]",
+              "ask depth within band ≈ $1,141,747 [E, SDEX + modelled AMM pools]"
+            ]
+          },
+          {
+            "asset": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+            "symbol": "USDC",
+            "index": 1,
+            "enabled": true,
+            "usableAsCollateral": true,
+            "cFactor": 0.95,
+            "suppliedUsd": 13189.954234203775,
+            "borrowedUsd": 9244.419313989056,
+            "borrowableAgainstUsd": 33234.69934223164,
+            "priceUsd": 1.0006,
+            "depth": {
+              "asset": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+              "quote": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+              "referencePrice": 1,
+              "askDepthAsset": 0,
+              "bidDepthAsset": 0,
+              "costToMoveUp": null,
+              "sdexCostToMoveUp": null,
+              "costToMoveDown": null,
+              "venues": [],
+              "method": "none",
+              "source": "none",
+              "notes": [
+                "asset is the oracle base asset; priced at 1 by construction, no manipulation surface"
+              ]
+            },
+            "costToManipulateUsd": null,
+            "movePct": 0.5,
+            "manipulabilityRatio": null,
+            "manipulable": false,
+            "flags": [
+              "NO_CROSS_SOURCE_MEDIAN",
+              "ORACLE_NOT_LEGIBLE"
+            ],
+            "estimates": []
+          }
+        ],
+        "flaggedReserves": 0,
+        "worstRatio": 0.002983771486853022
+      },
+      {
+        "pool": "CBAKAZUEJBAFA2DCGBRS2WKJT3FNIMJBHTFL76AY7XMAVEINQNNIQWAO",
+        "version": "v2",
+        "name": "Fixed v2.1",
+        "statusName": "admin_active",
+        "borrowingEnabled": true,
+        "oracle": "CCVTVW2CVA7JLH4ROQGP3CU4T3EXVCK66AZGSM4MUQPXAI4QHCZPOATS",
+        "oracleResolution": {
+          "oracle": "CCVTVW2CVA7JLH4ROQGP3CU4T3EXVCK66AZGSM4MUQPXAI4QHCZPOATS",
+          "kind": "blend-oracle-aggregator",
+          "wasmHash": "41df04894bf2d8291492326f7a6ab9c90a90cc9828e31990ce8aeeab42680bfd",
+          "baseAsset": null,
+          "decimals": 7,
+          "maxAgeSeconds": 900,
+          "resolutionSeconds": 300,
+          "sourceCount": 1,
+          "crossSourceMedian": false,
+          "perAsset": {},
+          "notes": [
+            "single upstream source: no cross-source median possible",
+            "oracle base is a synthetic USD unit; SDEX depth measured against canonical USDC CCW67T…"
+          ]
+        },
+        "reserves": [
+          {
+            "asset": "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA",
+            "symbol": "XLM",
+            "index": 0,
+            "enabled": true,
+            "usableAsCollateral": true,
+            "cFactor": 0.75,
+            "suppliedUsd": 88656.28556114559,
+            "borrowedUsd": 847.8529146934595,
+            "borrowableAgainstUsd": 13419.783320436545,
+            "priceUsd": 0.1508647,
+            "depth": {
+              "asset": "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA",
+              "quote": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+              "referencePrice": 0.150791,
+              "askDepthAsset": 7568020.601501408,
+              "bidDepthAsset": 0,
+              "costToMoveUp": 1322331.4645908314,
+              "sdexCostToMoveUp": 473242.36647726415,
+              "costToMoveDown": null,
+              "venues": [
+                {
+                  "venue": "sdex",
+                  "id": "orderbook",
+                  "poolType": "orderbook",
+                  "modelled": true,
+                  "feeFraction": null,
+                  "reserveAsset": null,
+                  "reserveQuote": null,
+                  "spotPrice": 0.150791,
+                  "costToMoveUp": 473242.36647726415,
+                  "depthAsset": 2976604.0504302923,
+                  "note": "SDEX resting asks consumed cheapest-first up to the target"
+                },
+                {
+                  "venue": "classic-amm",
+                  "id": "a468d41d8e9b8f3c7209651608b74b7db7ac9952dcae0cdf24871d1d9c7b0088",
+                  "poolType": "constant_product",
+                  "modelled": true,
+                  "feeFraction": 0.003,
+                  "reserveAsset": 14674891.5331448,
+                  "reserveQuote": 2208638.4547189,
+                  "spotPrice": 0.15050458463222408,
+                  "costToMoveUp": 499702.47097291175,
+                  "depthAsset": 2700963.267347276,
+                  "note": "classic constant-product pool (Horizon), fee retained in pool"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CBBMQBNHB2FYVZYV7VNHOJHUMTFJLR4PUMRVQYNW6RHIKZO2NQMIBUCV",
+                  "feeFraction": 0.001,
+                  "reserveAsset": 6015257.8018877,
+                  "reserveQuote": 280756.9057983,
+                  "spotPrice": 0.046674126869540526,
+                  "poolType": "concentrated",
+                  "modelled": false,
+                  "costToMoveUp": null,
+                  "depthAsset": null,
+                  "note": "Aquarius concentrated pool: present, cost not modelled (LRL-022); not counted, so the total stays a lower bound"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CAQXW3WZKODG7DXFDFQ2VRY4EVTBBJLJ4PEQW7DBSZHXEJC7542HIRQH",
+                  "feeFraction": 0.001,
+                  "reserveAsset": 0,
+                  "reserveQuote": 0,
+                  "spotPrice": null,
+                  "poolType": "stable",
+                  "modelled": false,
+                  "costToMoveUp": null,
+                  "depthAsset": null,
+                  "note": "Aquarius stable pool: present, cost not modelled (LRL-022); not counted, so the total stays a lower bound"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CARCLMAPEV4GYZ3TTFJDQHSNC7PH4G22UIMMER6BZW5H2TYZWWMW7FOS",
+                  "feeFraction": 0.003,
+                  "reserveAsset": 105.1823399,
+                  "reserveQuote": 15.8085309,
+                  "spotPrice": 0.15029643678805438,
+                  "poolType": "constant_product",
+                  "modelled": true,
+                  "costToMoveUp": 3.59010117608078,
+                  "depthAsset": 19.418458872260587,
+                  "note": "Aquarius constant-product pool, reserves read on-chain"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CA6PUJLBYKZKUEKLZJMKBZLEKP2OTHANDEOWSFF44FTSYLKQPIICCJBE",
+                  "feeFraction": 0.001,
+                  "reserveAsset": 10298160.9366091,
+                  "reserveQuote": 1552331.3221831,
+                  "spotPrice": 0.1507386932228542,
+                  "poolType": "constant_product",
+                  "modelled": true,
+                  "costToMoveUp": 349383.0370394794,
+                  "depthAsset": 1890433.865264967,
+                  "note": "Aquarius constant-product pool, reserves read on-chain"
+                }
+              ],
+              "method": "sum over venues of quote spent to move each venue's marginal price to ref*(1+0.5); SDEX asks cheapest-first, constant-product pools in closed form (fee retained)",
+              "source": "sdex+amm",
+              "notes": [
+                "SDEX ask ladder exhausted before +50%: the standing book cannot reach the target; its share is the cost to clear the whole ask side",
+                "2 AMM pool(s) present but not modelled (stable/concentrated/disabled); not counted",
+                "direct pairs only; excludes unmodelled AMM pools, multi-hop routes and the feed's volume-weighting window; a sum over modelled venues, not a floor on moving a volume-weighted feed"
+              ]
+            },
+            "costToManipulateUsd": 1322331.4645908314,
+            "movePct": 0.5,
+            "manipulabilityRatio": 0.010148577478332201,
+            "manipulable": false,
+            "flags": [
+              "NO_CROSS_SOURCE_MEDIAN",
+              "SINGLE_SOURCE",
+              "STALE_WINDOW_WIDE",
+              "DEVIATION_UNBOUNDED"
+            ],
+            "estimates": [
+              "cost-to-move +50% ≈ $1,322,331 [E, lower bound: SDEX $473,242 + classic AMM $499,702 + Aquarius CP $349,387; 2 unmodelled pool(s) not counted]",
+              "ask depth within band ≈ $1,141,747 [E, SDEX + modelled AMM pools]",
+              "aggregator max_dev for this asset: unset (deviation check disabled unless 0<max_dev<100)"
+            ]
+          },
+          {
+            "asset": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+            "symbol": "USDC",
+            "index": 1,
+            "enabled": true,
+            "usableAsCollateral": true,
+            "cFactor": 0.95,
+            "suppliedUsd": 47118.14555626909,
+            "borrowedUsd": 42283.455285836404,
+            "borrowableAgainstUsd": 96393.52569645597,
+            "priceUsd": 1.0006,
+            "depth": {
+              "asset": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+              "quote": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+              "referencePrice": 1,
+              "askDepthAsset": 0,
+              "bidDepthAsset": 0,
+              "costToMoveUp": null,
+              "sdexCostToMoveUp": null,
+              "costToMoveDown": null,
+              "venues": [],
+              "method": "none",
+              "source": "none",
+              "notes": [
+                "asset is the oracle base asset; priced at 1 by construction, no manipulation surface"
+              ]
+            },
+            "costToManipulateUsd": null,
+            "movePct": 0.5,
+            "manipulabilityRatio": null,
+            "manipulable": false,
+            "flags": [
+              "NO_CROSS_SOURCE_MEDIAN",
+              "SINGLE_SOURCE",
+              "STALE_WINDOW_WIDE",
+              "DEVIATION_UNBOUNDED"
+            ],
+            "estimates": [
+              "aggregator max_dev for this asset: unset (deviation check disabled unless 0<max_dev<100)"
+            ]
+          },
+          {
+            "asset": "CDTKPWPLOURQA2SGTKTUQOWRCBZEORB4BWBOMJ3D3ZTQQSGE5F6JBQLV",
+            "symbol": "EURC",
+            "index": 2,
+            "enabled": true,
+            "usableAsCollateral": true,
+            "cFactor": 0.95,
+            "suppliedUsd": 14342.03506467881,
+            "borrowedUsd": 5756.942014674956,
+            "borrowableAgainstUsd": 92643.12291688481,
+            "priceUsd": 1.1151053,
+            "depth": {
+              "asset": "CDTKPWPLOURQA2SGTKTUQOWRCBZEORB4BWBOMJ3D3ZTQQSGE5F6JBQLV",
+              "quote": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+              "referencePrice": 1.1026650500000001,
+              "askDepthAsset": 220909.07039607517,
+              "bidDepthAsset": 0,
+              "costToMoveUp": 247028.16399452076,
+              "sdexCostToMoveUp": 246383.58666068083,
+              "costToMoveDown": null,
+              "venues": [
+                {
+                  "venue": "sdex",
+                  "id": "orderbook",
+                  "poolType": "orderbook",
+                  "modelled": true,
+                  "feeFraction": null,
+                  "reserveAsset": null,
+                  "reserveQuote": null,
+                  "spotPrice": 1.1026650500000001,
+                  "costToMoveUp": 246383.58666068083,
+                  "depthAsset": 220433.32365130004,
+                  "note": "SDEX resting asks consumed cheapest-first up to the target"
+                },
+                {
+                  "venue": "classic-amm",
+                  "id": "328306d8d623aa358415f29fca051afbbe8f0c591c28bbcb78e80907deffb2a7",
+                  "poolType": "constant_product",
+                  "modelled": true,
+                  "feeFraction": 0.003,
+                  "reserveAsset": 2156.6873009,
+                  "reserveQuote": 2381.0751862,
+                  "spotPrice": 1.10404284627,
+                  "costToMoveUp": 534.1155019830242,
+                  "depthAsset": 394.17523181004117,
+                  "note": "classic constant-product pool (Horizon), fee retained in pool"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CAJAQRYP5NQKLK6DJNTI4AVH3MXL3GYU7LYKT7JWMMRD7PFNF64RV6BM",
+                  "feeFraction": 0.0001,
+                  "reserveAsset": 21.0079546,
+                  "reserveQuote": 226.6907709,
+                  "spotPrice": 10.790711195653477,
+                  "poolType": "stable",
+                  "modelled": false,
+                  "costToMoveUp": null,
+                  "depthAsset": null,
+                  "note": "Aquarius stable pool: present, cost not modelled (LRL-022); not counted, so the total stays a lower bound"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CDTSE6RLRI7ZO25JSER6E4SQR4PHJJNONEGS5HDJ3Y6LAKECRZKYN5CA",
+                  "feeFraction": 0.003,
+                  "reserveAsset": 75926.500637,
+                  "reserveQuote": 26711.8734226,
+                  "spotPrice": 0.35181225525337784,
+                  "poolType": "concentrated",
+                  "modelled": false,
+                  "costToMoveUp": null,
+                  "depthAsset": null,
+                  "note": "Aquarius concentrated pool: present, cost not modelled (LRL-022); not counted, so the total stays a lower bound"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CB37QM6EHVBDDNK7MAVQESV7WPLKV6G36TR7MHAOYWPZXLPQUWSDOK4E",
+                  "feeFraction": 0.003,
+                  "reserveAsset": 445.0662177,
+                  "reserveQuote": 490.7575283,
+                  "spotPrice": 1.10266182600001,
+                  "poolType": "constant_product",
+                  "modelled": true,
+                  "costToMoveUp": 110.46183185689634,
+                  "depthAsset": 81.57151296508158,
+                  "note": "Aquarius constant-product pool, reserves read on-chain"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CCQ6SUAEW4REXTXI5ZL7F2UNXTZTQAORQIPCCNWQWT3SGNYWZTTDLFTT",
+                  "feeFraction": 0.005,
+                  "reserveAsset": 1.6199317,
+                  "reserveQuote": 2.0160064,
+                  "spotPrice": 1.244500863832716,
+                  "poolType": "stable",
+                  "modelled": false,
+                  "costToMoveUp": null,
+                  "depthAsset": null,
+                  "note": "Aquarius stable pool: present, cost not modelled (LRL-022); not counted, so the total stays a lower bound"
+                }
+              ],
+              "method": "sum over venues of quote spent to move each venue's marginal price to ref*(1+0.5); SDEX asks cheapest-first, constant-product pools in closed form (fee retained)",
+              "source": "sdex+amm",
+              "notes": [
+                "3 AMM pool(s) present but not modelled (stable/concentrated/disabled); not counted",
+                "direct pairs only; excludes unmodelled AMM pools, multi-hop routes and the feed's volume-weighting window; a sum over modelled venues, not a floor on moving a volume-weighted feed"
+              ]
+            },
+            "costToManipulateUsd": 247028.16399452076,
+            "movePct": 0.5,
+            "manipulabilityRatio": 0.3750306095419132,
+            "manipulable": false,
+            "flags": [
+              "NO_CROSS_SOURCE_MEDIAN",
+              "SINGLE_SOURCE",
+              "STALE_WINDOW_WIDE",
+              "DEVIATION_UNBOUNDED"
+            ],
+            "estimates": [
+              "cost-to-move +50% ≈ $247,028 [E, lower bound: SDEX $246,384 + classic AMM $534.12 + Aquarius CP $110.46; 3 unmodelled pool(s) not counted]",
+              "ask depth within band ≈ $246,337 [E, SDEX + modelled AMM pools]",
+              "aggregator max_dev for this asset: unset (deviation check disabled unless 0<max_dev<100)"
+            ]
+          }
+        ],
+        "flaggedReserves": 0,
+        "worstRatio": 0.3750306095419132
+      },
+      {
+        "pool": "CAJJZSGMMM3PD7N33TAPHGBUGTB43OC73HVIK2L2G6BNGGGYOSSYBXBD",
+        "version": "v2",
+        "name": "Fixed",
+        "statusName": "on_ice",
+        "borrowingEnabled": false,
+        "oracle": "CCVTVW2CVA7JLH4ROQGP3CU4T3EXVCK66AZGSM4MUQPXAI4QHCZPOATS",
+        "oracleResolution": {
+          "oracle": "CCVTVW2CVA7JLH4ROQGP3CU4T3EXVCK66AZGSM4MUQPXAI4QHCZPOATS",
+          "kind": "blend-oracle-aggregator",
+          "wasmHash": "41df04894bf2d8291492326f7a6ab9c90a90cc9828e31990ce8aeeab42680bfd",
+          "baseAsset": null,
+          "decimals": 7,
+          "maxAgeSeconds": 900,
+          "resolutionSeconds": 300,
+          "sourceCount": 1,
+          "crossSourceMedian": false,
+          "perAsset": {},
+          "notes": [
+            "single upstream source: no cross-source median possible",
+            "oracle base is a synthetic USD unit; SDEX depth measured against canonical USDC CCW67T…"
+          ]
+        },
+        "reserves": [
+          {
+            "asset": "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA",
+            "symbol": "XLM",
+            "index": 0,
+            "enabled": true,
+            "usableAsCollateral": true,
+            "cFactor": 0.75,
+            "suppliedUsd": 105470587.26082957,
+            "borrowedUsd": 109211.84438715137,
+            "borrowableAgainstUsd": 11915174.216164425,
+            "priceUsd": 0.1508647,
+            "depth": {
+              "asset": "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA",
+              "quote": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+              "referencePrice": 0.150791,
+              "askDepthAsset": 7568020.601501408,
+              "bidDepthAsset": 0,
+              "costToMoveUp": 1322331.4645908314,
+              "sdexCostToMoveUp": 473242.36647726415,
+              "costToMoveDown": null,
+              "venues": [
+                {
+                  "venue": "sdex",
+                  "id": "orderbook",
+                  "poolType": "orderbook",
+                  "modelled": true,
+                  "feeFraction": null,
+                  "reserveAsset": null,
+                  "reserveQuote": null,
+                  "spotPrice": 0.150791,
+                  "costToMoveUp": 473242.36647726415,
+                  "depthAsset": 2976604.0504302923,
+                  "note": "SDEX resting asks consumed cheapest-first up to the target"
+                },
+                {
+                  "venue": "classic-amm",
+                  "id": "a468d41d8e9b8f3c7209651608b74b7db7ac9952dcae0cdf24871d1d9c7b0088",
+                  "poolType": "constant_product",
+                  "modelled": true,
+                  "feeFraction": 0.003,
+                  "reserveAsset": 14674891.5331448,
+                  "reserveQuote": 2208638.4547189,
+                  "spotPrice": 0.15050458463222408,
+                  "costToMoveUp": 499702.47097291175,
+                  "depthAsset": 2700963.267347276,
+                  "note": "classic constant-product pool (Horizon), fee retained in pool"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CBBMQBNHB2FYVZYV7VNHOJHUMTFJLR4PUMRVQYNW6RHIKZO2NQMIBUCV",
+                  "feeFraction": 0.001,
+                  "reserveAsset": 6015257.8018877,
+                  "reserveQuote": 280756.9057983,
+                  "spotPrice": 0.046674126869540526,
+                  "poolType": "concentrated",
+                  "modelled": false,
+                  "costToMoveUp": null,
+                  "depthAsset": null,
+                  "note": "Aquarius concentrated pool: present, cost not modelled (LRL-022); not counted, so the total stays a lower bound"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CAQXW3WZKODG7DXFDFQ2VRY4EVTBBJLJ4PEQW7DBSZHXEJC7542HIRQH",
+                  "feeFraction": 0.001,
+                  "reserveAsset": 0,
+                  "reserveQuote": 0,
+                  "spotPrice": null,
+                  "poolType": "stable",
+                  "modelled": false,
+                  "costToMoveUp": null,
+                  "depthAsset": null,
+                  "note": "Aquarius stable pool: present, cost not modelled (LRL-022); not counted, so the total stays a lower bound"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CARCLMAPEV4GYZ3TTFJDQHSNC7PH4G22UIMMER6BZW5H2TYZWWMW7FOS",
+                  "feeFraction": 0.003,
+                  "reserveAsset": 105.1823399,
+                  "reserveQuote": 15.8085309,
+                  "spotPrice": 0.15029643678805438,
+                  "poolType": "constant_product",
+                  "modelled": true,
+                  "costToMoveUp": 3.59010117608078,
+                  "depthAsset": 19.418458872260587,
+                  "note": "Aquarius constant-product pool, reserves read on-chain"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CA6PUJLBYKZKUEKLZJMKBZLEKP2OTHANDEOWSFF44FTSYLKQPIICCJBE",
+                  "feeFraction": 0.001,
+                  "reserveAsset": 10298160.9366091,
+                  "reserveQuote": 1552331.3221831,
+                  "spotPrice": 0.1507386932228542,
+                  "poolType": "constant_product",
+                  "modelled": true,
+                  "costToMoveUp": 349383.0370394794,
+                  "depthAsset": 1890433.865264967,
+                  "note": "Aquarius constant-product pool, reserves read on-chain"
+                }
+              ],
+              "method": "sum over venues of quote spent to move each venue's marginal price to ref*(1+0.5); SDEX asks cheapest-first, constant-product pools in closed form (fee retained)",
+              "source": "sdex+amm",
+              "notes": [
+                "SDEX ask ladder exhausted before +50%: the standing book cannot reach the target; its share is the cost to clear the whole ask side",
+                "2 AMM pool(s) present but not modelled (stable/concentrated/disabled); not counted",
+                "direct pairs only; excludes unmodelled AMM pools, multi-hop routes and the feed's volume-weighting window; a sum over modelled venues, not a floor on moving a volume-weighted feed"
+              ]
+            },
+            "costToManipulateUsd": 1322331.4645908314,
+            "movePct": 0.5,
+            "manipulabilityRatio": 9.010731828763776,
+            "manipulable": false,
+            "flags": [
+              "NO_CROSS_SOURCE_MEDIAN",
+              "SINGLE_SOURCE",
+              "STALE_WINDOW_WIDE",
+              "DEVIATION_UNBOUNDED"
+            ],
+            "estimates": [
+              "cost-to-move +50% ≈ $1,322,331 [E, lower bound: SDEX $473,242 + classic AMM $499,702 + Aquarius CP $349,387; 2 unmodelled pool(s) not counted]",
+              "ask depth within band ≈ $1,141,747 [E, SDEX + modelled AMM pools]",
+              "aggregator max_dev for this asset: unset (deviation check disabled unless 0<max_dev<100)"
+            ]
+          },
+          {
+            "asset": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+            "symbol": "USDC",
+            "index": 1,
+            "enabled": true,
+            "usableAsCollateral": true,
+            "cFactor": 0.95,
+            "suppliedUsd": 46299708.36913085,
+            "borrowedUsd": 34446666.19848263,
+            "borrowableAgainstUsd": 105423507.46195863,
+            "priceUsd": 1.0006,
+            "depth": {
+              "asset": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+              "quote": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+              "referencePrice": 1,
+              "askDepthAsset": 0,
+              "bidDepthAsset": 0,
+              "costToMoveUp": null,
+              "sdexCostToMoveUp": null,
+              "costToMoveDown": null,
+              "venues": [],
+              "method": "none",
+              "source": "none",
+              "notes": [
+                "asset is the oracle base asset; priced at 1 by construction, no manipulation surface"
+              ]
+            },
+            "costToManipulateUsd": null,
+            "movePct": 0.5,
+            "manipulabilityRatio": null,
+            "manipulable": false,
+            "flags": [
+              "NO_CROSS_SOURCE_MEDIAN",
+              "SINGLE_SOURCE",
+              "STALE_WINDOW_WIDE",
+              "DEVIATION_UNBOUNDED"
+            ],
+            "estimates": [
+              "aggregator max_dev for this asset: unset (deviation check disabled unless 0<max_dev<100)"
+            ]
+          },
+          {
+            "asset": "CDTKPWPLOURQA2SGTKTUQOWRCBZEORB4BWBOMJ3D3ZTQQSGE5F6JBQLV",
+            "symbol": "EURC",
+            "index": 2,
+            "enabled": true,
+            "usableAsCollateral": true,
+            "cFactor": 0.95,
+            "suppliedUsd": 121608.97267127005,
+            "borrowedUsd": 59476.92715505977,
+            "borrowableAgainstUsd": 117214417.58709064,
+            "priceUsd": 1.1151053,
+            "depth": {
+              "asset": "CDTKPWPLOURQA2SGTKTUQOWRCBZEORB4BWBOMJ3D3ZTQQSGE5F6JBQLV",
+              "quote": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+              "referencePrice": 1.1026650500000001,
+              "askDepthAsset": 220909.07039607517,
+              "bidDepthAsset": 0,
+              "costToMoveUp": 247028.16399452076,
+              "sdexCostToMoveUp": 246383.58666068083,
+              "costToMoveDown": null,
+              "venues": [
+                {
+                  "venue": "sdex",
+                  "id": "orderbook",
+                  "poolType": "orderbook",
+                  "modelled": true,
+                  "feeFraction": null,
+                  "reserveAsset": null,
+                  "reserveQuote": null,
+                  "spotPrice": 1.1026650500000001,
+                  "costToMoveUp": 246383.58666068083,
+                  "depthAsset": 220433.32365130004,
+                  "note": "SDEX resting asks consumed cheapest-first up to the target"
+                },
+                {
+                  "venue": "classic-amm",
+                  "id": "328306d8d623aa358415f29fca051afbbe8f0c591c28bbcb78e80907deffb2a7",
+                  "poolType": "constant_product",
+                  "modelled": true,
+                  "feeFraction": 0.003,
+                  "reserveAsset": 2156.6873009,
+                  "reserveQuote": 2381.0751862,
+                  "spotPrice": 1.10404284627,
+                  "costToMoveUp": 534.1155019830242,
+                  "depthAsset": 394.17523181004117,
+                  "note": "classic constant-product pool (Horizon), fee retained in pool"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CAJAQRYP5NQKLK6DJNTI4AVH3MXL3GYU7LYKT7JWMMRD7PFNF64RV6BM",
+                  "feeFraction": 0.0001,
+                  "reserveAsset": 21.0079546,
+                  "reserveQuote": 226.6907709,
+                  "spotPrice": 10.790711195653477,
+                  "poolType": "stable",
+                  "modelled": false,
+                  "costToMoveUp": null,
+                  "depthAsset": null,
+                  "note": "Aquarius stable pool: present, cost not modelled (LRL-022); not counted, so the total stays a lower bound"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CDTSE6RLRI7ZO25JSER6E4SQR4PHJJNONEGS5HDJ3Y6LAKECRZKYN5CA",
+                  "feeFraction": 0.003,
+                  "reserveAsset": 75926.500637,
+                  "reserveQuote": 26711.8734226,
+                  "spotPrice": 0.35181225525337784,
+                  "poolType": "concentrated",
+                  "modelled": false,
+                  "costToMoveUp": null,
+                  "depthAsset": null,
+                  "note": "Aquarius concentrated pool: present, cost not modelled (LRL-022); not counted, so the total stays a lower bound"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CB37QM6EHVBDDNK7MAVQESV7WPLKV6G36TR7MHAOYWPZXLPQUWSDOK4E",
+                  "feeFraction": 0.003,
+                  "reserveAsset": 445.0662177,
+                  "reserveQuote": 490.7575283,
+                  "spotPrice": 1.10266182600001,
+                  "poolType": "constant_product",
+                  "modelled": true,
+                  "costToMoveUp": 110.46183185689634,
+                  "depthAsset": 81.57151296508158,
+                  "note": "Aquarius constant-product pool, reserves read on-chain"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CCQ6SUAEW4REXTXI5ZL7F2UNXTZTQAORQIPCCNWQWT3SGNYWZTTDLFTT",
+                  "feeFraction": 0.005,
+                  "reserveAsset": 1.6199317,
+                  "reserveQuote": 2.0160064,
+                  "spotPrice": 1.244500863832716,
+                  "poolType": "stable",
+                  "modelled": false,
+                  "costToMoveUp": null,
+                  "depthAsset": null,
+                  "note": "Aquarius stable pool: present, cost not modelled (LRL-022); not counted, so the total stays a lower bound"
+                }
+              ],
+              "method": "sum over venues of quote spent to move each venue's marginal price to ref*(1+0.5); SDEX asks cheapest-first, constant-product pools in closed form (fee retained)",
+              "source": "sdex+amm",
+              "notes": [
+                "3 AMM pool(s) present but not modelled (stable/concentrated/disabled); not counted",
+                "direct pairs only; excludes unmodelled AMM pools, multi-hop routes and the feed's volume-weighting window; a sum over modelled venues, not a floor on moving a volume-weighted feed"
+              ]
+            },
+            "costToManipulateUsd": 247028.16399452076,
+            "movePct": 0.5,
+            "manipulabilityRatio": 474.4981936136259,
+            "manipulable": false,
+            "flags": [
+              "NO_CROSS_SOURCE_MEDIAN",
+              "SINGLE_SOURCE",
+              "STALE_WINDOW_WIDE",
+              "DEVIATION_UNBOUNDED"
+            ],
+            "estimates": [
+              "cost-to-move +50% ≈ $247,028 [E, lower bound: SDEX $246,384 + classic AMM $534.12 + Aquarius CP $110.46; 3 unmodelled pool(s) not counted]",
+              "ask depth within band ≈ $246,337 [E, SDEX + modelled AMM pools]",
+              "aggregator max_dev for this asset: unset (deviation check disabled unless 0<max_dev<100)"
+            ]
+          }
+        ],
+        "flaggedReserves": 0,
+        "worstRatio": 474.4981936136259
+      },
+      {
+        "pool": "CCCCIQSDILITHMM7PBSLVDT5MISSY7R26MNZXCX4H7J5JQ5FPIYOGYFS",
+        "version": "v2",
+        "name": "YieldBlox",
+        "statusName": "on_ice",
+        "borrowingEnabled": false,
+        "oracle": "CD74A3C54EKUVEGUC6WNTUPOTHB624WFKXN3IYTFJGX3EHXDXHCYMXXR",
+        "oracleResolution": {
+          "oracle": "CD74A3C54EKUVEGUC6WNTUPOTHB624WFKXN3IYTFJGX3EHXDXHCYMXXR",
+          "kind": "blend-oracle-aggregator",
+          "wasmHash": "8cf43882ff2e6757bef1900973ab26efb1b42b832a640a320a9b881fa501cf76",
+          "baseAsset": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+          "decimals": 7,
+          "maxAgeSeconds": 900,
+          "resolutionSeconds": 300,
+          "sourceCount": 1,
+          "crossSourceMedian": false,
+          "perAsset": {
+            "CAL6ER2TI6CTRAY6BFXWNWA7WTYXUXTQCHUBCIBU5O6KM3HJFG6Z6VXV": {
+              "maxDevPct": 10,
+              "oracleIndex": 0
+            },
+            "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA": {
+              "maxDevPct": 0,
+              "oracleIndex": 0
+            },
+            "CAUIKL3IYGMERDRUN6YSCLWVAKIFG5Q4YJHUKM4S4NJZQIA3BAS6OJPK": {
+              "maxDevPct": 0,
+              "oracleIndex": 0
+            },
+            "CBLV4ATSIWU67CFSQU2NVRKINQIKUZ2ODSZBUJTJ43VJVRSBTZYOPNUR": {
+              "maxDevPct": 10,
+              "oracleIndex": 0
+            },
+            "CDTKPWPLOURQA2SGTKTUQOWRCBZEORB4BWBOMJ3D3ZTQQSGE5F6JBQLV": {
+              "maxDevPct": 10,
+              "oracleIndex": 0
+            }
+          },
+          "notes": [
+            "single upstream source: no cross-source median possible"
+          ]
+        },
+        "reserves": [
+          {
+            "asset": "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA",
+            "symbol": "XLM",
+            "index": 0,
+            "enabled": true,
+            "usableAsCollateral": true,
+            "cFactor": 0.75,
+            "suppliedUsd": 98428.41736931747,
+            "borrowedUsd": 7571.436868715876,
+            "borrowableAgainstUsd": 11782.29010466316,
+            "priceUsd": 0.1506029,
+            "depth": {
+              "asset": "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA",
+              "quote": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+              "referencePrice": 0.150791,
+              "askDepthAsset": 7568020.601501408,
+              "bidDepthAsset": 0,
+              "costToMoveUp": 1322331.4645908314,
+              "sdexCostToMoveUp": 473242.36647726415,
+              "costToMoveDown": null,
+              "venues": [
+                {
+                  "venue": "sdex",
+                  "id": "orderbook",
+                  "poolType": "orderbook",
+                  "modelled": true,
+                  "feeFraction": null,
+                  "reserveAsset": null,
+                  "reserveQuote": null,
+                  "spotPrice": 0.150791,
+                  "costToMoveUp": 473242.36647726415,
+                  "depthAsset": 2976604.0504302923,
+                  "note": "SDEX resting asks consumed cheapest-first up to the target"
+                },
+                {
+                  "venue": "classic-amm",
+                  "id": "a468d41d8e9b8f3c7209651608b74b7db7ac9952dcae0cdf24871d1d9c7b0088",
+                  "poolType": "constant_product",
+                  "modelled": true,
+                  "feeFraction": 0.003,
+                  "reserveAsset": 14674891.5331448,
+                  "reserveQuote": 2208638.4547189,
+                  "spotPrice": 0.15050458463222408,
+                  "costToMoveUp": 499702.47097291175,
+                  "depthAsset": 2700963.267347276,
+                  "note": "classic constant-product pool (Horizon), fee retained in pool"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CBBMQBNHB2FYVZYV7VNHOJHUMTFJLR4PUMRVQYNW6RHIKZO2NQMIBUCV",
+                  "feeFraction": 0.001,
+                  "reserveAsset": 6015257.8018877,
+                  "reserveQuote": 280756.9057983,
+                  "spotPrice": 0.046674126869540526,
+                  "poolType": "concentrated",
+                  "modelled": false,
+                  "costToMoveUp": null,
+                  "depthAsset": null,
+                  "note": "Aquarius concentrated pool: present, cost not modelled (LRL-022); not counted, so the total stays a lower bound"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CAQXW3WZKODG7DXFDFQ2VRY4EVTBBJLJ4PEQW7DBSZHXEJC7542HIRQH",
+                  "feeFraction": 0.001,
+                  "reserveAsset": 0,
+                  "reserveQuote": 0,
+                  "spotPrice": null,
+                  "poolType": "stable",
+                  "modelled": false,
+                  "costToMoveUp": null,
+                  "depthAsset": null,
+                  "note": "Aquarius stable pool: present, cost not modelled (LRL-022); not counted, so the total stays a lower bound"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CARCLMAPEV4GYZ3TTFJDQHSNC7PH4G22UIMMER6BZW5H2TYZWWMW7FOS",
+                  "feeFraction": 0.003,
+                  "reserveAsset": 105.1823399,
+                  "reserveQuote": 15.8085309,
+                  "spotPrice": 0.15029643678805438,
+                  "poolType": "constant_product",
+                  "modelled": true,
+                  "costToMoveUp": 3.59010117608078,
+                  "depthAsset": 19.418458872260587,
+                  "note": "Aquarius constant-product pool, reserves read on-chain"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CA6PUJLBYKZKUEKLZJMKBZLEKP2OTHANDEOWSFF44FTSYLKQPIICCJBE",
+                  "feeFraction": 0.001,
+                  "reserveAsset": 10298160.9366091,
+                  "reserveQuote": 1552331.3221831,
+                  "spotPrice": 0.1507386932228542,
+                  "poolType": "constant_product",
+                  "modelled": true,
+                  "costToMoveUp": 349383.0370394794,
+                  "depthAsset": 1890433.865264967,
+                  "note": "Aquarius constant-product pool, reserves read on-chain"
+                }
+              ],
+              "method": "sum over venues of quote spent to move each venue's marginal price to ref*(1+0.5); SDEX asks cheapest-first, constant-product pools in closed form (fee retained)",
+              "source": "sdex+amm",
+              "notes": [
+                "SDEX ask ladder exhausted before +50%: the standing book cannot reach the target; its share is the cost to clear the whole ask side",
+                "2 AMM pool(s) present but not modelled (stable/concentrated/disabled); not counted",
+                "direct pairs only; excludes unmodelled AMM pools, multi-hop routes and the feed's volume-weighting window; a sum over modelled venues, not a floor on moving a volume-weighted feed"
+              ]
+            },
+            "costToManipulateUsd": 1322331.4645908314,
+            "movePct": 0.5,
+            "manipulabilityRatio": 0.008910239542934078,
+            "manipulable": false,
+            "flags": [
+              "NO_CROSS_SOURCE_MEDIAN",
+              "SINGLE_SOURCE",
+              "STALE_WINDOW_WIDE",
+              "DEVIATION_UNBOUNDED"
+            ],
+            "estimates": [
+              "cost-to-move +50% ≈ $1,322,331 [E, lower bound: SDEX $473,242 + classic AMM $499,702 + Aquarius CP $349,387; 2 unmodelled pool(s) not counted]",
+              "ask depth within band ≈ $1,139,766 [E, SDEX + modelled AMM pools]",
+              "aggregator max_dev for this asset: 0 (deviation check disabled unless 0<max_dev<100)"
+            ]
+          },
+          {
+            "asset": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+            "symbol": "USDC",
+            "index": 1,
+            "enabled": true,
+            "usableAsCollateral": true,
+            "cFactor": 0.95,
+            "suppliedUsd": 42297.276648457686,
+            "borrowedUsd": 34152.571589323474,
+            "borrowableAgainstUsd": 94494.56554613054,
+            "priceUsd": 1,
+            "depth": {
+              "asset": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+              "quote": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+              "referencePrice": 1,
+              "askDepthAsset": 0,
+              "bidDepthAsset": 0,
+              "costToMoveUp": null,
+              "sdexCostToMoveUp": null,
+              "costToMoveDown": null,
+              "venues": [],
+              "method": "none",
+              "source": "none",
+              "notes": [
+                "asset is the oracle base asset; priced at 1 by construction, no manipulation surface"
+              ]
+            },
+            "costToManipulateUsd": null,
+            "movePct": 0.5,
+            "manipulabilityRatio": null,
+            "manipulable": false,
+            "flags": [
+              "NO_CROSS_SOURCE_MEDIAN",
+              "SINGLE_SOURCE",
+              "STALE_WINDOW_WIDE",
+              "DEVIATION_UNBOUNDED"
+            ],
+            "estimates": [
+              "aggregator max_dev for this asset: unset (deviation check disabled unless 0<max_dev<100)"
+            ]
+          },
+          {
+            "asset": "CDTKPWPLOURQA2SGTKTUQOWRCBZEORB4BWBOMJ3D3ZTQQSGE5F6JBQLV",
+            "symbol": "EURC",
+            "index": 2,
+            "enabled": true,
+            "usableAsCollateral": false,
+            "cFactor": 0,
+            "suppliedUsd": 1254.4499779134187,
+            "borrowedUsd": 748.2097985104953,
+            "borrowableAgainstUsd": 0,
+            "priceUsd": 1.1024409,
+            "depth": {
+              "asset": "CDTKPWPLOURQA2SGTKTUQOWRCBZEORB4BWBOMJ3D3ZTQQSGE5F6JBQLV",
+              "quote": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+              "referencePrice": 1.1026650500000001,
+              "askDepthAsset": 220909.07039607517,
+              "bidDepthAsset": 0,
+              "costToMoveUp": 247028.16399452076,
+              "sdexCostToMoveUp": 246383.58666068083,
+              "costToMoveDown": null,
+              "venues": [
+                {
+                  "venue": "sdex",
+                  "id": "orderbook",
+                  "poolType": "orderbook",
+                  "modelled": true,
+                  "feeFraction": null,
+                  "reserveAsset": null,
+                  "reserveQuote": null,
+                  "spotPrice": 1.1026650500000001,
+                  "costToMoveUp": 246383.58666068083,
+                  "depthAsset": 220433.32365130004,
+                  "note": "SDEX resting asks consumed cheapest-first up to the target"
+                },
+                {
+                  "venue": "classic-amm",
+                  "id": "328306d8d623aa358415f29fca051afbbe8f0c591c28bbcb78e80907deffb2a7",
+                  "poolType": "constant_product",
+                  "modelled": true,
+                  "feeFraction": 0.003,
+                  "reserveAsset": 2156.6873009,
+                  "reserveQuote": 2381.0751862,
+                  "spotPrice": 1.10404284627,
+                  "costToMoveUp": 534.1155019830242,
+                  "depthAsset": 394.17523181004117,
+                  "note": "classic constant-product pool (Horizon), fee retained in pool"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CAJAQRYP5NQKLK6DJNTI4AVH3MXL3GYU7LYKT7JWMMRD7PFNF64RV6BM",
+                  "feeFraction": 0.0001,
+                  "reserveAsset": 21.0079546,
+                  "reserveQuote": 226.6907709,
+                  "spotPrice": 10.790711195653477,
+                  "poolType": "stable",
+                  "modelled": false,
+                  "costToMoveUp": null,
+                  "depthAsset": null,
+                  "note": "Aquarius stable pool: present, cost not modelled (LRL-022); not counted, so the total stays a lower bound"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CDTSE6RLRI7ZO25JSER6E4SQR4PHJJNONEGS5HDJ3Y6LAKECRZKYN5CA",
+                  "feeFraction": 0.003,
+                  "reserveAsset": 75926.500637,
+                  "reserveQuote": 26711.8734226,
+                  "spotPrice": 0.35181225525337784,
+                  "poolType": "concentrated",
+                  "modelled": false,
+                  "costToMoveUp": null,
+                  "depthAsset": null,
+                  "note": "Aquarius concentrated pool: present, cost not modelled (LRL-022); not counted, so the total stays a lower bound"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CB37QM6EHVBDDNK7MAVQESV7WPLKV6G36TR7MHAOYWPZXLPQUWSDOK4E",
+                  "feeFraction": 0.003,
+                  "reserveAsset": 445.0662177,
+                  "reserveQuote": 490.7575283,
+                  "spotPrice": 1.10266182600001,
+                  "poolType": "constant_product",
+                  "modelled": true,
+                  "costToMoveUp": 110.46183185689634,
+                  "depthAsset": 81.57151296508158,
+                  "note": "Aquarius constant-product pool, reserves read on-chain"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CCQ6SUAEW4REXTXI5ZL7F2UNXTZTQAORQIPCCNWQWT3SGNYWZTTDLFTT",
+                  "feeFraction": 0.005,
+                  "reserveAsset": 1.6199317,
+                  "reserveQuote": 2.0160064,
+                  "spotPrice": 1.244500863832716,
+                  "poolType": "stable",
+                  "modelled": false,
+                  "costToMoveUp": null,
+                  "depthAsset": null,
+                  "note": "Aquarius stable pool: present, cost not modelled (LRL-022); not counted, so the total stays a lower bound"
+                }
+              ],
+              "method": "sum over venues of quote spent to move each venue's marginal price to ref*(1+0.5); SDEX asks cheapest-first, constant-product pools in closed form (fee retained)",
+              "source": "sdex+amm",
+              "notes": [
+                "3 AMM pool(s) present but not modelled (stable/concentrated/disabled); not counted",
+                "direct pairs only; excludes unmodelled AMM pools, multi-hop routes and the feed's volume-weighting window; a sum over modelled venues, not a floor on moving a volume-weighted feed"
+              ]
+            },
+            "costToManipulateUsd": 247028.16399452076,
+            "movePct": 0.5,
+            "manipulabilityRatio": null,
+            "manipulable": false,
+            "flags": [
+              "NO_CROSS_SOURCE_MEDIAN",
+              "SINGLE_SOURCE",
+              "STALE_WINDOW_WIDE"
+            ],
+            "estimates": [
+              "cost-to-move +50% ≈ $247,028 [E, lower bound: SDEX $246,384 + classic AMM $534.12 + Aquarius CP $110.46; 3 unmodelled pool(s) not counted]",
+              "ask depth within band ≈ $243,539 [E, SDEX + modelled AMM pools]",
+              "aggregator max_dev for this asset: 10 (deviation check disabled unless 0<max_dev<100)"
+            ]
+          },
+          {
+            "asset": "CAUIKL3IYGMERDRUN6YSCLWVAKIFG5Q4YJHUKM4S4NJZQIA3BAS6OJPK",
+            "symbol": "AQUA",
+            "index": 3,
+            "enabled": true,
+            "usableAsCollateral": false,
+            "cFactor": 0,
+            "suppliedUsd": 429.74706353234586,
+            "borrowedUsd": 2.9269853982927283,
+            "borrowableAgainstUsd": 0,
+            "priceUsd": 0.0002523,
+            "depth": {
+              "asset": "CAUIKL3IYGMERDRUN6YSCLWVAKIFG5Q4YJHUKM4S4NJZQIA3BAS6OJPK",
+              "quote": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+              "referencePrice": 0.0002518,
+              "askDepthAsset": 251407004.32146448,
+              "bidDepthAsset": 0,
+              "costToMoveUp": 74542.43813466594,
+              "sdexCostToMoveUp": 23762.32551237132,
+              "costToMoveDown": null,
+              "venues": [
+                {
+                  "venue": "sdex",
+                  "id": "orderbook",
+                  "poolType": "orderbook",
+                  "modelled": true,
+                  "feeFraction": null,
+                  "reserveAsset": null,
+                  "reserveQuote": null,
+                  "spotPrice": 0.0002518,
+                  "costToMoveUp": 23762.32551237132,
+                  "depthAsset": 87342205.90637118,
+                  "note": "SDEX resting asks consumed cheapest-first up to the target"
+                },
+                {
+                  "venue": "classic-amm",
+                  "id": "0b8aafefa1a40476e886929db7ad9ea038a5ade60584737c04045c6d018871f4",
+                  "poolType": "constant_product",
+                  "modelled": true,
+                  "feeFraction": 0.003,
+                  "reserveAsset": 61154326.2520821,
+                  "reserveQuote": 15430.7713369,
+                  "spotPrice": 0.00025232509754572976,
+                  "costToMoveUp": 3453.492932934497,
+                  "depthAsset": 11156274.17415122,
+                  "note": "classic constant-product pool (Horizon), fee retained in pool"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CBRUQ7I6C6OGHMDYWD6XQUZFB6KJ3LLPNE34EPKSPFZ2YMBJ2GIWYYZ7",
+                  "feeFraction": 0.003,
+                  "reserveAsset": 198586625.1246065,
+                  "reserveQuote": 10081.6922454,
+                  "spotPrice": 0.00005076722684155629,
+                  "poolType": "concentrated",
+                  "modelled": false,
+                  "costToMoveUp": null,
+                  "depthAsset": null,
+                  "note": "Aquarius concentrated pool: present, cost not modelled (LRL-022); not counted, so the total stays a lower bound"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CCP3PPN6A5GRAGZTQAXYWSROV4QQMEE3FOR2IXSYYVOXCXPMZRB2QAWZ",
+                  "feeFraction": 0.01,
+                  "reserveAsset": 196308.1326633,
+                  "reserveQuote": 50.0134936,
+                  "spotPrice": 0.0002547703598494372,
+                  "poolType": "constant_product",
+                  "modelled": true,
+                  "costToMoveUp": 10.936860223180684,
+                  "depthAsset": 34935.737049901305,
+                  "note": "Aquarius constant-product pool, reserves read on-chain"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CA6GAFOJCW4MGQQBUCQUSA3CLIH25G4SNKB2JHYKZCVWZTNW5VXMSC4O",
+                  "feeFraction": 0.003,
+                  "reserveAsset": 837417859.6930288,
+                  "reserveQuote": 211236.688399,
+                  "spotPrice": 0.00025224765146092393,
+                  "poolType": "constant_product",
+                  "modelled": true,
+                  "costToMoveUp": 47315.68282913694,
+                  "depthAsset": 152873588.50389218,
+                  "note": "Aquarius constant-product pool, reserves read on-chain"
+                }
+              ],
+              "method": "sum over venues of quote spent to move each venue's marginal price to ref*(1+0.5); SDEX asks cheapest-first, constant-product pools in closed form (fee retained)",
+              "source": "sdex+amm",
+              "notes": [
+                "1 AMM pool(s) present but not modelled (stable/concentrated/disabled); not counted",
+                "direct pairs only; excludes unmodelled AMM pools, multi-hop routes and the feed's volume-weighting window; a sum over modelled venues, not a floor on moving a volume-weighted feed"
+              ]
+            },
+            "costToManipulateUsd": 74542.43813466594,
+            "movePct": 0.5,
+            "manipulabilityRatio": null,
+            "manipulable": false,
+            "flags": [
+              "NO_CROSS_SOURCE_MEDIAN",
+              "SINGLE_SOURCE",
+              "STALE_WINDOW_WIDE",
+              "DEVIATION_UNBOUNDED"
+            ],
+            "estimates": [
+              "cost-to-move +50% ≈ $74,542 [E, lower bound: SDEX $23,762 + classic AMM $3,453 + Aquarius CP $47,327; 1 unmodelled pool(s) not counted]",
+              "ask depth within band ≈ $63,430 [E, SDEX + modelled AMM pools]",
+              "aggregator max_dev for this asset: 0 (deviation check disabled unless 0<max_dev<100)"
+            ]
+          },
+          {
+            "asset": "CB226ZOEYXTBPD3QEGABTJYSKZVBP2PASEISLG3SBMTN5CE4QZUVZ3CE",
+            "symbol": "USDGLO",
+            "index": 4,
+            "enabled": true,
+            "usableAsCollateral": false,
+            "cFactor": 0,
+            "suppliedUsd": 669.9655711995156,
+            "borrowedUsd": 0.009441415497268506,
+            "borrowableAgainstUsd": 0,
+            "priceUsd": 1,
+            "depth": {
+              "asset": "CB226ZOEYXTBPD3QEGABTJYSKZVBP2PASEISLG3SBMTN5CE4QZUVZ3CE",
+              "quote": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+              "referencePrice": 0.995,
+              "askDepthAsset": 184.68586750625838,
+              "bidDepthAsset": 0,
+              "costToMoveUp": 225.59659910665934,
+              "sdexCostToMoveUp": 0.6907595379999999,
+              "costToMoveDown": null,
+              "venues": [
+                {
+                  "venue": "sdex",
+                  "id": "orderbook",
+                  "poolType": "orderbook",
+                  "modelled": true,
+                  "feeFraction": null,
+                  "reserveAsset": null,
+                  "reserveQuote": null,
+                  "spotPrice": 0.995,
+                  "costToMoveUp": 0.6907595379999999,
+                  "depthAsset": 0.6805513,
+                  "note": "SDEX resting asks consumed cheapest-first up to the target"
+                },
+                {
+                  "venue": "classic-amm",
+                  "id": "c172ebe8e2249c1de69695e2d24ed0d8156d2798996facd6ce7974ce1b4e9600",
+                  "poolType": "constant_product",
+                  "modelled": true,
+                  "feeFraction": 0.003,
+                  "reserveAsset": 1005.1657858,
+                  "reserveQuote": 1000.6761613,
+                  "spotPrice": 0.9955334487470375,
+                  "costToMoveUp": 224.90583956865933,
+                  "depthAsset": 184.00531620625839,
+                  "note": "classic constant-product pool (Horizon), fee retained in pool"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CAC56QNJ2CX456TPC5S4MSOU3DBULG4TGN7AZ2SAYGBLD3GICFMZBIT2",
+                  "feeFraction": 0.001,
+                  "reserveAsset": 224860.5053656,
+                  "reserveQuote": 200610.5352824,
+                  "spotPrice": 0.8921554941639394,
+                  "poolType": "stable",
+                  "modelled": false,
+                  "costToMoveUp": null,
+                  "depthAsset": null,
+                  "note": "Aquarius stable pool: present, cost not modelled (LRL-022); not counted, so the total stays a lower bound"
+                }
+              ],
+              "method": "sum over venues of quote spent to move each venue's marginal price to ref*(1+0.5); SDEX asks cheapest-first, constant-product pools in closed form (fee retained)",
+              "source": "sdex+amm",
+              "notes": [
+                "SDEX ask ladder exhausted before +50%: the standing book cannot reach the target; its share is the cost to clear the whole ask side",
+                "1 AMM pool(s) present but not modelled (stable/concentrated/disabled); not counted",
+                "direct pairs only; excludes unmodelled AMM pools, multi-hop routes and the feed's volume-weighting window; a sum over modelled venues, not a floor on moving a volume-weighted feed"
+              ]
+            },
+            "costToManipulateUsd": 225.59659910665934,
+            "movePct": 0.5,
+            "manipulabilityRatio": null,
+            "manipulable": false,
+            "flags": [
+              "NO_CROSS_SOURCE_MEDIAN",
+              "SINGLE_SOURCE",
+              "STALE_WINDOW_WIDE",
+              "DEVIATION_UNBOUNDED",
+              "THIN_ASK_DEPTH",
+              "CHEAP_TO_MOVE"
+            ],
+            "estimates": [
+              "cost-to-move +50% ≈ $225.60 [E, lower bound: SDEX $0.69 + classic AMM $224.91 + Aquarius CP $0.00; 1 unmodelled pool(s) not counted]",
+              "ask depth within band ≈ $184.69 [E, SDEX + modelled AMM pools]",
+              "aggregator max_dev for this asset: unset (deviation check disabled unless 0<max_dev<100)"
+            ]
+          },
+          {
+            "asset": "CBLV4ATSIWU67CFSQU2NVRKINQIKUZ2ODSZBUJTJ43VJVRSBTZYOPNUR",
+            "symbol": "USTRY",
+            "index": 5,
+            "enabled": true,
+            "usableAsCollateral": false,
+            "cFactor": 0,
+            "suppliedUsd": 39.54310399549667,
+            "borrowedUsd": 0.298685608367838,
+            "borrowableAgainstUsd": 0,
+            "priceUsd": 1.0780559,
+            "depth": {
+              "asset": "CBLV4ATSIWU67CFSQU2NVRKINQIKUZ2ODSZBUJTJ43VJVRSBTZYOPNUR",
+              "quote": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+              "referencePrice": 1.07962985,
+              "askDepthAsset": 427743.8168684768,
+              "bidDepthAsset": 0,
+              "costToMoveUp": 508020.45329012896,
+              "sdexCostToMoveUp": 260125.95144155814,
+              "costToMoveDown": null,
+              "venues": [
+                {
+                  "venue": "sdex",
+                  "id": "orderbook",
+                  "poolType": "orderbook",
+                  "modelled": true,
+                  "feeFraction": null,
+                  "reserveAsset": null,
+                  "reserveQuote": null,
+                  "spotPrice": 1.07962985,
+                  "costToMoveUp": 260125.95144155814,
+                  "depthAsset": 240641.7883809,
+                  "note": "SDEX resting asks consumed cheapest-first up to the target"
+                },
+                {
+                  "venue": "classic-amm",
+                  "id": "27480d0483c8320ba4a707797526ffd67118e841491e0cbeb66db697bb66cccb",
+                  "poolType": "constant_product",
+                  "modelled": true,
+                  "feeFraction": 0.003,
+                  "reserveAsset": 15.3258846,
+                  "reserveQuote": 16.5377718,
+                  "spotPrice": 1.0790745351168833,
+                  "costToMoveUp": 3.727582584470567,
+                  "depthAsset": 2.812117723034053,
+                  "note": "classic constant-product pool (Horizon), fee retained in pool"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CCX2TYR4AQTPPMTZOIMP3YIBHAYLLSTXVP47PAGTL753PCQFSKV32MIA",
+                  "feeFraction": 0.003,
+                  "reserveAsset": 1017544.6989158,
+                  "reserveQuote": 1096969.8233654,
+                  "spotPrice": 1.0780556613721521,
+                  "poolType": "constant_product",
+                  "modelled": true,
+                  "costToMoveUp": 247890.7742659863,
+                  "depthAsset": 187099.21636985382,
+                  "note": "Aquarius constant-product pool, reserves read on-chain"
+                }
+              ],
+              "method": "sum over venues of quote spent to move each venue's marginal price to ref*(1+0.5); SDEX asks cheapest-first, constant-product pools in closed form (fee retained)",
+              "source": "sdex+amm",
+              "notes": [
+                "direct pairs only; excludes unmodelled AMM pools, multi-hop routes and the feed's volume-weighting window; a sum over modelled venues, not a floor on moving a volume-weighted feed"
+              ]
+            },
+            "costToManipulateUsd": 508020.45329012896,
+            "movePct": 0.5,
+            "manipulabilityRatio": null,
+            "manipulable": false,
+            "flags": [
+              "NO_CROSS_SOURCE_MEDIAN",
+              "SINGLE_SOURCE",
+              "STALE_WINDOW_WIDE"
+            ],
+            "estimates": [
+              "cost-to-move +50% ≈ $508,020 [E, lower bound: SDEX $260,126 + classic AMM $3.73 + Aquarius CP $247,891]",
+              "ask depth within band ≈ $461,132 [E, SDEX + modelled AMM pools]",
+              "aggregator max_dev for this asset: 10 (deviation check disabled unless 0<max_dev<100)"
+            ]
+          },
+          {
+            "asset": "CAL6ER2TI6CTRAY6BFXWNWA7WTYXUXTQCHUBCIBU5O6KM3HJFG6Z6VXV",
+            "symbol": "CETES",
+            "index": 6,
+            "enabled": true,
+            "usableAsCollateral": false,
+            "cFactor": 0,
+            "suppliedUsd": 2026.7032104272864,
+            "borrowedUsd": 31.734106848495266,
+            "borrowableAgainstUsd": 0,
+            "priceUsd": 0.0638999,
+            "depth": {
+              "asset": "CAL6ER2TI6CTRAY6BFXWNWA7WTYXUXTQCHUBCIBU5O6KM3HJFG6Z6VXV",
+              "quote": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+              "referencePrice": 0.06394635,
+              "askDepthAsset": 7619544.145211712,
+              "bidDepthAsset": 0,
+              "costToMoveUp": 535109.671585813,
+              "sdexCostToMoveUp": 276782.7923978683,
+              "costToMoveDown": null,
+              "venues": [
+                {
+                  "venue": "sdex",
+                  "id": "orderbook",
+                  "poolType": "orderbook",
+                  "modelled": true,
+                  "feeFraction": null,
+                  "reserveAsset": null,
+                  "reserveQuote": null,
+                  "spotPrice": 0.06394635,
+                  "costToMoveUp": 276782.7923978683,
+                  "depthAsset": 4322905.891447499,
+                  "note": "SDEX resting asks consumed cheapest-first up to the target"
+                },
+                {
+                  "venue": "classic-amm",
+                  "id": "c941868b109249b0659e4e52799039f8486529c9d0a531e1b6b5816a37cdb940",
+                  "poolType": "constant_product",
+                  "modelled": true,
+                  "feeFraction": 0.003,
+                  "reserveAsset": 222.5700141,
+                  "reserveQuote": 14.2100803,
+                  "spotPrice": 0.06384543918667973,
+                  "costToMoveUp": 3.212209934680695,
+                  "depthAsset": 40.9355634010345,
+                  "note": "classic constant-product pool (Horizon), fee retained in pool"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CCKGQSQG5JLZBMYMB4HT6M4H7FUC3NK5C75MIHN6627LRAY5B2SYL2AD",
+                  "feeFraction": 0.001,
+                  "reserveAsset": 17942958.1460097,
+                  "reserveQuote": 1146553.8328199,
+                  "spotPrice": 0.06389993352767642,
+                  "poolType": "constant_product",
+                  "modelled": true,
+                  "costToMoveUp": 258321.18130579044,
+                  "depthAsset": 3296565.619298475,
+                  "note": "Aquarius constant-product pool, reserves read on-chain"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CBLPZUFE6WJ7FNOTZINEWFDFKHGDSQZOLVCYLGTAX4JC6OABNRWAFTI5",
+                  "feeFraction": 0.003,
+                  "reserveAsset": 171.8182234,
+                  "reserveQuote": 10.9545065,
+                  "spotPrice": 0.06375637160732045,
+                  "poolType": "constant_product",
+                  "modelled": true,
+                  "costToMoveUp": 2.4856722196764034,
+                  "depthAsset": 31.698902337094353,
+                  "note": "Aquarius constant-product pool, reserves read on-chain"
+                }
+              ],
+              "method": "sum over venues of quote spent to move each venue's marginal price to ref*(1+0.5); SDEX asks cheapest-first, constant-product pools in closed form (fee retained)",
+              "source": "sdex+amm",
+              "notes": [
+                "direct pairs only; excludes unmodelled AMM pools, multi-hop routes and the feed's volume-weighting window; a sum over modelled venues, not a floor on moving a volume-weighted feed"
+              ]
+            },
+            "costToManipulateUsd": 535109.671585813,
+            "movePct": 0.5,
+            "manipulabilityRatio": null,
+            "manipulable": false,
+            "flags": [
+              "NO_CROSS_SOURCE_MEDIAN",
+              "SINGLE_SOURCE",
+              "STALE_WINDOW_WIDE"
+            ],
+            "estimates": [
+              "cost-to-move +50% ≈ $535,110 [E, lower bound: SDEX $276,783 + classic AMM $3.21 + Aquarius CP $258,324]",
+              "ask depth within band ≈ $486,888 [E, SDEX + modelled AMM pools]",
+              "aggregator max_dev for this asset: 10 (deviation check disabled unless 0<max_dev<100)"
+            ]
+          },
+          {
+            "asset": "CCCRWH6Q3FNP3I2I57BDLM5AFAT7O6OF6GKQOC6SSJNDAVRZ57SPHGU2",
+            "symbol": "PYUSD",
+            "index": 7,
+            "enabled": true,
+            "usableAsCollateral": true,
+            "cFactor": 0.9,
+            "suppliedUsd": 980.9648826998684,
+            "borrowedUsd": 980.609746457843,
+            "borrowableAgainstUsd": 102638.91546902273,
+            "priceUsd": 1,
+            "depth": {
+              "asset": "CCCRWH6Q3FNP3I2I57BDLM5AFAT7O6OF6GKQOC6SSJNDAVRZ57SPHGU2",
+              "quote": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+              "referencePrice": 0.9995471,
+              "askDepthAsset": 111026.70833247987,
+              "bidDepthAsset": 0,
+              "costToMoveUp": 111048.67984631345,
+              "sdexCostToMoveUp": 111047.50946580563,
+              "costToMoveDown": null,
+              "venues": [
+                {
+                  "venue": "sdex",
+                  "id": "orderbook",
+                  "poolType": "orderbook",
+                  "modelled": true,
+                  "feeFraction": null,
+                  "reserveAsset": null,
+                  "reserveQuote": null,
+                  "spotPrice": 0.9995471,
+                  "costToMoveUp": 111047.50946580563,
+                  "depthAsset": 111025.75480519999,
+                  "note": "SDEX resting asks consumed cheapest-first up to the target"
+                },
+                {
+                  "venue": "classic-amm",
+                  "id": "6493c1cdc13f71f180b05e4a1d4cb3873398e5e781dd26a8607ba5fdad7ce19e",
+                  "poolType": "constant_product",
+                  "modelled": true,
+                  "feeFraction": 0.003,
+                  "reserveAsset": 5.2004874,
+                  "reserveQuote": 5.1971745,
+                  "spotPrice": 0.9993629635560698,
+                  "costToMoveUp": 1.1703805078206806,
+                  "depthAsset": 0.9535272798811443,
+                  "note": "classic constant-product pool (Horizon), fee retained in pool"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CDQUZBIS7TFV64ZTX22RQV224QPBJZ2BNJB5J67A3KMFY3ONFHVNNS3D",
+                  "feeFraction": 0.0001,
+                  "reserveAsset": 42.0857071,
+                  "reserveQuote": 22.8985005,
+                  "spotPrice": 0.5440920939166067,
+                  "poolType": "stable",
+                  "modelled": false,
+                  "costToMoveUp": null,
+                  "depthAsset": null,
+                  "note": "Aquarius stable pool: present, cost not modelled (LRL-022); not counted, so the total stays a lower bound"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CAPIOQNULTKVYOJT6X2W2XKGNIVUWZDY72Y42YG6HQKJ7DU7YTHIDQYX",
+                  "feeFraction": 0.001,
+                  "reserveAsset": 50672.275817,
+                  "reserveQuote": 198604.5892636,
+                  "spotPrice": 3.919393515713583,
+                  "poolType": "concentrated",
+                  "modelled": false,
+                  "costToMoveUp": null,
+                  "depthAsset": null,
+                  "note": "Aquarius concentrated pool: present, cost not modelled (LRL-022); not counted, so the total stays a lower bound"
+                },
+                {
+                  "venue": "aquarius",
+                  "id": "CDMH535JSD224YXPET3B4SJOLXTQQ24GRSCWACGYBKSH2DKFJYWI7SUW",
+                  "feeFraction": 0.001,
+                  "reserveAsset": 4466334.2150557,
+                  "reserveQuote": 3563479.6956443,
+                  "spotPrice": 0.7978533455091782,
+                  "poolType": "stable",
+                  "modelled": false,
+                  "costToMoveUp": null,
+                  "depthAsset": null,
+                  "note": "Aquarius stable pool: present, cost not modelled (LRL-022); not counted, so the total stays a lower bound"
+                }
+              ],
+              "method": "sum over venues of quote spent to move each venue's marginal price to ref*(1+0.5); SDEX asks cheapest-first, constant-product pools in closed form (fee retained)",
+              "source": "sdex+amm",
+              "notes": [
+                "3 AMM pool(s) present but not modelled (stable/concentrated/disabled); not counted",
+                "direct pairs only; excludes unmodelled AMM pools, multi-hop routes and the feed's volume-weighting window; a sum over modelled venues, not a floor on moving a volume-weighted feed"
+              ]
+            },
+            "costToManipulateUsd": 111048.67984631345,
+            "movePct": 0.5,
+            "manipulabilityRatio": 0.9242695690851124,
+            "manipulable": false,
+            "flags": [
+              "NO_CROSS_SOURCE_MEDIAN",
+              "SINGLE_SOURCE",
+              "STALE_WINDOW_WIDE",
+              "DEVIATION_UNBOUNDED"
+            ],
+            "estimates": [
+              "cost-to-move +50% ≈ $111,049 [E, lower bound: SDEX $111,048 + classic AMM $1.17 + Aquarius CP $0.00; 3 unmodelled pool(s) not counted]",
+              "ask depth within band ≈ $111,027 [E, SDEX + modelled AMM pools]",
+              "aggregator max_dev for this asset: unset (deviation check disabled unless 0<max_dev<100)"
+            ]
+          }
+        ],
+        "flaggedReserves": 0,
+        "worstRatio": 0.9242695690851124
+      }
+    ],
+    "warnings": []
+  },
+  "backtest": {
+    "pool": "CCCCIQSDILITHMM7PBSLVDT5MISSY7R26MNZXCX4H7J5JQ5FPIYOGYFS",
+    "incidentDate": "2026-02-22",
+    "incidentLedgers": [
+      61340263,
+      61340384,
+      61340408
+    ],
+    "kind": "reconstruction from cited sources (not a live capture: Horizon 30 returns no result_meta_xdr and RPC history is ~7 days)",
+    "sources": [
+      "https://github.com/DK27ss/YieldBlox-10M-PoC (on-chain diagnosticEventsXdr trace)",
+      "https://github.com/Keel-Official/keel-backend docs/evidences/2026-08-25-oracle-and-pool-config.md and 2026-08-31-ustry-reserve-config-history.md",
+      "https://rekt.news/yieldblox-rekt (<5 USTRY ask depth)",
+      "https://blockaid.io/blog/73-quarantined-how-blockaid-and-stellar-validators-contained-a-10m-price-manipulation-attack"
+    ],
+    "sourceNotes": {
+      "oracle_path": "DK27ss/YieldBlox-10M-PoC README (on-chain diagnosticEventsXdr trace); Keel-Official/keel-backend docs/evidences/2026-08-25-oracle-and-pool-config.md [P on-chain reads]",
+      "max_dev_zero": "Keel 2026-08-25 evidence R5: aggregator instance storage USTRY AssetConfig max_dev=10 at read time; BUT the incident trace shows the two-round deviation check passed because both windows carried the poisoned price (Blockaid: 'compared each new price only to the immediately preceding window'). The scanner's DEVIATION_UNBOUNDED models the structural miss: a 2-round consecutive-window check with no cross-source median and no depth floor.",
+      "ustry_cfactor": "Keel docs/evidences/2026-08-31-ustry-reserve-config-history.md: Feb c_factor not recoverable from public sources; inverting Blockaid HF=1.0985 gives c_factor_USTRY ~0.95-0.98 [E]. Today it is 0 (collateral disabled, post-remediation).",
+      "price": "Normal USTRY ~1.057 USDC; pushed to ~106.74 (~100x). Order book at ledger 61340262 had one ask of 1.2185 USTRY at 106.74 and one bid of 0.0001 USTRY at 1.057 (Keel testdata/fixtures/ustry_pre_exploit.md [P, hand-computed before implementation]).",
+      "borrowed": "DK27ss PoC: ~1,000,197 USDC + 61,249,278 XLM borrowed, ~$10.86M total. poolBorrowableOtherUsd uses that reported round total (10,860,000). It is the value actually borrowed in the incident, used as a proxy for borrowable; no source cites the XLM/USD price behind it [E]."
+    },
+    "estimatedFields": {
+      "ustryReserve.cFactor": "0.95 [E] from Keel's inversion of Blockaid HF=1.0985 (0.95-0.98); LRL-016 to replace",
+      "ustryBook.askDepthBoundAsset": "5 USTRY [E]: Rekt reports 'fewer than 5 USTRY' of ask depth near $1.06; used as an upper bound, so the cost is an upper bound. No ask ladder is invented. No ledger holds this book (the ledger-61340262 snapshot already has the ask moved to 106.74).",
+      "poolBorrowableOtherUsd": "~$10.86M [E]: the reported total of ~1,000,197 USDC + 61,249,278 XLM borrowed. It is the value taken in the incident, a proxy for what was borrowable; no source cites the XLM/USD price behind the total"
+    },
+    "expectedNote": "USTRY's max_dev was 10 (nominally armed), so DEVIATION_UNBOUNDED does NOT fire. The scanner still flags the pool because the deviation check was defeated by holding the poisoned price across both of the 2 consecutive windows it compared, and there was no cross-source median and no liquidity floor to catch it: NO_CROSS_SOURCE_MEDIAN + THIN_ASK_DEPTH + CHEAP_TO_MOVE drive the manipulable verdict. This is the defensible lesson: an armed single-source deviation bound was not enough.",
+    "oracle": {
+      "oracle": "CD74A3C54EKUVEGUC6WNTUPOTHB624WFKXN3IYTFJGX3EHXDXHCYMXXR",
+      "kind": "blend-oracle-aggregator",
+      "wasmHash": "8cf43882ff2e",
+      "baseAsset": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+      "decimals": 7,
+      "maxAgeSeconds": 900,
+      "resolutionSeconds": 300,
+      "sourceCount": 1,
+      "crossSourceMedian": false,
+      "perAsset": {
+        "CBLV4ATSIWU67CFSQU2NVRKINQIKUZ2ODSZBUJTJ43VJVRSBTZYOPNUR": {
+          "maxDevPct": 10,
+          "oracleIndex": 0
+        }
+      },
+      "notes": [
+        "incident-time: USTRY max_dev=10 but the 2-round consecutive-window check was defeated by holding the poisoned price across both rounds; single source, no cross-source median, no liquidity floor"
+      ]
+    },
+    "reserve": {
+      "asset": "CBLV4ATSIWU67CFSQU2NVRKINQIKUZ2ODSZBUJTJ43VJVRSBTZYOPNUR",
+      "index": 5,
+      "decimals": 7,
+      "enabled": true,
+      "cFactor": 0.95,
+      "lFactor": 0.9,
+      "util": 0.5,
+      "maxUtil": 0.8,
+      "supplyCap": 250000,
+      "suppliedUnits": 12881.72,
+      "borrowedUnits": 0
+    },
+    "book": {
+      "referencePrice": 1.057,
+      "askDepthBoundAsset": 5,
+      "comment": "The only cited fact about the book is Rekt's 'fewer than 5 USTRY of ask depth near the ~$1.06 real price'. No ladder is invented: 5 USTRY is used as an UPPER BOUND on the depth between spot and the +50% target, all priced at the target, so the resulting cost is an upper bound. (Keel's ledger-61340262 snapshot shows the single ask ALREADY relocated to 106.74 after the attacker placed it, so no ledger holds the honest pre-attack book.)"
+    },
+    "poolBorrowableOtherUsd": 10860000,
+    "movePct": 0.5,
+    "costToMove": {
+      "costUpperBoundUsd": 7.927499999999999,
+      "askDepthBoundAsset": 5,
+      "targetPrice": 1.5855,
+      "ratioLowerBound": 1369914.853358562
+    },
+    "incident": {
+      "flags": [
+        "NO_CROSS_SOURCE_MEDIAN",
+        "SINGLE_SOURCE",
+        "STALE_WINDOW_WIDE",
+        "THIN_ASK_DEPTH",
+        "CHEAP_TO_MOVE"
+      ],
+      "usableAsCollateral": true,
+      "costToManipulateUsd": 7.927499999999999,
+      "borrowableAgainstUsd": 10860000,
+      "manipulabilityRatio": 1369914.853358562,
+      "manipulable": true
+    },
+    "counterfactual": {
+      "oracle": {
+        "sourceCount": 3,
+        "crossSourceMedian": true,
+        "maxDevPct": 10
+      },
+      "result": {
+        "flags": [
+          "STALE_WINDOW_WIDE",
+          "THIN_ASK_DEPTH",
+          "CHEAP_TO_MOVE"
+        ],
+        "usableAsCollateral": true,
+        "costToManipulateUsd": 7.927499999999999,
+        "borrowableAgainstUsd": 10860000,
+        "manipulabilityRatio": 1369914.853358562,
+        "manipulable": false
+      }
+    }
+  },
+  "ammValidation": {
+    "pool": "CCX2TYR4AQTPPMTZOIMP3YIBHAYLLSTXVP47PAGTL753PCQFSKV32MIA",
+    "tokens": [
+      "CBLV4ATSIWU67CFSQU2NVRKINQIKUZ2ODSZBUJTJ43VJVRSBTZYOPNUR",
+      "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75"
+    ],
+    "reservesStroops": [
+      "10175446989158",
+      "10969698233654"
+    ],
+    "feeBps": 30,
+    "spotPrice": 1.0780556613721521,
+    "targetPrice": 1.6170834920582282,
+    "predictedInStroops": "2469087560556",
+    "predictedOutStroops": 1864938681943.3806,
+    "contractOutStroops": "1864938681943",
+    "diffStroops": 0.380615234375,
+    "ledger": 65367761
+  }
+}

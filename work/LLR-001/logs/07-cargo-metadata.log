@@ -1,0 +1,11 @@
+2026-11-28 07:12:23 +0100
+Cargo.lock before: ls: cannot access 'Cargo.lock': No such file or directory
+stable-x86_64-unknown-linux-gnu (default)
+nightly-2025-09-18-x86_64-unknown-linux-gnu
+1.89.0-x86_64-unknown-linux-gnu
+1.97.1-x86_64-unknown-linux-gnu (active)
+cargo 1.97.1 (c980f4866 2026-06-30)
+cargo_metadata_exit=0
+
+{"packages":0,"workspace_members":[],"workspace_root":"/home/ezedikeevan/Desktop/blockchain/stellar/stellar-institutional-kit/projects/liquidity-lending-risk","version":1}
+Cargo.lock after: ls: cannot access 'Cargo.lock': No such file or directory

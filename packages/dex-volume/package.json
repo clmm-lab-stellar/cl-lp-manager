@@ -1,0 +1,28 @@
+{
+  "name": "@sik/dex-volume",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Stellar DEX volume measurement shaped as DefiLlama dimension adapters: local harness, adapters, fixtures, upstream-shaped drafts. Not affiliated with DefiLlama.",
+  "license": "Apache-2.0",
+  "packageManager": "pnpm@10.22.0",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "node --test \"test/*.test.ts\"",
+    "lint": "node scripts/lint.ts",
+    "check": "pnpm lint && pnpm typecheck && pnpm test",
+    "dla": "node src/cli.ts",
+    "demo:data": "node scripts/demo-data.ts",
+    "web:build": "pnpm demo:data && pnpm --dir web install --ignore-workspace --frozen-lockfile && pnpm --dir web build"
+  },
+  "dependencies": {
+    "@stellar/stellar-sdk": "^17.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^7.0.2"
+  }
+}

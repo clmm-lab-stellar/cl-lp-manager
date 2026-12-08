@@ -1,0 +1,10 @@
+2026-11-28 07:13:39 +0100
+DIAGNOSTIC ONLY (patched copy in scratch; not evidence for the real tree)
+26:apps=(web/*/package.json); [ -f site/package.json ] && apps+=(site/package.json)
+== shell syntax
+== TypeScript packages: none yet, skipped
+== Web apps and site: none yet, skipped
+== Rust: no crates yet, skipped
+== Rust contracts: not moved in yet, skipped
+== all checks passed
+patched_copy_exit=0

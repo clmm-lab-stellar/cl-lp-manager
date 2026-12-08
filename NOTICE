@@ -1,0 +1,8 @@
+cl-lp-manager
+Copyright 2026 the cl-lp-manager authors. Licensed under the Apache License, Version 2.0.
+
+This repository merges three earlier Stellar Institutional Kit projects (cl-lp-manager,
+lending-risk-lab, defillama-adapters), all Apache-2.0 and written by the same authors.
+No third-party source code is vendored. The DefiLlama-shaped drafts under
+packages/dex-volume/drafts/ are written here in DefiLlama's adapter format; they contain
+no DefiLlama code (the LOCAL SHIM files stand in for upstream helpers and are never part of a PR).

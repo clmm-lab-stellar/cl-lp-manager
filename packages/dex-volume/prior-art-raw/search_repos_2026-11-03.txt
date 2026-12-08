@@ -1,0 +1,29 @@
+=== repos: defillama stellar created:>2026-01-01 (2026-11-03T20:14:32Z)
+total=1
+OrangeJuice023/daloy	0	2026-07-15	is an open, zero-infrastructure analytics platform for stablecoin flows on Stellar, focused on Phili
+=== repos: defillama soroban created:>2026-01-01 (2026-11-03T20:14:46Z)
+total=0
+=== repos: stellar dex volume created:>2026-01-01 (2026-11-03T20:14:58Z)
+total=4
+Bigg770/soroban-defi-analytics	1	2026-08-08	Open-source Next.js 14 dashboard for real-time Soroban DeFi analytics — TVL, volume trends, and liqu
+StellarRoute/StellarHydra	0	2026-06-19	A multi-agent framework built with LangGraph that dynamically predicts trading volume shifts across 
+bodycount0/soroban-defi-analytics	0	2026-08-08	Open-source Next.js 14 dashboard visualizing real-time TVL, volume trends, and liquidity pool metric
+AbleeGod/soroban-defi-analytics	0	2026-08-08	Open-source Next.js 14 dashboard visualizing real-time TVL, volume trends, and liquidity pool metric
+=== repos: sdex volume created:>2026-01-01 (2026-11-03T20:15:10Z)
+total=0
+=== repos: stellarbroker created:>2026-01-01 (2026-11-03T20:15:19Z)
+total=0
+=== repos: stellar broker created:>2026-01-01 (2026-11-03T20:15:30Z)
+total=2
+jes-labs/Stellar-Trustline-Onboarder	0	2026-06-12	A Stellar standard and open-source reference implementation that lets exchanges, brokers, and wallet
+zbagdzevicius/trustline-onboarder	0	2026-06-11	Trustline Onboarder lets any exchange, broker, or wallet put a Stellar asset into a brand-new user's
+=== repos: sushi stellar created:>2026-01-01 (2026-11-03T20:15:40Z)
+total=0
+=== repos (any date): stellarbroker
+total=3
+stellar-broker/client	4	2026-11-03	Client library for StellarBroker
+stellar-broker/ui	1	2026-03-11	Website UI for StellarBroker service
+stellar-broker/router-contract	0	2026-10-31	Router smart contract for StellarBroker service
+=== code: dimension-adapters sdex in forks? code search 'trade_aggregations stellar'
+total=1
+RazaRizv1/lumoscore WALLET_LOGIC.md

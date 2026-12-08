@@ -1,0 +1,7 @@
+2026-11-28 07:12:14 +0100
+diagnostic: array length for apps under nullglob (no repo changes)
+len=1 elems=site/package.json
+ls: cannot access 'site': No such file or directory
+check.sh mtime / stale log mtime:
+scripts/check.sh 2026-11-28 07:08:23.511229243 +0100
+work/LLR-001/logs/check.log 2026-11-28 06:59:38.398133834 +0100

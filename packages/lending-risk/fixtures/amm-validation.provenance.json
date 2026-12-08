@@ -1,0 +1,11 @@
+{
+  "fixtureDir": "fixtures/amm-validation",
+  "capturedBy": "node scripts/amm-validation.ts --mode record",
+  "captureDate": "2026-11-08",
+  "network": "Stellar public (mainnet), read-only simulation; nothing submitted",
+  "pool": "CCX2TYR4AQTPPMTZOIMP3YIBHAYLLSTXVP47PAGTL753PCQFSKV32MIA (Aquarius USTRY/USDC constant product, fee 30 bps)",
+  "calls": ["get_tokens", "get_reserves", "get_fee_fraction", "estimate_swap(1, 0, <predicted gross USDC input for +50%>)"],
+  "ledger": 65367761,
+  "result": "contract quoted 1864938681943 stroops out; src/amm.ts predicted 1864938681943.38 (difference 0.38 stroop)",
+  "privateData": "none; no keys"
+}

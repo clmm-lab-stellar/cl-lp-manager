@@ -1,0 +1,20 @@
+{
+  "fixtureDir": "fixtures/mainnet-2026-11-03",
+  "note": "Archived pre-LRL-015 capture (SDEX only). Replay it with --no-amm; the AMM reads were not recorded then",
+  "capturedBy": "node src/cli.ts scan --mode record --fixtures fixtures/mainnet --pools <id> (one pool per run, shell-level retry)",
+  "captureDate": "2026-11-03",
+  "network": "Stellar public (mainnet), read-only",
+  "sources": [
+    "Soroban RPC simulateTransaction + getLedgerEntries: https://mainnet.sorobanrpc.com, https://soroban-rpc.mainnet.stellar.gateway.fm, https://rpc.lightsail.network",
+    "Horizon /order_book: https://horizon.stellar.org"
+  ],
+  "pools": [
+    "CCCCIQSDILITHMM7PBSLVDT5MISSY7R26MNZXCX4H7J5JQ5FPIYOGYFS (YieldBlox V2)",
+    "CAJJZSGMMM3PD7N33TAPHGBUGTB43OC73HVIK2L2G6BNGGGYOSSYBXBD (Fixed V2)",
+    "CBAKAZUEJBAFA2DCGBRS2WKJT3FNIMJBHTFL76AY7XMAVEINQNNIQWAO (Fixed v2.1)"
+  ],
+  "latestLedgerSeen": 65291606,
+  "files": 72,
+  "keying": "SHA-256(url or 'rpc:'+method | JSON body), first 32 hex chars; each file records url, body, capturedAt",
+  "privateData": "none; no keys; simulation source is a public account not controlled by this project"
+}

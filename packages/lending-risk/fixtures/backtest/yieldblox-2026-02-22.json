@@ -1,0 +1,50 @@
+{
+  "_comment": "Reconstructed configuration of the Blend V2 YieldBlox DAO pool at the incident ledger 61340263/61340408 (2026-02-22). Fed to the pure manipulability model to assert it would have flagged USTRY. Every field is sourced; where the on-chain value is not public (USTRY c_factor at the incident, overwritten by the post-exploit set_reserve), the cited estimate is used and labelled.",
+  "sources": {
+    "oracle_path": "DK27ss/YieldBlox-10M-PoC README (on-chain diagnosticEventsXdr trace); Keel-Official/keel-backend docs/evidences/2026-08-25-oracle-and-pool-config.md [P on-chain reads]",
+    "max_dev_zero": "Keel 2026-08-25 evidence R5: aggregator instance storage USTRY AssetConfig max_dev=10 at read time; BUT the incident trace shows the two-round deviation check passed because both windows carried the poisoned price (Blockaid: 'compared each new price only to the immediately preceding window'). The scanner's DEVIATION_UNBOUNDED models the structural miss: a 2-round consecutive-window check with no cross-source median and no depth floor.",
+    "ustry_cfactor": "Keel docs/evidences/2026-08-31-ustry-reserve-config-history.md: Feb c_factor not recoverable from public sources; inverting Blockaid HF=1.0985 gives c_factor_USTRY ~0.95-0.98 [E]. Today it is 0 (collateral disabled, post-remediation).",
+    "price": "Normal USTRY ~1.057 USDC; pushed to ~106.74 (~100x). Order book at ledger 61340262 had one ask of 1.2185 USTRY at 106.74 and one bid of 0.0001 USTRY at 1.057 (Keel testdata/fixtures/ustry_pre_exploit.md [P, hand-computed before implementation]).",
+    "borrowed": "DK27ss PoC: ~1,000,197 USDC + 61,249,278 XLM borrowed, ~$10.86M total. poolBorrowableOtherUsd uses that reported round total (10,860,000). It is the value actually borrowed in the incident, used as a proxy for borrowable; no source cites the XLM/USD price behind it [E]."
+  },
+  "pool": "CCCCIQSDILITHMM7PBSLVDT5MISSY7R26MNZXCX4H7J5JQ5FPIYOGYFS",
+  "oracle": {
+    "oracle": "CD74A3C54EKUVEGUC6WNTUPOTHB624WFKXN3IYTFJGX3EHXDXHCYMXXR",
+    "kind": "blend-oracle-aggregator",
+    "wasmHash": "8cf43882ff2e",
+    "baseAsset": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+    "decimals": 7,
+    "maxAgeSeconds": 900,
+    "resolutionSeconds": 300,
+    "sourceCount": 1,
+    "crossSourceMedian": false,
+    "perAsset": {
+      "CBLV4ATSIWU67CFSQU2NVRKINQIKUZ2ODSZBUJTJ43VJVRSBTZYOPNUR": { "maxDevPct": 10, "oracleIndex": 0 }
+    },
+    "notes": ["incident-time: USTRY max_dev=10 but the 2-round consecutive-window check was defeated by holding the poisoned price across both rounds; single source, no cross-source median, no liquidity floor"]
+  },
+  "ustryReserve": {
+    "asset": "CBLV4ATSIWU67CFSQU2NVRKINQIKUZ2ODSZBUJTJ43VJVRSBTZYOPNUR",
+    "index": 5,
+    "decimals": 7,
+    "enabled": true,
+    "cFactor": 0.95,
+    "lFactor": 0.9,
+    "util": 0.5,
+    "maxUtil": 0.8,
+    "supplyCap": 250000,
+    "suppliedUnits": 12881.72,
+    "borrowedUnits": 0
+  },
+  "ustryBook": {
+    "referencePrice": 1.057,
+    "askDepthBoundAsset": 5,
+    "comment": "The only cited fact about the book is Rekt's 'fewer than 5 USTRY of ask depth near the ~$1.06 real price'. No ladder is invented: 5 USTRY is used as an UPPER BOUND on the depth between spot and the +50% target, all priced at the target, so the resulting cost is an upper bound. (Keel's ledger-61340262 snapshot shows the single ask ALREADY relocated to 106.74 after the attacker placed it, so no ledger holds the honest pre-attack book.)"
+  },
+  "poolBorrowableOtherUsd": 10860000,
+  "_expected_note": "USTRY's max_dev was 10 (nominally armed), so DEVIATION_UNBOUNDED does NOT fire. The scanner still flags the pool because the deviation check was defeated by holding the poisoned price across both of the 2 consecutive windows it compared, and there was no cross-source median and no liquidity floor to catch it: NO_CROSS_SOURCE_MEDIAN + THIN_ASK_DEPTH + CHEAP_TO_MOVE drive the manipulable verdict. This is the defensible lesson: an armed single-source deviation bound was not enough.",
+  "expected": {
+    "flags": ["NO_CROSS_SOURCE_MEDIAN", "SINGLE_SOURCE", "THIN_ASK_DEPTH", "CHEAP_TO_MOVE"],
+    "manipulable": true
+  }
+}

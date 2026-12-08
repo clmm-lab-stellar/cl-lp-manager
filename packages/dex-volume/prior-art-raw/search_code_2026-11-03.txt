@@ -1,0 +1,52 @@
+=== code: CHAIN.STELLAR repo:DefiLlama/dimension-adapters (2026-11-03T20:12:09Z)
+total=31
+fees/ondo.ts
+new-users/stellar.ts
+fees/stellar/index.ts
+dexs/Scopuly/index.ts
+dexs/stellarx/index.ts
+active-users/stellar.ts
+aggregators/lumagg/index.ts
+new-users/xoxno-lending.ts
+active-users/xoxno-lending.ts
+fees/wisdomtree/index.ts
+dexs/defa/index.ts
+liquidations/xoxno-lending/index.ts
+fees/bim/index.ts
+dexs/aqua-network/index.ts
+fees/spiko/index.ts
+dexs/soroswap/index.ts
+aggregators/bim/index.ts
+fees/xoxno-lending/index.ts
+fees/cctp/index.ts
+bridges/cashmere.ts
+fees/blend-pools/index.ts
+aggregators/soroswap-aggregator/index.ts
+fees/franklin-templeton/index.ts
+fees/alula/index.ts
+bridge-aggregators/rubic/index.ts
+fees/blend-backstop-v2/index.ts
+helpers/aggregators/soheil.ts
+fees/blend-pools-v2/index.ts
+bridge-aggregators/bim/index.ts
+dexs/allbridge-classic/index.ts
+bridge-aggregators/allbridge-next/index.ts
+=== code: horizon.stellar.org repo:DefiLlama/dimension-adapters (2026-11-03T20:12:19Z)
+total=1
+fees/ondo.ts
+=== code: stellar.history_trades repo:DefiLlama/dimension-adapters (2026-11-03T20:12:32Z)
+total=0
+=== code: soroban-rpc repo:DefiLlama/dimension-adapters (2026-11-03T20:12:46Z)
+total=1
+fees/spiko/index.ts
+=== code: stellar repo:DefiLlama/dimension-adapters path:helpers (2026-11-03T20:12:55Z)
+total=4
+helpers/chains.ts
+helpers/getBlock.ts
+helpers/aggregators/soheil.ts
+helpers/coreAssets.json
+=== code: stellar.expert repo:DefiLlama/dimension-adapters (2026-11-03T20:13:07Z)
+total=3
+new-users/stellar.ts
+active-users/stellar.ts
+fees/wisdomtree/index.ts

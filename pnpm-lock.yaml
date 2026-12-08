@@ -6,7 +6,35 @@ settings:
 
 importers:
 
-  .:
+  .: {}
+
+  packages/cl-backtest:
+    dependencies:
+      '@stellar/stellar-sdk':
+        specifier: ^17.3.0
+        version: 17.4.0
+    devDependencies:
+      '@types/node':
+        specifier: ^24.0.0
+        version: 24.19.2
+      typescript:
+        specifier: ^7.0.2
+        version: 7.0.2
+
+  packages/dex-volume:
+    dependencies:
+      '@stellar/stellar-sdk':
+        specifier: ^17.3.0
+        version: 17.4.0
+    devDependencies:
+      '@types/node':
+        specifier: ^24.0.0
+        version: 24.19.2
+      typescript:
+        specifier: ^7.0.2
+        version: 7.0.2
+
+  packages/lending-risk:
     dependencies:
       '@stellar/stellar-sdk':
         specifier: ^17.3.0

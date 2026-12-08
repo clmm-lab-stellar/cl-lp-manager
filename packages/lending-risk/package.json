@@ -1,0 +1,33 @@
+{
+  "name": "@sik/lending-risk",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Read-only oracle-manipulability scanner for mainnet Blend (v1/v2/v2.1) and Blend-fork lending pools on Stellar. Never signs or submits.",
+  "license": "Apache-2.0",
+  "packageManager": "pnpm@10.22.0",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "bin": {
+    "lrl": "./src/cli.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "node --test \"test/*.test.ts\"",
+    "lint": "node scripts/lint.ts",
+    "check": "pnpm lint && pnpm typecheck && pnpm test",
+    "scan": "node src/cli.ts scan",
+    "capture": "node scripts/capture.ts",
+    "amm:validate": "node scripts/amm-validation.ts --mode replay",
+    "demo:data": "node scripts/demo-data.ts",
+    "web:build": "pnpm demo:data && pnpm --dir web install --ignore-workspace --frozen-lockfile && pnpm --dir web build"
+  },
+  "dependencies": {
+    "@stellar/stellar-sdk": "^17.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^7.0.2"
+  }
+}

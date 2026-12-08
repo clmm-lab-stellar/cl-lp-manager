@@ -1,0 +1,15 @@
+{
+  "capturedAt": "2026-11-03T22:15:43.347Z",
+  "script": "node src/cli.ts crosscheck-xlm-usdc",
+  "endpoints": {
+    "horizonUrl": "https://horizon.stellar.org",
+    "rpcUrl": "https://mainnet.sorobanrpc.com",
+    "stellarExpertUrl": "https://api.stellar.expert/explorer/public"
+  },
+  "ledgerRange": {
+    "fromLedger": 65274333,
+    "toLedger": 65291613
+  },
+  "liveRequests": 257,
+  "note": "Derived summary only. Raw Horizon pages stay in the gitignored .cache/ (size); the Stellar Expert market snapshot is live-only and is copied into summary.json."
+}

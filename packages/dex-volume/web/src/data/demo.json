@@ -1,0 +1,923 @@
+{
+ "schema": 1,
+ "generatedBy": "pnpm demo:data (scripts/demo-data.ts), offline from committed files",
+ "sourceFiles": [
+  "TASKS.md",
+  "drafts/pr/01-stellar-dex-and-amm.md",
+  "drafts/pr/02-sushi-stellar.md",
+  "drafts/pr/03-phoenix-defi-hub.md",
+  "drafts/pr/04-stellarbroker-question.md",
+  "drafts/upstream/dexs/phoenix-defi-hub/index.ts",
+  "drafts/upstream/dexs/stellar-amm/index.ts",
+  "drafts/upstream/dexs/stellar-dex/index.ts",
+  "drafts/upstream/dexs/sushi-stellar/index.ts",
+  "drafts/upstream/helpers/stellar.ts",
+  "fixtures/crosscheck-xlm-usdc-2026-11-03T2215/provenance.json",
+  "fixtures/crosscheck-xlm-usdc-2026-11-03T2215/summary.json",
+  "fixtures/day-2026-11-07-soroban/expected.json",
+  "fixtures/day-2026-11-07-soroban/provenance.json",
+  "fixtures/hour-2026-11-02T12/expected.json",
+  "fixtures/hour-2026-11-02T12/provenance.json",
+  "fixtures/hour-2026-11-07T12/expected.json",
+  "fixtures/hour-2026-11-07T12/provenance.json",
+  "fixtures/pool-registry/provenance.json",
+  "fixtures/soroban-2026-11-03T15-17/expected.json",
+  "fixtures/soroban-2026-11-03T15-17/provenance.json"
+ ],
+ "windows": [
+  {
+   "id": "hour-2026-11-02T12",
+   "start": "2026-11-02T12:00:00.000Z",
+   "end": "2026-11-02T13:00:00.000Z",
+   "hours": 1,
+   "capturedAt": "2026-11-03T21:39:46.388Z",
+   "script": "node src/cli.ts capture hour-2026-11-02T12 --start 2026-11-02T12:00:00Z --end 2026-11-02T13:00:00Z stellar-dex stellar-amm sushi-stellar phoenix-defi-hub",
+   "endpoints": {
+    "horizonUrl": "https://horizon.stellar.org",
+    "rpcUrl": "https://mainnet.sorobanrpc.com",
+    "stellarExpertUrl": "https://api.stellar.expert/explorer/public"
+   },
+   "liveRequests": 190,
+   "provenanceFile": "fixtures/hour-2026-11-02T12/provenance.json",
+   "prices": {
+    "XLM": 0.1678496237196124,
+    "USDC": 1,
+    "EURC": 1.0961752321752838
+   },
+   "results": [
+    {
+     "slug": "stellar-dex",
+     "usd": 24926.64087810791,
+     "unpricedTokens": 0,
+     "byToken": [
+      {
+       "symbol": "XLM",
+       "units": 69179.284316,
+       "price": 0.1678496237196124,
+       "usd": 11611.716841632684
+      },
+      {
+       "symbol": "USDC",
+       "units": 13144.2525809,
+       "price": 1,
+       "usd": 13144.2525809
+      },
+      {
+       "symbol": "EURC",
+       "units": 155.6972376,
+       "price": 1.0961752321752838,
+       "usd": 170.6714555752303
+      }
+     ],
+     "fromLedger": 65267004,
+     "toLedger": 65267724,
+     "events": 3533,
+     "counted": 3256,
+     "noCoreAsset": 207,
+     "issuerExcluded": 70,
+     "issuerExcludedLeg": {
+      "XLM": 13.0506115,
+      "USDC": 3260860
+     },
+     "requests": 18,
+     "requestKind": "Horizon /trades pages",
+     "pools": null,
+     "poolSource": null,
+     "eventWord": "trades"
+    },
+    {
+     "slug": "stellar-amm",
+     "usd": 6989.619799003193,
+     "unpricedTokens": 0,
+     "byToken": [
+      {
+       "symbol": "XLM",
+       "units": 16489.5753832,
+       "price": 0.1678496237196124,
+       "usd": 2767.769023366304
+      },
+      {
+       "symbol": "USDC",
+       "units": 4220.9985177,
+       "price": 1,
+       "usd": 4220.9985177
+      },
+      {
+       "symbol": "EURC",
+       "units": 0.7774833,
+       "price": 1.0961752321752838,
+       "usd": 0.8522579368899058
+      }
+     ],
+     "fromLedger": 65267004,
+     "toLedger": 65267724,
+     "events": 39188,
+     "counted": 2671,
+     "noCoreAsset": 36517,
+     "issuerExcluded": 0,
+     "issuerExcludedLeg": {},
+     "requests": 196,
+     "requestKind": "Horizon /trades pages",
+     "pools": null,
+     "poolSource": null,
+     "eventWord": "trades"
+    },
+    {
+     "slug": "sushi-stellar",
+     "usd": 1439.1671926,
+     "unpricedTokens": 0,
+     "byToken": [
+      {
+       "symbol": "USDC",
+       "units": 1439.1671926,
+       "price": 1,
+       "usd": 1439.1671926
+      }
+     ],
+     "fromLedger": 65267004,
+     "toLedger": 65267724,
+     "events": 7,
+     "counted": 7,
+     "noCoreAsset": 0,
+     "issuerExcluded": null,
+     "issuerExcludedLeg": {},
+     "requests": 3,
+     "requestKind": "RPC getEvents calls",
+     "pools": 64,
+     "poolSource": "stellar-expert",
+     "eventWord": "swaps"
+    },
+    {
+     "slug": "phoenix-defi-hub",
+     "usd": 0,
+     "unpricedTokens": 0,
+     "byToken": [],
+     "fromLedger": 65267004,
+     "toLedger": 65267724,
+     "events": 0,
+     "counted": 0,
+     "noCoreAsset": 0,
+     "issuerExcluded": null,
+     "issuerExcludedLeg": {},
+     "requests": 1,
+     "requestKind": "RPC getEvents calls",
+     "pools": 14,
+     "poolSource": "stellar-expert",
+     "eventWord": "swaps"
+    }
+   ]
+  },
+  {
+   "id": "soroban-2026-11-03T15-17",
+   "start": "2026-11-03T15:00:00.000Z",
+   "end": "2026-11-03T17:00:00.000Z",
+   "hours": 2,
+   "capturedAt": "2026-11-03T21:59:29.954Z",
+   "script": "node src/cli.ts capture soroban-2026-11-03T15-17 --start 2026-11-03T15:00:00Z --end 2026-11-03T17:00:00Z phoenix-defi-hub sushi-stellar",
+   "endpoints": {
+    "horizonUrl": "https://horizon.stellar.org",
+    "rpcUrl": "https://mainnet.sorobanrpc.com",
+    "stellarExpertUrl": "https://api.stellar.expert/explorer/public"
+   },
+   "liveRequests": 24,
+   "provenanceFile": "fixtures/soroban-2026-11-03T15-17/provenance.json",
+   "prices": {
+    "USDC": 1,
+    "EURC": 1.1064651575304305
+   },
+   "results": [
+    {
+     "slug": "phoenix-defi-hub",
+     "usd": 12.665652520623496,
+     "unpricedTokens": 0,
+     "byToken": [
+      {
+       "symbol": "USDC",
+       "units": 7.4422424,
+       "price": 1,
+       "usd": 7.4422424
+      },
+      {
+       "symbol": "EURC",
+       "units": 4.7208085,
+       "price": 1.1064651575304305,
+       "usd": 5.2234101206234955
+      }
+     ],
+     "fromLedger": 65286393,
+     "toLedger": 65287833,
+     "events": 5,
+     "counted": 5,
+     "noCoreAsset": 0,
+     "issuerExcluded": null,
+     "issuerExcludedLeg": {},
+     "requests": 1,
+     "requestKind": "RPC getEvents calls",
+     "pools": 14,
+     "poolSource": "stellar-expert",
+     "eventWord": "swaps"
+    },
+    {
+     "slug": "sushi-stellar",
+     "usd": 7031.3708281,
+     "unpricedTokens": 0,
+     "byToken": [
+      {
+       "symbol": "USDC",
+       "units": 7031.3708281,
+       "price": 1,
+       "usd": 7031.3708281
+      }
+     ],
+     "fromLedger": 65286393,
+     "toLedger": 65287833,
+     "events": 45,
+     "counted": 45,
+     "noCoreAsset": 0,
+     "issuerExcluded": null,
+     "issuerExcludedLeg": {},
+     "requests": 3,
+     "requestKind": "RPC getEvents calls",
+     "pools": 64,
+     "poolSource": "stellar-expert",
+     "eventWord": "swaps"
+    }
+   ]
+  },
+  {
+   "id": "day-2026-11-07-soroban",
+   "start": "2026-11-07T00:00:00.000Z",
+   "end": "2026-11-08T00:00:00.000Z",
+   "hours": 24,
+   "capturedAt": "2026-11-08T08:52:13.065Z",
+   "script": "node src/cli.ts capture day-2026-11-07-soroban --start 2026-11-07 --end 2026-11-08 sushi-stellar phoenix-defi-hub",
+   "endpoints": {
+    "horizonUrl": "https://horizon.stellar.org",
+    "rpcUrl": "https://mainnet.sorobanrpc.com",
+    "stellarExpertUrl": "https://api.stellar.expert/explorer/public"
+   },
+   "liveRequests": 130,
+   "provenanceFile": "fixtures/day-2026-11-07-soroban/provenance.json",
+   "prices": {
+    "XLM": 0.15206764224384442,
+    "USDC": 1,
+    "EURC": 1.1014110095807415
+   },
+   "results": [
+    {
+     "slug": "sushi-stellar",
+     "usd": 22432.611443753325,
+     "unpricedTokens": 0,
+     "byToken": [
+      {
+       "symbol": "XLM",
+       "units": 84.4951823,
+       "price": 0.15206764224384442,
+       "usd": 12.848983153324815
+      },
+      {
+       "symbol": "USDC",
+       "units": 22419.7624606,
+       "price": 1,
+       "usd": 22419.7624606
+      }
+     ],
+     "fromLedger": 65344712,
+     "toLedger": 65361992,
+     "events": 245,
+     "counted": 240,
+     "noCoreAsset": 5,
+     "issuerExcluded": null,
+     "issuerExcludedLeg": {},
+     "requests": 27,
+     "requestKind": "RPC getEvents calls",
+     "pools": 68,
+     "poolSource": "registry-snapshot+rpc",
+     "eventWord": "swaps"
+    },
+    {
+     "slug": "phoenix-defi-hub",
+     "usd": 62.392240679611675,
+     "unpricedTokens": 0,
+     "byToken": [
+      {
+       "symbol": "XLM",
+       "units": 14.0474329,
+       "price": 0.15206764224384442,
+       "usd": 2.13616000068161
+      },
+      {
+       "symbol": "USDC",
+       "units": 21.0909057,
+       "price": 1,
+       "usd": 21.0909057
+      },
+      {
+       "symbol": "EURC",
+       "units": 35.5590916,
+       "price": 1.1014110095807415,
+       "usd": 39.16517497893007
+      }
+     ],
+     "fromLedger": 65344712,
+     "toLedger": 65361992,
+     "events": 38,
+     "counted": 38,
+     "noCoreAsset": 0,
+     "issuerExcluded": null,
+     "issuerExcludedLeg": {},
+     "requests": 9,
+     "requestKind": "RPC getEvents calls",
+     "pools": 14,
+     "poolSource": "registry-snapshot+rpc",
+     "eventWord": "swaps"
+    }
+   ]
+  },
+  {
+   "id": "hour-2026-11-07T12",
+   "start": "2026-11-07T12:00:00.000Z",
+   "end": "2026-11-07T13:00:00.000Z",
+   "hours": 1,
+   "capturedAt": "2026-11-08T08:55:01.569Z",
+   "script": "node src/cli.ts capture hour-2026-11-07T12 --start 2026-11-07T12:00:00Z --end 2026-11-07T13:00:00Z stellar-dex stellar-amm sushi-stellar phoenix-defi-hub",
+   "endpoints": {
+    "horizonUrl": "https://horizon.stellar.org",
+    "rpcUrl": "https://mainnet.sorobanrpc.com",
+    "stellarExpertUrl": "https://api.stellar.expert/explorer/public"
+   },
+   "liveRequests": 610,
+   "provenanceFile": "fixtures/hour-2026-11-07T12/provenance.json",
+   "prices": {
+    "XLM": 0.15215075804562334,
+    "USDC": 1,
+    "EURC": 1.09892354766298
+   },
+   "results": [
+    {
+     "slug": "stellar-dex",
+     "usd": 20470.99318013821,
+     "unpricedTokens": 0,
+     "byToken": [
+      {
+       "symbol": "XLM",
+       "units": 42202.1842583,
+       "price": 0.15215075804562334,
+       "usd": 6421.094326081417
+      },
+      {
+       "symbol": "USDC",
+       "units": 14048.419429,
+       "price": 1,
+       "usd": 14048.419429
+      },
+      {
+       "symbol": "EURC",
+       "units": 1.3462493,
+       "price": 1.09892354766298,
+       "usd": 1.4794250567948033
+      }
+     ],
+     "fromLedger": 65353352,
+     "toLedger": 65354072,
+     "events": 10111,
+     "counted": 8599,
+     "noCoreAsset": 533,
+     "issuerExcluded": 979,
+     "issuerExcludedLeg": {
+      "XLM": 2.4363021
+     },
+     "requests": 51,
+     "requestKind": "Horizon /trades pages",
+     "pools": null,
+     "poolSource": null,
+     "eventWord": "trades"
+    },
+    {
+     "slug": "stellar-amm",
+     "usd": 5471.151915790223,
+     "unpricedTokens": 0,
+     "byToken": [
+      {
+       "symbol": "XLM",
+       "units": 7141.7685143,
+       "price": 0.15215075804562334,
+       "usd": 1086.62549323711
+      },
+      {
+       "symbol": "USDC",
+       "units": 4380.3211139,
+       "price": 1,
+       "usd": 4380.3211139
+      },
+      {
+       "symbol": "EURC",
+       "units": 3.8267527,
+       "price": 1.09892354766298,
+       "usd": 4.205308653112887
+      }
+     ],
+     "fromLedger": 65353352,
+     "toLedger": 65354072,
+     "events": 93776,
+     "counted": 43699,
+     "noCoreAsset": 49761,
+     "issuerExcluded": 316,
+     "issuerExcludedLeg": {
+      "XLM": 0.0011544,
+      "USDC": 0.0002885
+     },
+     "requests": 469,
+     "requestKind": "Horizon /trades pages",
+     "pools": null,
+     "poolSource": null,
+     "eventWord": "trades"
+    },
+    {
+     "slug": "sushi-stellar",
+     "usd": 1802.6990274111286,
+     "unpricedTokens": 0,
+     "byToken": [
+      {
+       "symbol": "XLM",
+       "units": 4.275242,
+       "price": 0.15215075804562334,
+       "usd": 0.6504813111284868
+      },
+      {
+       "symbol": "USDC",
+       "units": 1802.0485461,
+       "price": 1,
+       "usd": 1802.0485461
+      }
+     ],
+     "fromLedger": 65353352,
+     "toLedger": 65354072,
+     "events": 14,
+     "counted": 14,
+     "noCoreAsset": 0,
+     "issuerExcluded": null,
+     "issuerExcludedLeg": {},
+     "requests": 3,
+     "requestKind": "RPC getEvents calls",
+     "pools": 68,
+     "poolSource": "registry-snapshot+rpc",
+     "eventWord": "swaps"
+    },
+    {
+     "slug": "phoenix-defi-hub",
+     "usd": 5.606896548139925,
+     "unpricedTokens": 0,
+     "byToken": [
+      {
+       "symbol": "USDC",
+       "units": 1.7981316,
+       "price": 1,
+       "usd": 1.7981316
+      },
+      {
+       "symbol": "EURC",
+       "units": 3.4659053,
+       "price": 1.09892354766298,
+       "usd": 3.808764948139925
+      }
+     ],
+     "fromLedger": 65353352,
+     "toLedger": 65354072,
+     "events": 3,
+     "counted": 3,
+     "noCoreAsset": 0,
+     "issuerExcluded": null,
+     "issuerExcludedLeg": {},
+     "requests": 1,
+     "requestKind": "RPC getEvents calls",
+     "pools": 14,
+     "poolSource": "registry-snapshot+rpc",
+     "eventWord": "swaps"
+    }
+   ]
+  }
+ ],
+ "crosscheck": {
+  "pair": "XLM/USDC",
+  "window": {
+   "start": 1793657700,
+   "end": 1793744100,
+   "startIso": "2026-11-02T22:15:00.000Z",
+   "endIso": "2026-11-03T22:15:00.000Z",
+   "fromLedger": 65274333,
+   "toLedger": 65291613
+  },
+  "stellarExpertFetchedAt": "2026-11-03T22:15:43.347Z",
+  "ours": {
+   "orderbook": {
+    "trades": 45308,
+    "pages": 227,
+    "xlmStroops": "29708324529334",
+    "usdcStroops": "4857766904490",
+    "issuerTrades": 0
+   },
+   "liquidity_pool": {
+    "trades": 1332,
+    "pages": 7,
+    "xlmStroops": "8073170685126",
+    "usdcStroops": "1320189867522",
+    "issuerTrades": 0
+   }
+  },
+  "aggregations": {
+   "buckets": 1416,
+   "trades": 46640,
+   "base_volume": 3778149.5214459985,
+   "counter_volume": 617795.6772012004
+  },
+  "comparisons": [
+   {
+    "what": "trades (order book + pools) vs Stellar Expert trades24h",
+    "ours": 46640,
+    "theirs": 47211,
+    "diffPct": -1.21
+   },
+   {
+    "what": "XLM volume (order book + pools) vs Stellar Expert base_volume24h",
+    "ours": 3778149.521446,
+    "theirs": 4059372.5156402,
+    "diffPct": -6.93
+   },
+   {
+    "what": "USDC volume (order book + pools) vs Stellar Expert counter_volume24h",
+    "ours": 617795.6772012,
+    "theirs": 663759.6537005,
+    "diffPct": -6.92
+   },
+   {
+    "what": "trades (order book + pools) vs Horizon trade_aggregations",
+    "ours": 46640,
+    "theirs": 46640,
+    "diffPct": 0
+   },
+   {
+    "what": "USDC volume (order book + pools) vs Horizon trade_aggregations counter_volume",
+    "ours": 617795.6772012,
+    "theirs": 617795.6772012004,
+    "diffPct": 0
+   },
+   {
+    "what": "trades (order book only) vs Stellar Expert trades24h",
+    "ours": 45308,
+    "theirs": 47211,
+    "diffPct": -4.03
+   },
+   {
+    "what": "XLM volume (order book only) vs Stellar Expert base_volume24h",
+    "ours": 2970832.4529334,
+    "theirs": 4059372.5156402,
+    "diffPct": -26.82
+   },
+   {
+    "what": "USDC volume (order book only) vs Stellar Expert counter_volume24h",
+    "ours": 485776.690449,
+    "theirs": 663759.6537005,
+    "diffPct": -26.81
+   },
+   {
+    "what": "trades (order book only) vs Horizon trade_aggregations",
+    "ours": 45308,
+    "theirs": 46640,
+    "diffPct": -2.86
+   },
+   {
+    "what": "USDC volume (order book only) vs Horizon trade_aggregations counter_volume",
+    "ours": 485776.690449,
+    "theirs": 617795.6772012004,
+    "diffPct": -21.37
+   }
+  ],
+  "capturedAt": "2026-11-03T22:15:43.347Z",
+  "script": "node src/cli.ts crosscheck-xlm-usdc",
+  "liveRequests": 257,
+  "provenanceFile": "fixtures/crosscheck-xlm-usdc-2026-11-03T2215/provenance.json"
+ },
+ "poolRegistry": {
+  "capturedAt": "2026-11-03T21:59:39.163Z",
+  "script": "node scripts/pool-registry-snapshot.ts soroban-2026-11-03T15-17",
+  "derivedFrom": "fixtures/soroban-2026-11-03T15-17/http (recorded Stellar Expert responses)",
+  "endpoints": {
+   "stellarExpertUrl": "https://api.stellar.expert/explorer/public"
+  },
+  "coveredThroughLedger": 65287832,
+  "coverageRule": "last ledger of the soroban-2026-11-03T15-17 capture window (window end 2026-11-03T17:00:00.000Z), which closed before the Stellar Expert responses were fetched",
+  "factories": [
+   {
+    "factory": "CD3KRKGDRVWPXVB3VXLUMQKMX6XZ6Q2H334IVZD4XXNAMKSRVQL5GLYF",
+    "events": 129,
+    "fetchedAt": "2026-11-03T22:01:31.837Z"
+   },
+   {
+    "factory": "CB4SVAWJA6TSRNOJZ7W2AWFW46D5VR4ZMFZKDIKXEINZCZEGZCJZCKMI",
+    "events": 25,
+    "fetchedAt": "2026-11-03T21:59:39.163Z"
+   }
+  ],
+  "note": "Snapshot of public mainnet factory events, used for pool discovery when Stellar Expert refuses (HTTP 402 since 2026-11-08). Events after coveredThroughLedger come from RPC getEvents (src/adapters/soroban.ts).",
+  "provenanceFile": "fixtures/pool-registry/provenance.json"
+ },
+ "issuerFinding": {
+  "window": "hour-2026-11-02T12",
+  "trades": 70,
+  "usdcUnits": 3260860,
+  "xlmUnits": 13.0506115,
+  "countedUsd": 24926.64087810791,
+  "xlmPrice": 0.1678496237196124
+ },
+ "venues": [
+  {
+   "slug": "stellar-dex",
+   "name": "Stellar DEX",
+   "kind": "Order book (classic protocol)",
+   "version": 2,
+   "start": "2025-09-19",
+   "sources": [
+    "Horizon /trades?trade_type=orderbook (paged by ledger cursor)",
+    "Horizon /ledgers/{seq} (window -> ledger range)"
+   ],
+   "methodology": "Sum of every order-book trade on the Stellar DEX (offers crossed by manage-offer and path-payment operations), counting one side per trade: the USDC, EURC or XLM leg. Trades between two other assets, and trades where the issuer of one of the traded assets is a party (issuance or redemption), are not counted. Liquidity-pool trades are excluded (listed separately as Stellar AMM).",
+   "doublecounted": false,
+   "status": "works",
+   "draft": {
+    "kind": "horizon",
+    "files": [
+     "drafts/upstream/helpers/stellar.ts",
+     "drafts/upstream/dexs/stellar-dex/index.ts"
+    ],
+    "pr": "drafts/pr/01-stellar-dex-and-amm.md"
+   }
+  },
+  {
+   "slug": "stellar-amm",
+   "name": "Stellar AMM",
+   "kind": "Constant-product pools (classic protocol)",
+   "version": 2,
+   "start": "2025-09-19",
+   "sources": [
+    "Horizon /trades?trade_type=liquidity_pool (paged by ledger cursor)",
+    "Horizon /ledgers/{seq}"
+   ],
+   "methodology": "Sum of every trade against Stellar's built-in liquidity pools (path payments routed through a pool), counting one side per trade: the USDC, EURC or XLM leg. Trades between two other assets, and trades where the issuer of one of the traded assets is a party (issuance or redemption), are not counted.",
+   "doublecounted": false,
+   "status": "works",
+   "draft": {
+    "kind": "horizon",
+    "files": [
+     "drafts/upstream/helpers/stellar.ts",
+     "drafts/upstream/dexs/stellar-amm/index.ts"
+    ],
+    "pr": "drafts/pr/01-stellar-dex-and-amm.md"
+   }
+  },
+  {
+   "slug": "sushi-stellar",
+   "name": "Sushi Stellar",
+   "kind": "Concentrated liquidity (Soroban)",
+   "version": 2,
+   "start": "2026-03-03",
+   "sources": [
+    "Stellar Expert /contract/{factory}/events (pool_created); since 2026-11-08 (HTTP 402) a committed snapshot of those events + RPC getEvents on the factory (DLA-019)",
+    "Stellar RPC getEvents (pool swap events, ~7 day retention)",
+    "Horizon /ledgers/{seq}"
+   ],
+   "methodology": "Sum of every swap in SushiSwap V3 pools created by the Sushi Stellar factory, counting one side per swap: the USDC, EURC or XLM leg. Swaps in pools with neither token are not counted.",
+   "doublecounted": false,
+   "status": "works",
+   "draft": {
+    "kind": "dune",
+    "files": [
+     "drafts/upstream/dexs/sushi-stellar/index.ts"
+    ],
+    "pr": "drafts/pr/02-sushi-stellar.md"
+   }
+  },
+  {
+   "slug": "phoenix-defi-hub",
+   "name": "Phoenix DeFi Hub",
+   "kind": "AMM pools (Soroban)",
+   "version": 2,
+   "start": "2024-05-07",
+   "sources": [
+    "Stellar Expert /contract/{factory}/events (create/liquidity_pool); since 2026-11-08 (HTTP 402) a committed snapshot of those events + RPC getEvents on the factory (DLA-019)",
+    "Stellar RPC getEvents (pool swap events, ~7 day retention)",
+    "Horizon /ledgers/{seq}"
+   ],
+   "methodology": "Sum of every swap in liquidity pools registered by the Phoenix factory, counting one side per swap: the USDC, EURC or XLM leg (gross offer amount when sold, amount paid out when bought). Swaps in pools with neither token are not counted.",
+   "doublecounted": false,
+   "status": "works",
+   "draft": {
+    "kind": "dune",
+    "files": [
+     "drafts/upstream/dexs/phoenix-defi-hub/index.ts"
+    ],
+    "pr": "drafts/pr/03-phoenix-defi-hub.md"
+   }
+  },
+  {
+   "slug": "stellarbroker",
+   "name": "StellarBroker",
+   "kind": "Swap router (aggregator)",
+   "version": 1,
+   "start": "2025-03-11",
+   "sources": [],
+   "methodology": "Not implemented: no public, verifiable source of StellarBroker routed volume was found.",
+   "doublecounted": true,
+   "status": "stub",
+   "draft": null
+  }
+ ],
+ "drafts": [
+  {
+   "path": "drafts/pr/01-stellar-dex-and-amm.md",
+   "title": "PR draft: Stellar DEX (SDEX) and Stellar AMM volume",
+   "lines": 68,
+   "text": "# PR draft: Stellar DEX (SDEX) and Stellar AMM volume\n\n**Status: draft, not posted. The user opens it.**\n\nTitle: `stellar-dex, stellar-amm: track volume of Stellar's built-in order book and liquidity pools`\n\n---\n\nAdds daily volume for two existing Stellar listings that have TVL but no volume:\n\n- `dexs/stellar-dex/index.ts`: **Stellar DEX**, the order book built into the Stellar protocol.\n- `dexs/stellar-amm/index.ts`: **Stellar AMM**, the constant-product liquidity pools built into the protocol (CAP-38).\n- `helpers/stellar.ts`: shared Horizon helper (time → ledger search, trade paging, one-leg rule). No new dependencies.\n\nLinks: website https://stellar.org · X https://x.com/StellarOrg · docs https://developers.stellar.org/docs/learn/fundamentals/liquidity-on-stellar-sdex-liquidity-pools · Horizon trades API https://developers.stellar.org/docs/data/apis/horizon/api-reference/resources/trades\n\nServer-side follow-up after merge: `dimensions: { dexs: \"stellar-dex\" }` and `dimensions: { dexs: \"stellar-amm\" }`.\n\n## Methodology\n\n- Source: public Horizon `/trades`, filtered by `trade_type=orderbook` (SDEX) or `trade_type=liquidity_pool` (AMM). Every crossed offer or pool swap is one Horizon trade, recorded on-chain in ledger metadata.\n- Window: `[startTimestamp, endTimestamp)` is mapped to the exact ledger range `[first ledger closing ≥ start, first ledger closing ≥ end)` with a search over `/ledgers/{seq}` (Stellar is in `getBlock`'s blacklist, so `getFromBlock` is not available). Trades are paged from cursor `fromLedger << 32` and stop at the first trade in `toLedger`. A short page before `toLedger` throws, so an unfinished hour is never stored.\n- Volume: one side per trade, the USDC, EURC or XLM side (`coreAssets.json` `stellar`), preferring USDC, then EURC, then XLM, as `addOneToken` does. Trades between two other assets are not counted.\n- Excluded: trades where the issuer of either traded asset is a party. On 2026-11-02 between 12:00 and 13:00 UTC, Circle's USDC issuer swapped $3.26M of USDC 1:1 into another asset through the order book. That is issuance or redemption, not trading. Without this rule that hour would read $3.29M instead of about $25k.\n- `version: 2`, `pullHourly: true`.\n\n## Pre-answered review questions\n\n- **Measured numbers (2026-11-02 12:00-13:00 UTC).** These come from the same logic run locally and are priced with Horizon XLM/USDC VWAP, not DefiLlama prices:\n  - SDEX: 3,533 trades, 3,256 counted, about $24.9k.\n  - AMM: 39,188 trades, 2,671 counted, about $7.0k.\n- **Does the trade paging miss anything?** It was checked over 24 h of XLM/USDC ending 2026-11-03 22:15 UTC. The trade count and USDC volume equal Horizon's own `/trade_aggregations` exactly. Stellar Expert's market endpoint shows 1.2% more trades and 6.9% more volume. Its 24 h window is not aligned with ours, and we have not yet explained the gap.\n- **Zero days?** Not expected: both venues trade every minute.\n- **Overlap with existing listings.**\n  - `dexs/Scopuly` (marked `doublecounted`) and `dexs/stellarx` report pool volume seen through those front-ends. Both draw on the same protocol pools as Stellar AMM.\n  - StellarX has no protocol listing today.\n  - Aggregators that route through SDEX (LumAgg, Soroswap Aggregator, BIM) are already aggregator listings.\n- **Open PRs?** None in dimension-adapters for either venue. We searched PRs, issues and code on 2026-11-03.\n- **Request cost.** Measured over the same hour:\n  - SDEX: about 18 Horizon trade pages per hour.\n  - AMM: about 196 pages per hour. Most AMM trades are tiny bot swaps in pools holding none of the three core assets.\n  - Ledger search: a few `/ledgers/{seq}` calls per window boundary (estimate, not counted separately).\n- **History.**\n  - `horizon.stellar.org` keeps a rolling history of about 410 days. On 2026-11-03 its oldest ledger closed on 2025-09-18, and older ledgers return 410. `start` is therefore `2025-09-19`, and that date moves forward.\n  - Older days need a warehouse. A Dune variant over `stellar.history_trades` is sketched below. It has not been run.\n\n## Alternative source (untested sketch, for maintainers who prefer Dune)\n\n```sql\n-- trade_type: 1 = order book (SDEX), 2 = liquidity pool (AMM)  [Hubble data dictionary]\n-- asset type / amount units in Hubble's history_trades not verified; check before use\nSELECT\n  CASE WHEN buying_asset_type = 'native' OR selling_asset_type = 'native' THEN 'XLM' END AS has_xlm,\n  SUM(CASE WHEN selling_asset_code = 'USDC' AND selling_asset_issuer = 'GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN' THEN selling_amount\n           WHEN buying_asset_code  = 'USDC' AND buying_asset_issuer  = 'GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN' THEN buying_amount END) AS usdc_leg\nFROM stellar.history_trades\nWHERE closed_at_date = DATE '<day>' AND trade_type = 1\n  AND selling_account_address NOT IN (COALESCE(selling_asset_issuer, ''), COALESCE(buying_asset_issuer, ''))\n  AND COALESCE(buying_account_address, '') NOT IN (COALESCE(selling_asset_issuer, ''), COALESCE(buying_asset_issuer, ''))\nGROUP BY 1\n```\n\n## Before opening\n\n1. Copy the three files into a fork. Do not copy the `LOCAL SHIM` files.\n2. Run `pnpm test dexs stellar-dex <day+1>` and `pnpm test dexs stellar-amm <day+1>` for two or three recent days in the fork, then paste the output here.\n3. Re-check that no new Stellar volume PR has appeared since 2026-11-03.\n"
+  },
+  {
+   "path": "drafts/pr/02-sushi-stellar.md",
+   "title": "PR draft: Sushi Stellar (SushiSwap V3 on Soroban) DEX volume",
+   "lines": 34,
+   "text": "# PR draft: Sushi Stellar (SushiSwap V3 on Soroban) DEX volume\n\n**Status: draft, not posted. The Dune SQL has not been run (no Dune access): run it before opening (see \"Before opening\").**\n\nTitle: `sushi-stellar: track SushiSwap V3 volume on Stellar from raw contract events`\n\n---\n\nAdds `dexs/sushi-stellar/index.ts`: daily volume for the existing **Sushi Stellar** listing (TVL-only today, parent Sushi), from Soroban contract events in Dune's `stellar.history_contract_events`. Same pattern as the merged `dexs/soroswap` adapter (Dune, `version: 1`, events deduplicated on `contract_event_xdr`).\n\n- Website: https://www.sushi.com (Stellar app under `/stellar`)\n- X: https://x.com/SushiSwap\n- Docs / addresses: factory `CD3KRKGDRVWPXVB3VXLUMQKMX6XZ6Q2H334IVZD4XXNAMKSRVQL5GLYF` is `SUSHISWAP_V3_FACTORY_ADDRESS` in Sushi's SDK: https://github.com/sushi-labs/sushi/blob/master/src/stellar/config/simple-constants.ts (same factory the TVL adapter `projects/sushi-stellar` uses)\n- Server-side follow-up after merge: `dimensions: { dexs: \"sushi-stellar\" }` on the Sushi Stellar listing.\n\n## Methodology\n\n- Pools: every `pool_created` event of the factory (body `{fee, pool_address, sender, tick_spacing, token0, token1}`). 66 pools on 2026-11-03.\n- Swaps: pool events with the single topic `Symbol(\"swap\")`, body `{amount0, amount1, liquidity, recipient, sender, sqrt_price_x96, tick}`. Amounts are signed from the pool's side, as in Uniswap V3.\n- Volume: one side per swap, the absolute amount of the USDC, EURC or XLM leg (coreAssets.json `stellar`), preferring USDC. Pools holding none of the three are skipped. V3 `amountIn` already includes the fee, so the number is gross.\n\n## Pre-answered review questions\n\n- **Zero days?** Measured activity is steady: 7 swaps (USDC side $1,439) in 2026-11-02 12:00-13:00 UTC and 45 swaps ($7,031) in 2026-11-03 15:00-17:00 UTC, from Stellar RPC `getEvents` on the same pools with the same decoding (local harness, not Dune). A zero day would be unusual and worth a look.\n- **Why might it differ from Sushi's own UI?** Only the core-asset leg is counted; swaps in pools without USDC/EURC/XLM are left out (none in the two sampled windows).\n- **Related listings / open PRs?** None for Sushi on Stellar in dimension-adapters (searched PRs, issues and code on 2026-11-03).\n- **Fee rate?** Not tracked in this PR (volume only). Fee tier per pool is in the `fee` field of `pool_created`; protocol fee was set to 1/4 on 2026-04-02 (`set_protocol_fee` event: `fee_protocol0/1` 0 → 4). A fees adapter can follow.\n\n## Before opening (must do)\n\n1. Run the query on Dune for three recent days and check it returns rows (if `topics_decoded`/`data_decoded` use a different JSON shape than the Soroswap query assumes, the regexes return NULL and the adapter throws on `undecoded > 0`).\n2. Compare the USDC-side total for one of those days with `node src/cli.ts run sushi-stellar --start <day> --end <day+1>` in `projects/defillama-adapters` (RPC keeps ~7 days, so pick a day inside that window). Paste both numbers here.\n3. `pnpm test dexs sushi-stellar <day+1>` in the fork.\n"
+  },
+  {
+   "path": "drafts/pr/03-phoenix-defi-hub.md",
+   "title": "PR draft: Phoenix DeFi Hub (Stellar) DEX volume",
+   "lines": 36,
+   "text": "# PR draft: Phoenix DeFi Hub (Stellar) DEX volume\n\n**Status: draft, not posted. The Dune SQL has not been run (no Dune access). Volume is very small; consider whether this PR is worth a maintainer's time (see \"Should this be opened?\").**\n\nTitle: `phoenix-defi-hub: track Phoenix (Stellar) AMM volume from raw contract events`\n\n---\n\nAdds `dexs/phoenix-defi-hub/index.ts` for the existing **Phoenix DeFi Hub** listing on Stellar (TVL-only today). Not the Solana `dexs/phoenix` adapter: different protocol, different chain; a separate folder name avoids the clash.\n\n- Website: https://www.phoenix-hub.io\n- X: (user to fill in; not verified by us)\n- Docs / addresses: factory `CB4SVAWJA6TSRNOJZ7W2AWFW46D5VR4ZMFZKDIKXEINZCZEGZCJZCKMI` is `FACTORY_ADDRESS` in https://github.com/Phoenix-Protocol-Group/phoenix-contracts/blob/main/scripts/upgrade_mainnet.sh\n- Server-side follow-up after merge: `dimensions: { dexs: \"phoenix-defi-hub\" }`.\n\n## Methodology\n\n- Pools: factory events with String topics `(\"create\", \"liquidity_pool\")`, body = pool address. 14 pools on 2026-11-03.\n- Swaps: each swap emits one event per field with String topics `(\"swap\", <field>)`: `sender, sell_token, offer_amount, actual received amount, buy_token, return_amount, spread_amount, referral_fee_amount` (`contracts/pool/src/contract.rs`; same order seen on mainnet).\n- Dune's `history_contract_events` has no event index, so fields are joined per (transaction, pool). When one transaction sells both tokens of the same pool, the swaps cannot be split; those transactions are left out and logged.\n- Volume: one side per swap, the USDC, EURC or XLM side (preferring USDC): the amount offered when that token was sold, the amount paid out when it was bought (net of the pool fee, so slightly below gross on that side).\n\n## Pre-answered review questions\n\n- **Zero days?** Yes, likely. 0 swaps in 2026-11-02 12:00-13:00 UTC; 5 swaps worth $12.67 (USDC/EURC side) in 2026-11-03 15:00-17:00 UTC (local harness on RPC events). TVL is about $47k (protocols API, 2026-11-03).\n- **Related listings / open PRs?** None for the Stellar hub in dimension-adapters. `dexs/phoenix` and `dexs/phoenix-trade` are Solana.\n- **Fees?** Not tracked here.\n\n## Should this be opened?\n\nUpstream asks to list only real activity. Tens of dollars a day is real but tiny. Option: hold this PR and open it with a fees adapter, or skip it. User decision.\n\n## Before opening\n\nSame three steps as `02-sushi-stellar.md`.\n"
+  },
+  {
+   "path": "drafts/pr/04-stellarbroker-question.md",
+   "title": "Draft question to the StellarBroker team (not sent)",
+   "lines": 21,
+   "text": "# Draft question to the StellarBroker team (not sent)\n\nChannel: the user's choice (GitHub issue on `stellar-broker/client` or the team's contact). Agents do not send it.\n\n---\n\nHi, I'm looking at adding StellarBroker to DefiLlama's aggregator volume dashboard. DefiLlama prefers on-chain data that anyone can re-check. I couldn't find a public source for StellarBroker's routed volume:\n\n- the router contract (`stellar-broker/router-contract`) doesn't publish contract events, and I couldn't find its mainnet address in the client or README;\n- `api.stellar.broker` serves quotes and a status JSON, but I found no volume or history endpoint.\n\nWould you consider one of these?\n\n1. Publishing the router contract's mainnet address. Swaps could then be read from its invocations.\n2. Emitting a `swap` event from the router (token in, amount in, token out, amount out). That is the easiest thing for indexers to track.\n3. A daily stats endpoint (volume by token for a given UTC day, with history) that DefiLlama could read.\n\nClassic SDEX legs that users sign directly would still need (3), or a way to identify StellarBroker transactions (for example a memo or source-account convention).\n\nThanks.\n"
+  },
+  {
+   "path": "drafts/upstream/dexs/phoenix-defi-hub/index.ts",
+   "title": "dexs/phoenix-defi-hub/index.ts",
+   "lines": 106,
+   "text": "import { Dependencies, FetchOptions, SimpleAdapter } from \"../../adapters/types\";\nimport { CHAIN } from \"../../helpers/chains\";\nimport { queryDuneSql } from \"../../helpers/dune\";\nimport coreAssets from \"../../helpers/coreAssets.json\";\n\n// Phoenix DeFi Hub AMM on Stellar/Soroban (XYK and stable pools).\n// Factory: FACTORY_ADDRESS in https://github.com/Phoenix-Protocol-Group/phoenix-contracts/blob/main/scripts/upgrade_mainnet.sh\nconst FACTORY = \"CB4SVAWJA6TSRNOJZ7W2AWFW46D5VR4ZMFZKDIKXEINZCZEGZCJZCKMI\";\nconst FACTORY_FIRST_DAY = \"2024-05-07\"; // first (\"create\", \"liquidity_pool\") event\n\nconst CORE_PREFERENCE = [coreAssets.stellar.USDC, coreAssets.stellar.EURC, coreAssets.stellar.XLM];\n\nconst fetch = async (options: FetchOptions) => {\n  const dailyVolume = options.createBalances();\n\n  // Pools: factory events with String topics (\"create\", \"liquidity_pool\") and the pool address as body.\n  // A swap emits one event per field, String topics (\"swap\", <field>): sender, sell_token, offer_amount,\n  // actual received amount, buy_token, return_amount, spread_amount, referral_fee_amount\n  // (contracts/pool/src/contract.rs). history_contract_events has no event index, so fields are joined per\n  // (transaction, pool). A transaction is counted when every swap in it sold the same token of that pool;\n  // transactions that sold both tokens of one pool cannot be split, so they are left out and logged as `ambiguous`.\n  const query = `\n    WITH pools AS (\n      SELECT DISTINCT regexp_extract(data_decoded, '\"address\":\"([A-Z0-9]+)\"', 1) AS pool\n      FROM stellar.history_contract_events\n      WHERE contract_id = '${FACTORY}'\n        AND closed_at_date BETWEEN DATE '${FACTORY_FIRST_DAY}' AND DATE '${options.dateString}'\n        AND type_string = 'ContractEventTypeContract'\n        AND successful = true\n        AND topics_decoded LIKE '%\"string\":\"create\"%'\n        AND topics_decoded LIKE '%\"string\":\"liquidity_pool\"%'\n    ),\n    events AS (\n      SELECT DISTINCT transaction_hash, contract_id, contract_event_xdr, topics_decoded, data_decoded\n      FROM stellar.history_contract_events\n      WHERE closed_at_date = DATE '${options.dateString}'\n        AND contract_id IN (SELECT pool FROM pools)\n        AND type_string = 'ContractEventTypeContract'\n        AND successful = true\n        AND in_successful_contract_call = true\n        AND topics_decoded LIKE '%\"string\":\"swap\"%'\n    ),\n    fields AS (\n      SELECT\n        transaction_hash,\n        contract_id,\n        regexp_extract(topics_decoded, '\"string\":\"(sell_token|offer_amount|buy_token|return_amount)\"', 1) AS field,\n        regexp_extract(data_decoded, '\"address\":\"([A-Z0-9]+)\"', 1) AS address,\n        TRY_CAST(regexp_extract(data_decoded, '\"i128\":\"([0-9]+)\"', 1) AS DECIMAL(38,0)) AS amount\n      FROM events\n    ),\n    per_tx AS (\n      SELECT\n        transaction_hash,\n        contract_id,\n        COUNT(DISTINCT CASE WHEN field = 'sell_token' THEN address END) AS sell_tokens,\n        MAX(CASE WHEN field = 'sell_token' THEN address END) AS sell_token,\n        MAX(CASE WHEN field = 'buy_token' THEN address END) AS buy_token,\n        SUM(CASE WHEN field = 'offer_amount' THEN amount END) AS offer_amount,\n        SUM(CASE WHEN field = 'return_amount' THEN amount END) AS return_amount\n      FROM fields\n      WHERE field IS NOT NULL\n      GROUP BY 1, 2\n    )\n    SELECT sell_token, buy_token, CAST(SUM(offer_amount) AS VARCHAR) AS offer_amount, CAST(SUM(return_amount) AS VARCHAR) AS return_amount,\n      COUNT(*) AS txs\n    FROM per_tx\n    WHERE sell_tokens = 1\n    GROUP BY 1, 2\n    UNION ALL\n    SELECT 'ambiguous', NULL, NULL, NULL, COUNT(*) FROM per_tx WHERE sell_tokens <> 1\n  `;\n\n  const rows: { sell_token: string; buy_token: string | null; offer_amount: string | null; return_amount: string | null; txs: number }[] = await queryDuneSql(options, query);\n\n  for (const row of rows) {\n    if (row.sell_token === \"ambiguous\") {\n      if (Number(row.txs) > 0) console.log(`phoenix-defi-hub ${options.dateString}: ${row.txs} transactions swapped both directions in one pool and were left out`);\n      continue;\n    }\n    // sold side: gross amount offered; bought side: amount paid out by the pool\n    const token = CORE_PREFERENCE.find((c) => c === row.sell_token || c === row.buy_token);\n    if (!token) continue;\n    const amount = token === row.sell_token ? row.offer_amount : row.return_amount;\n    if (amount === null) throw new Error(`phoenix-defi-hub: missing swap amount for ${row.sell_token}/${row.buy_token}`);\n    dailyVolume.add(token, amount);\n  }\n\n  return { dailyVolume };\n};\n\nconst adapter: SimpleAdapter = {\n  version: 1,\n  fetch,\n  chains: [CHAIN.STELLAR],\n  start: FACTORY_FIRST_DAY,\n  dependencies: [Dependencies.DUNE],\n  isExpensiveAdapter: true,\n  methodology: {\n    Volume:\n      \"Sum of every swap in liquidity pools registered by the Phoenix factory, counting one side per swap: the USDC, EURC or XLM side (the amount offered when sold, the amount paid out when bought), read from raw Stellar contract events.\",\n  },\n};\n\nexport default adapter;\n"
+  },
+  {
+   "path": "drafts/upstream/dexs/stellar-amm/index.ts",
+   "title": "dexs/stellar-amm/index.ts",
+   "lines": 26,
+   "text": "import { FetchOptions, SimpleAdapter } from \"../../adapters/types\";\nimport { CHAIN } from \"../../helpers/chains\";\nimport { getClassicTradeVolume } from \"../../helpers/stellar\";\n\n// Stellar AMM: the constant-product liquidity pools built into the Stellar protocol (CAP-38). Every swap\n// against a pool is one Horizon trade with trade_type=liquidity_pool.\n// Docs: https://developers.stellar.org/docs/learn/fundamentals/liquidity-on-stellar-sdex-liquidity-pools\nconst fetch = async (options: FetchOptions) => {\n  const dailyVolume = await getClassicTradeVolume(options, \"liquidity_pool\");\n  return { dailyVolume };\n};\n\nconst adapter: SimpleAdapter = {\n  version: 2,\n  pullHourly: true,\n  fetch,\n  chains: [CHAIN.STELLAR],\n  start: \"2025-09-19\",\n  methodology: {\n    Volume:\n      \"Sum of every swap against Stellar's built-in liquidity pools, counting one side per swap: the USDC, EURC or XLM side. Swaps between two other assets, and swaps where the issuer of one of the traded assets is a party, are not counted.\",\n  },\n};\n\nexport default adapter;\n"
+  },
+  {
+   "path": "drafts/upstream/dexs/stellar-dex/index.ts",
+   "title": "dexs/stellar-dex/index.ts",
+   "lines": 28,
+   "text": "import { FetchOptions, SimpleAdapter } from \"../../adapters/types\";\nimport { CHAIN } from \"../../helpers/chains\";\nimport { getClassicTradeVolume } from \"../../helpers/stellar\";\n\n// Stellar DEX (SDEX): the order book built into the Stellar protocol. Every crossed offer is one Horizon trade\n// with trade_type=orderbook (manage-offer and path-payment operations).\n// Docs: https://developers.stellar.org/docs/learn/fundamentals/liquidity-on-stellar-sdex-liquidity-pools\nconst fetch = async (options: FetchOptions) => {\n  const dailyVolume = await getClassicTradeVolume(options, \"orderbook\");\n  return { dailyVolume };\n};\n\nconst adapter: SimpleAdapter = {\n  version: 2,\n  pullHourly: true,\n  fetch,\n  chains: [CHAIN.STELLAR],\n  // horizon.stellar.org keeps a rolling ~410-day history (oldest ledger on 2026-11-03: 58983841, closed\n  // 2025-09-18T10:47:27Z; older ledgers return 410 Gone). Earlier days need another source; see PR notes.\n  start: \"2025-09-19\",\n  methodology: {\n    Volume:\n      \"Sum of every order-book trade on the Stellar DEX, counting one side per trade: the USDC, EURC or XLM side. Trades between two other assets, and trades where the issuer of one of the traded assets is a party (issuance or redemption), are not counted. Liquidity-pool trades are excluded; they are listed as Stellar AMM.\",\n  },\n};\n\nexport default adapter;\n"
+  },
+  {
+   "path": "drafts/upstream/dexs/sushi-stellar/index.ts",
+   "title": "dexs/sushi-stellar/index.ts",
+   "lines": 87,
+   "text": "import { Dependencies, FetchOptions, SimpleAdapter } from \"../../adapters/types\";\nimport { CHAIN } from \"../../helpers/chains\";\nimport { queryDuneSql } from \"../../helpers/dune\";\nimport coreAssets from \"../../helpers/coreAssets.json\";\n\n// SushiSwap V3 (concentrated liquidity) on Stellar/Soroban.\n// Factory from Sushi's own SDK config: SUSHISWAP_V3_FACTORY_ADDRESS in\n// https://github.com/sushi-labs/sushi/blob/master/src/stellar/config/simple-constants.ts\nconst FACTORY = \"CD3KRKGDRVWPXVB3VXLUMQKMX6XZ6Q2H334IVZD4XXNAMKSRVQL5GLYF\";\nconst FACTORY_FIRST_DAY = \"2026-03-03\"; // first pool_created event\n\n// Count one side per swap: the dollar leg, then euro, then XLM. Pools with none of them are skipped.\nconst CORE_PREFERENCE = [coreAssets.stellar.USDC, coreAssets.stellar.EURC, coreAssets.stellar.XLM];\n\nconst fetch = async (options: FetchOptions) => {\n  const dailyVolume = options.createBalances();\n\n  // Pools: `pool_created` events of the factory, body {fee, pool_address, sender, tick_spacing, token0, token1}.\n  // Swaps: pool events with the single topic Symbol(\"swap\"), body {amount0, amount1, liquidity, recipient, sender,\n  // sqrt_price_x96, tick}; amounts are signed from the pool's side (positive = paid in), as in Uniswap V3, so the\n  // absolute value of either amount is that leg of the swap.\n  // stellar.history_contract_events stores some events twice (with and without operation_id), so events are\n  // deduplicated on their XDR within each transaction (same approach as dexs/soroswap).\n  const query = `\n    WITH pools AS (\n      SELECT DISTINCT\n        regexp_extract(data_decoded, '\"pool_address\"\\\\},\"val\":\\\\{\"address\":\"([A-Z0-9]+)\"\\\\}', 1) AS pool,\n        regexp_extract(data_decoded, '\"token0\"\\\\},\"val\":\\\\{\"address\":\"([A-Z0-9]+)\"\\\\}', 1) AS token0,\n        regexp_extract(data_decoded, '\"token1\"\\\\},\"val\":\\\\{\"address\":\"([A-Z0-9]+)\"\\\\}', 1) AS token1\n      FROM stellar.history_contract_events\n      WHERE contract_id = '${FACTORY}'\n        AND closed_at_date BETWEEN DATE '${FACTORY_FIRST_DAY}' AND DATE '${options.dateString}'\n        AND type_string = 'ContractEventTypeContract'\n        AND successful = true\n        AND topics_decoded LIKE '%\"symbol\":\"pool_created\"%'\n    ),\n    events AS (\n      SELECT DISTINCT transaction_hash, contract_id, contract_event_xdr, data_decoded\n      FROM stellar.history_contract_events\n      WHERE closed_at_date = DATE '${options.dateString}'\n        AND contract_id IN (SELECT pool FROM pools)\n        AND type_string = 'ContractEventTypeContract'\n        AND successful = true\n        AND in_successful_contract_call = true\n        AND topics_decoded LIKE '%\"symbol\":\"swap\"%'\n    ),\n    swaps AS (\n      SELECT\n        contract_id AS pool,\n        ABS(TRY_CAST(regexp_extract(data_decoded, '\"amount0\"\\\\},\"val\":\\\\{\"i128\":\"(-?[0-9]+)\"\\\\}', 1) AS DECIMAL(38,0))) AS amount0,\n        ABS(TRY_CAST(regexp_extract(data_decoded, '\"amount1\"\\\\},\"val\":\\\\{\"i128\":\"(-?[0-9]+)\"\\\\}', 1) AS DECIMAL(38,0))) AS amount1\n      FROM events\n    )\n    SELECT p.token0, p.token1, CAST(SUM(s.amount0) AS VARCHAR) AS amount0, CAST(SUM(s.amount1) AS VARCHAR) AS amount1, COUNT(*) AS swaps,\n      COUNT_IF(s.amount0 IS NULL OR s.amount1 IS NULL) AS undecoded\n    FROM swaps s\n    JOIN pools p ON s.pool = p.pool\n    GROUP BY 1, 2\n  `;\n\n  const rows: { token0: string; token1: string; amount0: string; amount1: string; swaps: number; undecoded: number }[] = await queryDuneSql(options, query);\n\n  for (const row of rows) {\n    if (Number(row.undecoded) > 0) throw new Error(`sushi-stellar: ${row.undecoded} swap events could not be decoded for ${row.token0}/${row.token1}`);\n    const token = CORE_PREFERENCE.find((c) => c === row.token0 || c === row.token1);\n    if (!token) continue;\n    dailyVolume.add(token, token === row.token0 ? row.amount0 : row.amount1);\n  }\n\n  return { dailyVolume };\n};\n\nconst adapter: SimpleAdapter = {\n  version: 1,\n  fetch,\n  chains: [CHAIN.STELLAR],\n  start: FACTORY_FIRST_DAY,\n  dependencies: [Dependencies.DUNE],\n  isExpensiveAdapter: true,\n  methodology: {\n    Volume:\n      \"Sum of every swap in SushiSwap V3 pools created by the Sushi Stellar factory, counting one side per swap: the USDC, EURC or XLM side, read from raw Stellar contract events. Swaps in pools holding none of these tokens are not counted.\",\n  },\n};\n\nexport default adapter;\n"
+  },
+  {
+   "path": "drafts/upstream/helpers/stellar.ts",
+   "title": "helpers/stellar.ts",
+   "lines": 110,
+   "text": "import { FetchOptions } from \"../adapters/types\";\nimport fetchURL from \"../utils/fetchURL\";\nimport coreAssets from \"./coreAssets.json\";\n\n// Read-only helpers for Stellar classic (pre-Soroban) DEX data from Horizon.\n// https://developers.stellar.org/docs/data/apis/horizon/api-reference/resources/trades\nexport const HORIZON = \"https://horizon.stellar.org\";\n\n// Classic asset -> Stellar Asset Contract id, for the core assets in coreAssets.json only.\n// USDC and EURC are Circle's issuers (https://www.circle.com/multi-chain-usdc/stellar).\nconst CORE_CLASSIC: Record<string, string> = {\n  native: coreAssets.stellar.XLM,\n  \"USDC:GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN\": coreAssets.stellar.USDC,\n  \"EURC:GDHU6WRG4IEQXM5NZ4BMPKOXHW76MZM4Y2IEMFDVXBSDP6SJY4ITNPP2\": coreAssets.stellar.EURC,\n};\n// When both legs are core assets, count the dollar leg, then euro, then XLM.\nconst CORE_PREFERENCE = [coreAssets.stellar.USDC, coreAssets.stellar.EURC, coreAssets.stellar.XLM];\n\ntype HorizonTrade = {\n  paging_token: string;\n  trade_type: string;\n  base_account?: string;\n  base_amount: string;\n  base_asset_type: string;\n  base_asset_code?: string;\n  base_asset_issuer?: string;\n  counter_account?: string;\n  counter_amount: string;\n  counter_asset_type: string;\n  counter_asset_code?: string;\n  counter_asset_issuer?: string;\n};\n\n// Trade paging tokens are \"<operation id>-<index>\"; the operation id (TOID) carries the ledger in its high 32 bits.\nconst ledgerOf = (pagingToken: string) => Number(BigInt(pagingToken.split(\"-\")[0]) >> 32n);\n\n// \"12.3456789\" -> 123456789n: Horizon amounts have 7 decimals, the same base unit as the asset contracts.\nfunction toStroops(amount: string): bigint {\n  const [whole, frac = \"\"] = amount.split(\".\");\n  return BigInt(whole) * 10_000_000n + BigInt((frac + \"0000000\").slice(0, 7));\n}\n\nconst closeTime = async (seq: number): Promise<number> =>\n  Date.parse((await fetchURL(`${HORIZON}/ledgers/${seq}`)).closed_at) / 1000;\n\n// First ledger that closed at or after `t` (unix seconds): secant steps on /ledgers/{seq} from a fixed anchor,\n// then a binary search. A ledger past the network head returns 404, so a window that has not closed fails.\nconst ANCHOR = { sequence: 65280000, time: Date.parse(\"2026-11-03T06:07:19Z\") / 1000 }; // ledger 65280000 close time\nconst SECONDS_PER_LEDGER = 5.9; // first guess only; the search below is exact\nexport async function ledgerAtOrAfter(t: number): Promise<number> {\n  let guess = Math.round(ANCHOR.sequence + (t - ANCHOR.time) / SECONDS_PER_LEDGER);\n  let lo = -1; // closed before t\n  let hi = -1; // closed at or after t\n  for (let i = 0; i < 12 && (lo < 0 || hi < 0); i++) {\n    const c = await closeTime(guess);\n    if (c < t) {\n      lo = Math.max(lo, guess);\n      guess = guess + Math.max(1, Math.ceil((t - c) / SECONDS_PER_LEDGER));\n    } else {\n      hi = hi < 0 ? guess : Math.min(hi, guess);\n      guess = guess - Math.max(1, Math.ceil((c - t) / SECONDS_PER_LEDGER) + 1);\n    }\n  }\n  if (lo < 0 || hi < 0) throw new Error(`could not find the Stellar ledger for ${t}`);\n  while (hi - lo > 1) {\n    const mid = Math.floor((lo + hi) / 2);\n    if ((await closeTime(mid)) < t) lo = mid;\n    else hi = mid;\n  }\n  return hi;\n}\n\n// An issuer trading its own asset (for example Circle's USDC issuer swapping USDC 1:1 into another of its\n// assets) is issuance or redemption through the order book, not user trading.\nfunction isIssuerTrade(t: HorizonTrade): boolean {\n  const issuers = [t.base_asset_issuer, t.counter_asset_issuer].filter(Boolean);\n  return [t.base_account, t.counter_account].some((account) => !!account && issuers.includes(account));\n}\n\nconst coreId = (type: string, code?: string, issuer?: string) => CORE_CLASSIC[type === \"native\" ? \"native\" : `${code}:${issuer}`];\n\n// Volume of every classic trade of `tradeType` closed in [startTimestamp, endTimestamp), one leg per trade:\n// the core-asset leg. Trades with no core asset, and issuer trades, are skipped.\nexport async function getClassicTradeVolume(options: FetchOptions, tradeType: \"orderbook\" | \"liquidity_pool\") {\n  const fromLedger = await ledgerAtOrAfter(options.startTimestamp);\n  const toLedger = await ledgerAtOrAfter(options.endTimestamp);\n  const dailyVolume = options.createBalances();\n  let cursor = (BigInt(fromLedger) << 32n).toString();\n  for (;;) {\n    const records: HorizonTrade[] = (await fetchURL(`${HORIZON}/trades?cursor=${cursor}&order=asc&limit=200&trade_type=${tradeType}`))._embedded.records;\n    for (const t of records) {\n      const ledger = ledgerOf(t.paging_token);\n      if (ledger < fromLedger) continue;\n      if (ledger >= toLedger) return dailyVolume;\n      if (t.trade_type !== tradeType) throw new Error(`Horizon returned a ${t.trade_type} trade for trade_type=${tradeType}`);\n      if (isIssuerTrade(t)) continue;\n      const legs = [\n        { token: coreId(t.base_asset_type, t.base_asset_code, t.base_asset_issuer), amount: t.base_amount },\n        { token: coreId(t.counter_asset_type, t.counter_asset_code, t.counter_asset_issuer), amount: t.counter_amount },\n      ];\n      const token = CORE_PREFERENCE.find((c) => legs.some((l) => l.token === c));\n      if (!token) continue;\n      dailyVolume.add(token, toStroops(legs.find((l) => l.token === token)!.amount).toString());\n    }\n    // A short page means Horizon has nothing newer yet: the window is not complete, so do not store it.\n    if (records.length < 200) throw new Error(`Horizon trades end before ledger ${toLedger}`);\n    cursor = records[records.length - 1].paging_token;\n  }\n}\n"
+  }
+ ],
+ "tickets": [
+  {
+   "id": "DLA-001",
+   "title": "Prior-art re-check (rule 1)",
+   "status": "DONE (2026-11-03): no existing or pending volume adapter for the four venues; Scopuly/StellarX overlap noted for AMM"
+  },
+  {
+   "id": "DLA-002",
+   "title": "Read upstream adapter interface via GitHub API",
+   "status": "DONE (2026-11-03): dimension-adapters c0bbb1a8"
+  },
+  {
+   "id": "DLA-003",
+   "title": "Local harness: polite cache-first HTTP, FetchOptions/Balances mimic, runner, CLI",
+   "status": "DONE (2026-11-03)"
+  },
+  {
+   "id": "DLA-004",
+   "title": "SDEX order-book volume adapter (Horizon `/trades?trade_type=orderbook`)",
+   "status": "DONE (2026-11-03)"
+  },
+  {
+   "id": "DLA-005",
+   "title": "Stellar AMM volume adapter (Horizon `trade_type=liquidity_pool`)",
+   "status": "DONE (2026-11-03)"
+  },
+  {
+   "id": "DLA-006",
+   "title": "Sushi Stellar V3 adapter (factory via Stellar Expert, swaps via RPC getEvents)",
+   "status": "DONE (2026-11-03)"
+  },
+  {
+   "id": "DLA-007",
+   "title": "StellarBroker: find a public data source or document and skip",
+   "status": "DONE (2026-11-03): skipped; router emits no events, no address or stats endpoint published (src/adapters/stellarBroker.ts)"
+  },
+  {
+   "id": "DLA-008",
+   "title": "Phoenix DeFi Hub adapter (factory events, per-field swap events)",
+   "status": "DONE (2026-11-03)"
+  },
+  {
+   "id": "DLA-009",
+   "title": "Capture fixtures with provenance and replay offline in tests",
+   "status": "DONE (2026-11-03): set hour-2026-11-02T12"
+  },
+  {
+   "id": "DLA-010",
+   "title": "Validate the Dune SQL in the Sushi/Phoenix drafts (and the SDEX/AMM Dune alternative) on Dune",
+   "status": "BLOCKED(no Dune account; agents may not sign up. User runs it)"
+  },
+  {
+   "id": "DLA-011",
+   "title": "Cross-check the classic-trade pipeline against an independent source",
+   "status": "DONE (2026-11-03): XLM/USDC 24 h equals Horizon aggregations exactly; Stellar Expert +1.2% trades / +6.9% volume, gap open in DLA-017. Whole-day whole-venue check dropped (thousands of Horizon pages per day for AMM, [E])"
+  },
+  {
+   "id": "DLA-012",
+   "title": "Upstream-shaped drafts + PR descriptions in `drafts/`",
+   "status": "DONE (2026-11-03)"
+  },
+  {
+   "id": "DLA-013",
+   "title": "Wash/self-trade review of the counted SDEX/AMM pairs (bot-dominated pairs such as SHX/XLM)",
+   "status": "TODO"
+  },
+  {
+   "id": "DLA-014",
+   "title": "Multi-day sample (7 random days) for all four venues; daily USD table",
+   "status": "TODO"
+  },
+  {
+   "id": "DLA-015",
+   "title": "Fee dimensions (Stellar AMM 0.30% protocol fee; Sushi fee tiers from pool_created `fee`; Phoenix pool config)",
+   "status": "TODO"
+  },
+  {
+   "id": "DLA-016",
+   "title": "Confirm the earliest date the public Horizon serves for `start` and decide history backfill (Horizon vs Dune)",
+   "status": "TODO"
+  },
+  {
+   "id": "DLA-017",
+   "title": "Explain the Stellar Expert gap (+1.2% trades, +6.9% volume on XLM/USDC 24 h): window alignment vs Soroban swaps included",
+   "status": "TODO (first attempt died in the 2026-11-03 session restart)"
+  },
+  {
+   "id": "DLA-018",
+   "title": "Revisit StellarBroker if the team publishes a router address, events or a stats API",
+   "status": "TODO"
+  },
+  {
+   "id": "DLA-019",
+   "title": "Pool discovery without Stellar Expert: committed factory-event snapshot + RPC getEvents delta, used when Stellar Expert refuses (HTTP 402 since 2026-11-08)",
+   "status": "DONE (2026-11-08): `factoryEvents` fallback + `fixtures/pool-registry/` + `scripts/pool-registry-snapshot.ts`; 7 tests; live runs work again until the snapshot leaves RPC retention (DLA-025)"
+  },
+  {
+   "id": "DLA-020",
+   "title": "Capture 2026-11-07 windows (Sushi + Phoenix full UTC day; one hour for all four venues)",
+   "status": "DONE (2026-11-08): `day-2026-11-07-soroban` (Sushi $22,432.61, Phoenix $62.39) and `hour-2026-11-07T12` (all four venues), both via the fallback; replay offline"
+  },
+  {
+   "id": "DLA-021",
+   "title": "`pnpm demo:data`: dashboard data file built only from committed fixtures, with provenance",
+   "status": "DONE (2026-11-08): `scripts/demo-data.ts`, `test/demo-data.test.ts`"
+  },
+  {
+   "id": "DLA-022",
+   "title": "Browser classifier for the live sample, equal to `addTrade`",
+   "status": "DONE (2026-11-08): `web/src/lib/classify.ts` equals `addTrade` on 42,800 recorded trades; exercised live once (TESTING.md §5)"
+  },
+  {
+   "id": "DLA-023",
+   "title": "Investor demo surface `web/` (Vite + React + Tailwind v4, kit design)",
+   "status": "DONE (2026-11-08): four views, both themes, 375 px checked; builds offline"
+  },
+  {
+   "id": "DLA-024",
+   "title": "MVP docs: DEMO.md, PITCH.md, DEPLOY.md; README status",
+   "status": "DONE (2026-11-08)"
+  },
+  {
+   "id": "DLA-025",
+   "title": "Refresh the pool registry snapshot from a full-history source (Stellar Expert if it reopens, or a Dune/Hubble export the user runs) before the RPC delta passes retention (~2026-11-10)",
+   "status": "TODO"
+  },
+  {
+   "id": "DLA-026",
+   "title": "Audit fixes: unverified `USDCAllow` claim removed, page-count estimate restated, hero scope footnote, chip \"captured\" prefix, mobile table hint, favicon",
+   "status": "DONE (2026-11-08): screenshots in `docs/screenshots/fix/`"
+  }
+ ]
+}

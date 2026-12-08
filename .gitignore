@@ -1,10 +1,15 @@
 node_modules/
+target/
+dist/
 .cache/
 out/
 *.log
+!work/**/logs/*.log
 .env
 .env.*
+*.pem
 *.key
 *.secret
+.DS_Store
 contracts/target/
 contracts/**/test_snapshots/

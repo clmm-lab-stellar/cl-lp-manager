@@ -1,0 +1,15 @@
+== sdex-orderbook data/ hits
+sdex-orderbook/web/src/data/
+sdex-orderbook/web/src/data/demo.json
+sdex-orderbook/site/src/data/
+sdex-orderbook/site/src/data/facts.json
+== is there top-level sdex-orderbook/data in source?
+../sdex-orderbook/data
+== top-level sdex-orderbook/data/ entry in tar
+0
+== caches dirs on disk vs tar
+lending-risk-lab find_all=46 find_files=43 tar_entries=46 tar_files=43
+defillama-adapters find_all=1033 find_files=788 tar_entries=1033 tar_files=788
+cl-lp-manager find_all=628 find_files=626 tar_entries=628 tar_files=626
+other .cache dirs on disk:
+ls: cannot access '../sdex-orderbook/.cache': No such file or directory

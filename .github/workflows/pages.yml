@@ -24,13 +24,13 @@ jobs:
           cache: pnpm
           cache-dependency-path: |
             pnpm-lock.yaml
-            web/pnpm-lock.yaml
+            packages/cl-backtest/web/pnpm-lock.yaml
       - run: pnpm install --frozen-lockfile
       - run: pnpm check
-      - run: cd web && pnpm install --frozen-lockfile && pnpm build
+      - run: cd packages/cl-backtest/web && pnpm install --ignore-workspace --frozen-lockfile && pnpm build
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: web/dist
+          path: packages/cl-backtest/web/dist
   deploy:
     needs: build
     runs-on: ubuntu-latest

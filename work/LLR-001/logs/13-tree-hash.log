@@ -1,0 +1,11 @@
+2026-11-28 07:13:28 +0100
+files: 36
+xargs_exit=0
+910ff44c572824cf0a79b642f1bf9b0ed35b9d2788134252667eb26e525fcc8b  -
+== latest mtime in tree (last edit)
+2026-11-28 07:08:23.5252296720 ./.gitignore
+2026-11-28 07:09:17.7688922540 ./MIGRATION.md
+2026-11-28 07:09:17.7718923460 ./TASKS.md
+== latest mtime incl. work/ research_notes (excluding my logs)
+2026-11-28 07:09:17.7716121010 work/LLR-001/CONTRACT.md
+2026-11-28 07:09:31.1393020600 work/LLR-001/REVIEW-model.md

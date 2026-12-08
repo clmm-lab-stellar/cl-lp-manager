@@ -1,0 +1,348 @@
+== shell syntax
+== Demo data regenerates unchanged
+
+> @sik/lending-risk@0.1.0 demo:data /home/ezedikeevan/Desktop/blockchain/stellar/stellar-institutional-kit/projects/cl-lp-manager/packages/lending-risk
+> node scripts/demo-data.ts
+
+demo:data: 8 pools, 29 reserves, 0 flagged; backtest manipulable=true; wrote web/src/data/demo.json, out/report.{json,md}
+
+> @sik/dex-volume@0.1.0 demo:data /home/ezedikeevan/Desktop/blockchain/stellar/stellar-institutional-kit/projects/cl-lp-manager/packages/dex-volume
+> node scripts/demo-data.ts
+
+wrote web/src/data/demo.json
+
+> @sik/cl-lp-manager-web@0.1.0 demo:data /home/ezedikeevan/Desktop/blockchain/stellar/stellar-institutional-kit/projects/cl-lp-manager/packages/cl-backtest/web
+> node scripts/build-data.ts
+
+demo data: 12 pools, 47 hourly rows, testnet run present -> /home/ezedikeevan/Desktop/blockchain/stellar/stellar-institutional-kit/projects/cl-lp-manager/packages/cl-backtest/web/src/data/demo.json
+== TypeScript packages
+-- packages/cl-backtest
+
+> @sik/cl-backtest@0.0.0 check /home/ezedikeevan/Desktop/blockchain/stellar/stellar-institutional-kit/projects/cl-lp-manager/packages/cl-backtest
+> pnpm typecheck && pnpm test && pnpm lint
+
+
+> @sik/cl-backtest@0.0.0 typecheck /home/ezedikeevan/Desktop/blockchain/stellar/stellar-institutional-kit/projects/cl-lp-manager/packages/cl-backtest
+> tsc --noEmit
+
+
+> @sik/cl-backtest@0.0.0 test /home/ezedikeevan/Desktop/blockchain/stellar/stellar-institutional-kit/projects/cl-lp-manager/packages/cl-backtest
+> node --test test/*.test.ts
+
+✔ full-range impermanent loss matches 2*sqrt(r)/(1+r) - 1 (21.338671ms)
+✔ concentrated position that exits above holds L(sqrtB - sqrtA) of token1 (3.86715ms)
+✔ fees: share L/(L+Lpool) of fee on input, minus protocol share (35.69823ms)
+✔ LVR on an alternating path equals the closed form L*sqrtP*(sqrt r - 1)^2 per up-move plus mirror (11.029418ms)
+✔ out-of-range rebalance re-centres 50/50 and pays fee+slippage on half the value plus fixed (5.20436ms)
+✔ out-of-range delay waits until price has been outside for delaySec (4.831197ms)
+✔ constant price: no IL, no LVR, HODL equals initial (6.670203ms)
+✔ grid runs widths x rules and reports a walk-forward pick (123.221549ms)
+✔ trace (CLP-016): off by default; samples end at finalValue and track range bounds (6.122298ms)
+✔ full range holds L/sqrtP of token0 and L*sqrtP of token1; value 2L*sqrtP (52.442164ms)
+✔ symmetric multiplicative range splits value 50/50 at its centre (4.780117ms)
+✔ above the range the position is all token1: L(sqrtB - sqrtA) (3.862002ms)
+✔ inRangeFraction measures overlap in sqrtP (up) and 1/sqrtP (down) (5.02558ms)
+✔ tick <-> price round trip (1.0001^t) (5.420835ms)
+✔ priceFromSqrtX96 applies decimals (20.09671ms)
+✔ ledgerFromPagingToken reads the TOID ledger (10.405036ms)
+✔ decodeSushiSwap turns an event body into human units (105.856252ms)
+✔ geckoToSwaps recovers active liquidity from consecutive prices (4.501922ms)
+✔ PoolHistory file round trip (12.481605ms)
+✔ captured fixtures parse, are chronological, and carry provenance (712.541407ms)
+✔ expertAquaToSwaps pairs trade with pool_state of the same operation (5.623721ms)
+✔ isqrt and sqrtPriceX96 (11.144115ms)
+✔ pool price from sqrt matches the vault's fixed point within 1 unit in 1e9 (2.723636ms)
+✔ contract error parsing (3.623143ms)
+✔ struct keys are sorted; Config encodes every field (548.649666ms)
+✔ State is found in instance storage by its enum key (3.743514ms)
+✔ recorded testnet run (if present) is testnet-only, secret-free and matches the scenario (4.762977ms)
+ℹ tests 27
+ℹ suites 0
+ℹ pass 27
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 10864.735039
+
+> @sik/cl-backtest@0.0.0 lint /home/ezedikeevan/Desktop/blockchain/stellar/stellar-institutional-kit/projects/cl-lp-manager/packages/cl-backtest
+> node scripts/lint.ts
+
+lint ok
+-- packages/dex-volume
+
+> @sik/dex-volume@0.1.0 check /home/ezedikeevan/Desktop/blockchain/stellar/stellar-institutional-kit/projects/cl-lp-manager/packages/dex-volume
+> pnpm lint && pnpm typecheck && pnpm test
+
+
+> @sik/dex-volume@0.1.0 lint /home/ezedikeevan/Desktop/blockchain/stellar/stellar-institutional-kit/projects/cl-lp-manager/packages/dex-volume
+> node scripts/lint.ts
+
+lint ok (26 tickets known)
+
+> @sik/dex-volume@0.1.0 typecheck /home/ezedikeevan/Desktop/blockchain/stellar/stellar-institutional-kit/projects/cl-lp-manager/packages/dex-volume
+> tsc --noEmit -p tsconfig.json
+
+
+> @sik/dex-volume@0.1.0 test /home/ezedikeevan/Desktop/blockchain/stellar/stellar-institutional-kit/projects/cl-lp-manager/packages/dex-volume
+> node --test "test/*.test.ts"
+
+✔ amountToStroops parses 7-decimal Horizon amounts exactly (43.415527ms)
+✔ paging token <-> ledger (2.800434ms)
+✔ addTrade counts one side, preferring USDC > EURC > XLM, and skips non-core pairs (191.563232ms)
+✔ ledgerAtOrAfter returns the first ledger closing at or after t (3509.184877ms)
+✔ classicVolume pages trades in [fromLedger, toLedger) and fails when Horizon ends early (11657.535675ms)
+✔ toStroops matches Horizon amount parsing (129.803912ms)
+✔ browser classifier equals addTrade on every recorded trade (fixture hour-2026-11-02T12) (27488.897535ms)
+✔ summarize totals the core legs and the time span (7.786289ms)
+✔ demo data is deterministic (same inputs, same bytes) (68.298937ms)
+✔ every window and figure points at a committed provenance file and a ledger range (22.978432ms)
+✔ the committed web/src/data/demo.json is up to date (run `pnpm demo:data`) (13.978098ms)
+✔ draft dexs/stellar-dex matches the local adapter on fixture hour-2026-11-02T12 (2289.896161ms)
+✔ draft dexs/stellar-dex matches the local adapter on fixture hour-2026-11-07T12 (3614.162148ms)
+✔ draft dexs/stellar-amm matches the local adapter on fixture hour-2026-11-02T12 (6477.703547ms)
+✔ draft dexs/stellar-amm matches the local adapter on fixture hour-2026-11-07T12 (45340.663577ms)
+✔ draft dexs/sushi-stellar loads, is a Dune version 1 adapter, and refuses to run without Dune (72.753987ms)
+✔ draft dexs/phoenix-defi-hub loads, is a Dune version 1 adapter, and refuses to run without Dune (14.775197ms)
+✔ at least one captured fixture set exists (14.005164ms)
+✔ fixture day-2026-11-07-soroban: sushi-stellar reproduces offline (2875.531583ms)
+✔ fixture day-2026-11-07-soroban: phoenix-defi-hub reproduces offline (886.604398ms)
+✔ fixture hour-2026-11-02T12: stellar-dex reproduces offline (5612.02873ms)
+✔ fixture hour-2026-11-02T12: stellar-amm reproduces offline (34183.131756ms)
+✔ fixture hour-2026-11-02T12: sushi-stellar reproduces offline (670.470692ms)
+✔ fixture hour-2026-11-02T12: phoenix-defi-hub reproduces offline (164.022612ms)
+✔ fixture hour-2026-11-07T12: stellar-dex reproduces offline (5337.871166ms)
+✔ fixture hour-2026-11-07T12: stellar-amm reproduces offline (13571.820619ms)
+✔ fixture hour-2026-11-07T12: sushi-stellar reproduces offline (82.258503ms)
+✔ fixture hour-2026-11-07T12: phoenix-defi-hub reproduces offline (24.937976ms)
+✔ fixture soroban-2026-11-03T15-17: phoenix-defi-hub reproduces offline (14.096851ms)
+✔ fixture soroban-2026-11-03T15-17: sushi-stellar reproduces offline (61.90308ms)
+✔ makeOptions mirrors upstream fields (9.552343ms)
+✔ version 1 adapters only accept one UTC day (6.628598ms)
+✔ all adapters declare methodology.Volume and the stellar chain (6.513003ms)
+✔ Balances: sums, skips zero, sorted chain-prefixed keys, clone is independent (94.210019ms)
+✔ valueUsd prices core tokens and reports the rest as unpriced (3.418807ms)
+✔ offline mode never touches the network (12.370914ms)
+✔ ledgerOfEventId reads the ledger from a TOID event id (Stellar Expert and RPC formats) (71.979764ms)
+✔ expertUnavailable: 401/402/403 and an offline cache miss on Stellar Expert fall back; other errors do not (20.52117ms)
+✔ loadPoolSnapshot returns undefined when no snapshot exists (41.280195ms)
+✔ snapshot only: window ends before the snapshot's coverage, no RPC call, events after untilTs dropped (431.045626ms)
+✔ snapshot + RPC delta: factory events after the snapshot come from getEvents; failed calls are dropped (495.400231ms)
+✔ Stellar Expert unavailable and no snapshot: throws naming DLA-019 (49.290948ms)
+✔ Stellar Expert reachable (cached): its events are used and no snapshot is needed (66.458674ms)
+✔ topic encodings: Sushi uses Symbol, Phoenix uses String (13.593271ms)
+✔ Sushi factory pool_created decodes to pool + tokens (38.85058ms)
+✔ Sushi swap: signed amounts, core leg absolute value (32.438659ms)
+✔ Phoenix swaps are re-assembled from per-field events, two swaps in one tx stay separate (35.874056ms)
+✔ Phoenix: an incomplete swap throws instead of being dropped (9.653312ms)
+✔ Phoenix factory create event (1.763912ms)
+✔ chunk (1.84073ms)
+ℹ tests 50
+ℹ suites 0
+ℹ pass 50
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 148185.076971
+-- packages/lending-risk
+
+> @sik/lending-risk@0.1.0 check /home/ezedikeevan/Desktop/blockchain/stellar/stellar-institutional-kit/projects/cl-lp-manager/packages/lending-risk
+> pnpm lint && pnpm typecheck && pnpm test
+
+
+> @sik/lending-risk@0.1.0 lint /home/ezedikeevan/Desktop/blockchain/stellar/stellar-institutional-kit/projects/cl-lp-manager/packages/lending-risk
+> node scripts/lint.ts
+
+lint ok (26 tickets known)
+
+> @sik/lending-risk@0.1.0 typecheck /home/ezedikeevan/Desktop/blockchain/stellar/stellar-institutional-kit/projects/cl-lp-manager/packages/lending-risk
+> tsc --noEmit -p tsconfig.json
+
+
+> @sik/lending-risk@0.1.0 test /home/ezedikeevan/Desktop/blockchain/stellar/stellar-institutional-kit/projects/cl-lp-manager/packages/lending-risk
+> node --test "test/*.test.ts"
+
+✔ cpCostToMoveUp: hand-computed 1000/1000 pool, 30 bps fee, target 1.5 (17.57897ms)
+✔ cpCostToMoveUp: with no fee reduces to sqrt(k * target) - y (3.164045ms)
+✔ cpCostToMoveUp: a pool already at or above the target costs nothing to move (1.702999ms)
+✔ cpCostToMoveUp: an empty pool contributes nothing (2.466595ms)
+✔ cpSwapOut: x * a(1-f) / (y + a(1-f)) (1.545793ms)
+✔ combineVenues sums modelled venues only; unmodelled venues never add cost (2.541446ms)
+✔ cpCostToMoveUp matches the Aquarius pool's own estimate_swap (recorded mainnet simulation) (246.676676ms)
+✔ the February 2026 YieldBlox USTRY configuration is flagged manipulable (29.317621ms)
+✔ a well-configured version of the same pool (median + armed deviation) is NOT flagged (1.551123ms)
+✔ normaliseReserve scales 7-dec factors and applies the rate to b/d supply (v2, 12-dec rates) (7.838136ms)
+✔ normaliseReserve handles v1 9-decimal rates (1.331704ms)
+✔ pool status map matches Blend's PoolStatus enum (1.166202ms)
+✔ deviationArmed matches the aggregator's 0 < max_dev < 100 condition (1.413502ms)
+✔ borrowingEnabled: only active / admin_active pools accept new borrows (6.858598ms)
+✔ READ_ONLY_RPC excludes every write method (13.442729ms)
+✔ postJsonRpc refuses a non-read method without touching the network (10.819609ms)
+✔ requestKey is stable and depends on body (8.42331ms)
+✔ replay reads a recorded fixture and never hits the network (4.75316ms)
+✔ replay throws FixtureMissing for an unrecorded request (6.122982ms)
+✔ an identical request within one run is answered from memory (one read per key) (11.287236ms)
+✔ costToMoveUp consumes only asks below the target, cheapest first (13.379458ms)
+✔ costToMoveUp reports exhaustion when the book cannot reach the target (2.081359ms)
+✔ costToMoveUp on an empty book is free and exhausted (7.992511ms)
+✔ costToMoveUp is order-independent (sorts internally) (1.267675ms)
+✔ askDepthUpTo sums only within the price cap (4.707146ms)
+✔ scan reproduces a full report from fixtures with no network (1736.608252ms)
+✔ fleet replay: backstop discovery, AMM depth counted, unmodelled pools never priced (755.040252ms)
+✔ renderMarkdown produces a summary, the per-pool table and the flagged reserve (141.984091ms)
+✔ out/report.json conforms to the schema's required keys and enums (83.77915ms)
+ℹ tests 29
+ℹ suites 0
+ℹ pass 29
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 20407.145346
+== Web apps
+-- packages/cl-backtest/web: typecheck
+
+> @sik/cl-lp-manager-web@0.1.0 typecheck /home/ezedikeevan/Desktop/blockchain/stellar/stellar-institutional-kit/projects/cl-lp-manager/packages/cl-backtest/web
+> tsc --noEmit -p tsconfig.json
+
+-- packages/cl-backtest/web: build
+
+> @sik/cl-lp-manager-web@0.1.0 build /home/ezedikeevan/Desktop/blockchain/stellar/stellar-institutional-kit/projects/cl-lp-manager/packages/cl-backtest/web
+> node scripts/build-data.ts && tsc --noEmit -p tsconfig.json && vite build
+
+demo data: 12 pools, 47 hourly rows, testnet run present -> /home/ezedikeevan/Desktop/blockchain/stellar/stellar-institutional-kit/projects/cl-lp-manager/packages/cl-backtest/web/src/data/demo.json
+vite v8.3.6 building client environment for production...
+transforming...
+✓ 5211 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                                   1.25 kB │ gzip:   0.74 kB
+dist/assets/geist-mono-symbols2-wght-normal-CO5SzqOn.woff2        5.81 kB
+dist/assets/geist-mono-cyrillic-ext-wght-normal-X_5orZeX.woff2    6.17 kB
+dist/assets/geist-cyrillic-ext-wght-normal-DjL33-gN.woff2         7.42 kB
+dist/assets/geist-mono-vietnamese-wght-normal-DadHysG0.woff2      7.69 kB
+dist/assets/geist-vietnamese-wght-normal-6IgcOCM7.woff2           8.00 kB
+dist/assets/geist-mono-cyrillic-wght-normal-DiZS0aHC.woff2       12.94 kB
+dist/assets/geist-mono-latin-ext-wght-normal-Bwz-egvJ.woff2      14.69 kB
+dist/assets/geist-cyrillic-wght-normal-BEAKL7Jp.woff2            15.08 kB
+dist/assets/geist-latin-ext-wght-normal-DC-KSUi6.woff2           16.51 kB
+dist/assets/geist-mono-latin-wght-normal-XN7g48iV.woff2          23.12 kB
+dist/assets/geist-latin-wght-normal-BgDaEnEv.woff2               29.40 kB
+dist/assets/index-Bx9A8uqb.css                                   41.62 kB │ gzip:   9.41 kB
+dist/assets/utils-BSSViwnX.js                                     0.51 kB │ gzip:   0.36 kB
+dist/assets/sac-spec-B3J1ifeu.js                                  9.79 kB │ gzip:   3.02 kB
+dist/assets/client-Xg1Ww2aS.js                                   67.55 kB │ gzip:  16.85 kB
+dist/assets/index-BAOLuFwj.js                                   439.27 kB │ gzip: 128.76 kB
+dist/assets/Vault-DBCaEEPR.js                                   564.93 kB │ gzip: 116.35 kB
+
+✓ built in 6.17s
+-- packages/dex-volume/web: typecheck
+
+> @sik/defillama-adapters-web@0.1.0 typecheck /home/ezedikeevan/Desktop/blockchain/stellar/stellar-institutional-kit/projects/cl-lp-manager/packages/dex-volume/web
+> tsc --noEmit -p tsconfig.json
+
+-- packages/dex-volume/web: build
+
+> @sik/defillama-adapters-web@0.1.0 build /home/ezedikeevan/Desktop/blockchain/stellar/stellar-institutional-kit/projects/cl-lp-manager/packages/dex-volume/web
+> tsc --noEmit -p tsconfig.json && vite build
+
+vite v8.3.6 building client environment for production...
+transforming...
+✓ 4576 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                                   0.94 kB │ gzip:   0.56 kB
+dist/assets/geist-mono-symbols2-wght-normal-CO5SzqOn.woff2        5.81 kB
+dist/assets/geist-mono-cyrillic-ext-wght-normal-X_5orZeX.woff2    6.17 kB
+dist/assets/geist-cyrillic-ext-wght-normal-DjL33-gN.woff2         7.42 kB
+dist/assets/geist-mono-vietnamese-wght-normal-DadHysG0.woff2      7.69 kB
+dist/assets/geist-vietnamese-wght-normal-6IgcOCM7.woff2           8.00 kB
+dist/assets/geist-mono-cyrillic-wght-normal-DiZS0aHC.woff2       12.94 kB
+dist/assets/geist-mono-latin-ext-wght-normal-Bwz-egvJ.woff2      14.69 kB
+dist/assets/geist-cyrillic-wght-normal-BEAKL7Jp.woff2            15.08 kB
+dist/assets/geist-latin-ext-wght-normal-DC-KSUi6.woff2           16.51 kB
+dist/assets/geist-mono-latin-wght-normal-XN7g48iV.woff2          23.12 kB
+dist/assets/geist-latin-wght-normal-BgDaEnEv.woff2               29.40 kB
+dist/assets/index-DiVAKME2.css                                   40.63 kB │ gzip:   9.02 kB
+dist/assets/index-rUXCBlKr.js                                   425.89 kB │ gzip: 123.03 kB
+
+✓ built in 5.99s
+-- packages/lending-risk/web: typecheck
+
+> @sik/lending-risk-lab-web@0.1.0 typecheck /home/ezedikeevan/Desktop/blockchain/stellar/stellar-institutional-kit/projects/cl-lp-manager/packages/lending-risk/web
+> tsc --noEmit -p tsconfig.json
+
+-- packages/lending-risk/web: build
+
+> @sik/lending-risk-lab-web@0.1.0 build /home/ezedikeevan/Desktop/blockchain/stellar/stellar-institutional-kit/projects/cl-lp-manager/packages/lending-risk/web
+> tsc --noEmit -p tsconfig.json && vite build
+
+vite v8.3.6 building client environment for production...
+transforming...
+✓ 4577 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                                   1.35 kB │ gzip:   0.76 kB
+dist/assets/geist-mono-symbols2-wght-normal-CO5SzqOn.woff2        5.81 kB
+dist/assets/geist-mono-cyrillic-ext-wght-normal-X_5orZeX.woff2    6.17 kB
+dist/assets/geist-cyrillic-ext-wght-normal-DjL33-gN.woff2         7.42 kB
+dist/assets/geist-mono-vietnamese-wght-normal-DadHysG0.woff2      7.69 kB
+dist/assets/geist-vietnamese-wght-normal-6IgcOCM7.woff2           8.00 kB
+dist/assets/geist-mono-cyrillic-wght-normal-DiZS0aHC.woff2       12.94 kB
+dist/assets/geist-mono-latin-ext-wght-normal-Bwz-egvJ.woff2      14.69 kB
+dist/assets/geist-cyrillic-wght-normal-BEAKL7Jp.woff2            15.08 kB
+dist/assets/geist-latin-ext-wght-normal-DC-KSUi6.woff2           16.51 kB
+dist/assets/geist-mono-latin-wght-normal-XN7g48iV.woff2          23.12 kB
+dist/assets/geist-latin-wght-normal-BgDaEnEv.woff2               29.40 kB
+dist/assets/index-BIuNeDOb.css                                   39.49 kB │ gzip:   9.05 kB
+dist/assets/index-D7eM5oS8.js                                   470.48 kB │ gzip: 124.67 kB
+
+✓ built in 10.88s
+== Rust contracts (own workspace)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.53s
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1.07s
+     Running unittests src/lib.rs (target/debug/deps/sik_cl_lp_manager_demo_oracle-25f4dd1e85127c9a)
+
+running 1 test
+test test::admin_sets_backdated_prices ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.14s
+
+     Running unittests src/lib.rs (target/debug/deps/sik_cl_lp_manager_demo_pool-dcbd1f354891826a)
+
+running 2 tests
+test test::set_slot_is_admin_only_and_swap_uses_it ... ok
+test test::positions_return_what_was_deposited ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.54s
+
+     Running unittests src/lib.rs (target/debug/deps/sik_cl_lp_manager_vault-6d7615dec773a8a7)
+
+running 13 tests
+test test::constructor_rejects_bad_config ... ok
+test test::deposit_respects_cap_and_guard ... ok
+test test::constructor_rejects_each_bad_field ... ok
+test test::helper_prices_ranges_and_swaps ... ok
+test test::deposit_mints_value_shares_and_deploys ... ok
+test test::pause_unwinds_and_blocks_deposits_and_rebalance ... ok
+test test::future_dated_oracle_price_is_refused ... ok
+test test::rebalance_needs_keeper_auth_and_contract_pulls_are_self_authorised ... ok
+test test::set_paused_emits_an_event ... ok
+test test::rebalance_refuses_in_range_stale_deviation_and_cooldown ... ok
+test test::rebalance_swaps_to_half_and_half_at_oracle_price ... ok
+test test::withdraw_pays_pro_rata_including_fees_even_with_stale_oracle ... ok
+test test::donation_inflation_does_not_pay_the_attacker ... ok
+
+test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 17.06s
+
+     Running tests/testnet_scenario.rs (target/debug/deps/testnet_scenario-526911777ca1e0a5)
+
+running 2 tests
+test sqrt_helper_matches_known_values ... ok
+test testnet_scenario_against_demo_contracts ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.56s
+
+== all checks passed
+exit=0

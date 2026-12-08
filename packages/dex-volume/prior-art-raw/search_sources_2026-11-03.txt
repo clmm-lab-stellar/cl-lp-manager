@@ -1,0 +1,43 @@
+=== repos: sushi stellar (2026-11-03T20:21:12Z)
+total=1
+SushiiReboot/SushiiStellar	0	2023-09-06	none	
+=== repos: sushiswap soroban (2026-11-03T20:21:22Z)
+total=0
+=== repos: sushi soroban (2026-11-03T20:21:32Z)
+total=0
+=== code: CD3KRKGDRVWPXVB3VXLUMQKMX6XZ6Q2H334IVZD4XXNAMKSRVQL5GLYF
+total=11
+sushi-labs/sushiswap packages/stellar/contract-bindings/factory/README.md
+DefiLlama/DefiLlama-Adapters projects/sushi-stellar/index.js
+sushi-labs/sushiswap apps/web/src/app/(networks)/(non-evm)/stellar/_common/lib/soroban/contracts/index.ts
+sushi-labs/sushiswap packages/stellar/contract-bindings/factory/src/index.ts
+sushi-labs/sushi src/stellar/config/simple-constants.ts
+Stellar-Light/stellarlight src/lib/stablecoin-defi.ts
+Lum-Agg/stellar-dex-agg crates/dex-adapters/src/sushi.rs
+stellar-experimental/contract-wasms instances/9f94c577ea24c2f71cbb0c964c9c9d321e02448d1fe946020afb18974b1c2602.json
+Lum-Agg/stellar-dex-agg crates/dex-adapters/tests/clmm_accuracy_test.rs
+kebkoether/moonshot_bank prototype/lib/defi-explorer.js
+kebkoether/moonshot_bank prototype/lib/adapters/lp-positions.js
+=== code: phoenix-contracts factory stellar
+total=19
+electric-capital/open-dev-data migrations/2020-02-29T235959_mutations
+Stellar-Light/stellarlight src/data/onchain-contracts.ts
+junchenxia37/Ecosystem-Data-Retrival ecosystems/s/stellar.toml
+Ay-obami/soro-mutants docs/benchmark.md
+Stellar-Light/stellarlight scripts/scan/depth-labels.ts
+LumenWipe/lumenwipe docs/architecture.md
+Stellar-Light/stellarlight src/lib/repo-search.ts
+stellar-experimental/stellar-raven eval/qa/corpus/battery/defi-ecosystem/q-defi-phoenix-what-is.json
+stellar-experimental/stellar-raven eval/qa/sample.json
+LumenWipe/lumenwipe apps/api/src/config/contract-registry.json
+wolf1276/kairos docs/architecture/REASONING_ENGINE.md
+stellar-experimental/stellar-raven .agents/rounds/2026-11-02-golden-audit/pass1/defi-ecosystem-03.json
+Geek-abyte/yieldway docs/SOROSWAP_COMPLETE_DOCUMENTATION.md
+rumblefishdev/soroban-block-explorer lore/1-tasks/archive/0374_FEATURE_lp-native-leg-and-soroban-amm-completeness/notes/S-worklog-2026-07-13-to-2026-10-02.md
+stellar/stellar-docs docs/build/guides/storage/storage-strategies.mdx
+brson/soroban-token-fuzzer fuzz/Cargo.lock
+jayaveerR/Algorand migrations/2020-02-29T235959_mutations
+Arpeking/crypto-ecosystems migrations/2020-02-29T235959_mutations
+curtis0x/ecosystems-v2 migrations/2020-02-29T235959_mutations
+=== repos: phoenix-contracts
+Great-2025/phoenix-contracts	0	2026-04-02	none

@@ -1,0 +1,11 @@
+2026-11-28 07:15:52 +0100
+files: 36
+xargs_exit=0
+caaa77b4894ecb0907ca56ed82662db6eadb3f0fb1a0aa20dccaa899cf9e5fdc  -
+34c34
+< c8d5ca11ed801c7dd29f2b4b6efda8df6b35306d41765df221663f12abf6544e  ./scripts/check.sh
+---
+> dcf4e18c11d90949a18a1c607474e3856ad24ef939b1dd3468a6dee41dbd3bb3  ./scripts/check.sh
+== -newer start.marker, same method as before
+2026-11-28 07:04:24.342898532 +0100  ../cl-lp-manager/.git
+2026-11-28 07:04:24.384899820 +0100  ../sdex-orderbook/.git

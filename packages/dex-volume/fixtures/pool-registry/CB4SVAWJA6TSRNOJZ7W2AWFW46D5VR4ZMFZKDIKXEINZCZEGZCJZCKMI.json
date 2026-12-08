@@ -1,0 +1,241 @@
+{
+ "factory": "CB4SVAWJA6TSRNOJZ7W2AWFW46D5VR4ZMFZKDIKXEINZCZEGZCJZCKMI",
+ "source": "https://api.stellar.expert/explorer/public/contract/CB4SVAWJA6TSRNOJZ7W2AWFW46D5VR4ZMFZKDIKXEINZCZEGZCJZCKMI/events?order=asc&limit=200",
+ "fetchedAt": "2026-11-03T21:59:39.163Z",
+ "coveredThroughLedger": 65287832,
+ "events": [
+  {
+   "id": "221500156469460993-0001",
+   "ts": 1715113667,
+   "topics": [
+    "initialize",
+    "LP factory contract"
+   ],
+   "bodyXdr": "AAAAEgAAAAAAAAAAmvGyjI3CU7GfVK9NqrhrP7IM4SsGrjt7O/Hxg0u+XZg="
+  },
+  {
+   "id": "221500165059952641-0003",
+   "ts": 1715113679,
+   "topics": [
+    "create",
+    "liquidity_pool"
+   ],
+   "bodyXdr": "AAAAEgAAAAFOKMq33nPyGnLDFPIU2W2jUUiShHdABJPjEW7pvCVp4A=="
+  },
+  {
+   "id": "221500182239219713-0003",
+   "ts": 1715113703,
+   "topics": [
+    "create",
+    "liquidity_pool"
+   ],
+   "bodyXdr": "AAAAEgAAAAFFkxmuJTJuCAAn5mnCByTyxVJ8ch5TneolL89TirhDnQ=="
+  },
+  {
+   "id": "221500487181897729-0003",
+   "ts": 1715114127,
+   "topics": [
+    "create",
+    "liquidity_pool"
+   ],
+   "bodyXdr": "AAAAEgAAAAEz63LHqaATUjidHLFRzj29WBgAfJ4h/1Ug8sCF+Pn5sA=="
+  },
+  {
+   "id": "223028838409351169-0003",
+   "ts": 1717243267,
+   "topics": [
+    "create",
+    "liquidity_pool"
+   ],
+   "bodyXdr": "AAAAEgAAAAFRKi8O7k0t6tNogsIUTVNkstxQ5ndz1G/l+FW+RALNLA=="
+  },
+  {
+   "id": "228209406486872065-0000",
+   "ts": 1724251813,
+   "topics": [
+    "executable_update",
+    "[\"Wasm\",\"CDQUMSX46DD4AHSDA3R6XHIW6ZJVAD52UMODZTQK7VTVISOVRTVBJQFD\"]",
+    "[\"Wasm\",\"CCLMNJZYMPPG4MY5QEBYTD2CDO3264M3Q655JLAU2WQW62ZGMJKGXQYD\"]"
+   ],
+   "bodyXdr": "AAAAEAAAAAEAAAAA"
+  },
+  {
+   "id": "228209427961835521-0000",
+   "ts": 1724251843,
+   "topics": [
+    "executable_update",
+    "[\"Wasm\",\"CCLMNJZYMPPG4MY5QEBYTD2CDO3264M3Q655JLAU2WQW62ZGMJKGXQYD\"]",
+    "[\"Wasm\",\"CCLMNJZYMPPG4MY5QEBYTD2CDO3264M3Q655JLAU2WQW62ZGMJKGXQYD\"]"
+   ],
+   "bodyXdr": "AAAAEAAAAAEAAAAA"
+  },
+  {
+   "id": "231297814390059009-0003",
+   "ts": 1728397538,
+   "topics": [
+    "create",
+    "liquidity_pool"
+   ],
+   "bodyXdr": "AAAAEgAAAAHgtTT7/roaP4d6oKYz7ne0Udb1m78RYegfdfZk6TaLuA=="
+  },
+  {
+   "id": "231297818685112321-0003",
+   "ts": 1728397543,
+   "topics": [
+    "create",
+    "liquidity_pool"
+   ],
+   "bodyXdr": "AAAAEgAAAAFt03ZO7IeKGhWn4szpSd8e5mwMcNwUV1GGDcUkdKBqLQ=="
+  },
+  {
+   "id": "231737550321647617-0003",
+   "ts": 1728988124,
+   "topics": [
+    "create",
+    "liquidity_pool"
+   ],
+   "bodyXdr": "AAAAEgAAAAHZdUlm6ZEzFwSNLaZHDg0gJkZ6gTuOPpuGe7IEtqXBeg=="
+  },
+  {
+   "id": "234149698446127105-0000",
+   "ts": 1732298897,
+   "topics": [
+    "executable_update",
+    "[\"Wasm\",\"CCLMNJZYMPPG4MY5QEBYTD2CDO3264M3Q655JLAU2WQW62ZGMJKGXQYD\"]",
+    "[\"Wasm\",\"CAV3XEOFRS4EGL6UARDOQAMIUJPHYB64F3OIKPUILVS4V6536GKYCQKU\"]"
+   ],
+   "bodyXdr": "AAAAEAAAAAEAAAAA"
+  },
+  {
+   "id": "234150295446069249-0000",
+   "ts": 1732299788,
+   "topics": [
+    "executable_update",
+    "[\"Wasm\",\"CAV3XEOFRS4EGL6UARDOQAMIUJPHYB64F3OIKPUILVS4V6536GKYCQKU\"]",
+    "[\"Wasm\",\"CBZBXLNYKRYKQHM5BIOHFXIN5OZX6XZGQQM5JOKNCJPFI3GDFU2Q5HLI\"]"
+   ],
+   "bodyXdr": "AAAAEAAAAAEAAAAA"
+  },
+  {
+   "id": "234150312625545217-0002",
+   "ts": 1732299814,
+   "topics": [
+    "create",
+    "liquidity_pool"
+   ],
+   "bodyXdr": "AAAAEgAAAAH7dqlbD4JC6b+i2nOYDHKz9/ud8ErUHiXlmzINQY2ATw=="
+  },
+  {
+   "id": "236022381495541761-0003",
+   "ts": 1734951512,
+   "topics": [
+    "create",
+    "liquidity_pool"
+   ],
+   "bodyXdr": "AAAAEgAAAAG8xOW7OVyVXbzQGzkJcSuYdZbns9oL+4ODaECNlMMecA=="
+  },
+  {
+   "id": "236022390084780033-0003",
+   "ts": 1734951524,
+   "topics": [
+    "create",
+    "liquidity_pool"
+   ],
+   "bodyXdr": "AAAAEgAAAAF7ClVdNLaKa3Nhcw2/qdcwEOX9eekAETqT+q715ZpjSA=="
+  },
+  {
+   "id": "236022398675640321-0003",
+   "ts": 1734951535,
+   "topics": [
+    "create",
+    "liquidity_pool"
+   ],
+   "bodyXdr": "AAAAEgAAAAGU4Wlpm8YVDPNe2do75y51YqDycoRFsVB+5rEitAqdBQ=="
+  },
+  {
+   "id": "236022402971426817-0003",
+   "ts": 1734951541,
+   "topics": [
+    "create",
+    "liquidity_pool"
+   ],
+   "bodyXdr": "AAAAEgAAAAGoInT9Eq25fSEkjCJL2TDZZbY42dxST24+9svmyrtTNQ=="
+  },
+  {
+   "id": "246560457417584641-0000",
+   "ts": 1749138577,
+   "topics": [
+    "executable_update",
+    "[\"Wasm\",\"CBZBXLNYKRYKQHM5BIOHFXIN5OZX6XZGQQM5JOKNCJPFI3GDFU2Q5HLI\"]",
+    "[\"Wasm\",\"CDCUXJKL3HRXKA5GIH5GMEJGZWCY7L2XOOGB5EB3QT3SVRIFAFRZHOBD\"]"
+   ],
+   "bodyXdr": "AAAAEAAAAAEAAAAA"
+  },
+  {
+   "id": "271726685145116673-0000",
+   "ts": 1782827787,
+   "topics": [
+    "executable_update",
+    "[\"Wasm\",\"CDCUXJKL3HRXKA5GIH5GMEJGZWCY7L2XOOGB5EB3QT3SVRIFAFRZHOBD\"]",
+    "[\"Wasm\",\"CBLGHCKE3YEH6RPTZH6UIEQEOR5LSHGJKMY5JPPJFAI35RQ32ETSEFHL\"]"
+   ],
+   "bodyXdr": "AAAAEAAAAAEAAAAA"
+  },
+  {
+   "id": "271843327868043265-0000",
+   "ts": 1782986388,
+   "topics": [
+    "executable_update",
+    "[\"Wasm\",\"CBLGHCKE3YEH6RPTZH6UIEQEOR5LSHGJKMY5JPPJFAI35RQ32ETSEFHL\"]",
+    "[\"Wasm\",\"CC3E7JNZ4PYAOSTXFUIHIPAZKG6GYGTRNUHXKIPSAXVQWULLCXH2X33O\"]"
+   ],
+   "bodyXdr": "AAAAEAAAAAEAAAAA"
+  },
+  {
+   "id": "271844212629815297-0000",
+   "ts": 1782987581,
+   "topics": [
+    "Factory",
+    "Updated Config"
+   ],
+   "bodyXdr": "AAAAAQ=="
+  },
+  {
+   "id": "271844405903966209-0002",
+   "ts": 1782987845,
+   "topics": [
+    "create",
+    "liquidity_pool"
+   ],
+   "bodyXdr": "AAAAEgAAAAFI0Abv8Lgv2N5Qfpg6Y5dMhFy7Rfb0Ybkoh5Hah0Tdow=="
+  },
+  {
+   "id": "275000210433671169-0000",
+   "ts": 1787155829,
+   "topics": [
+    "executable_update",
+    "[\"Wasm\",\"CC3E7JNZ4PYAOSTXFUIHIPAZKG6GYGTRNUHXKIPSAXVQWULLCXH2X33O\"]",
+    "[\"Wasm\",\"CCH326HN4QHJ24RCLH4F4BIRWNDTS7AP7TFEZD5FQCTT3HIHTWT7DAQM\"]"
+   ],
+   "bodyXdr": "AAAAEAAAAAEAAAAA"
+  },
+  {
+   "id": "275000665700040705-0000",
+   "ts": 1787156430,
+   "topics": [
+    "Factory",
+    "Updated Config"
+   ],
+   "bodyXdr": "AAAAAQ=="
+  },
+  {
+   "id": "275009191210323969-0003",
+   "ts": 1787167581,
+   "topics": [
+    "create",
+    "liquidity_pool"
+   ],
+   "bodyXdr": "AAAAEgAAAAGe98x2Si14UhoTfcl1OIfNi1con/FqUmf/TqRm/d50Ig=="
+  }
+ ]
+}

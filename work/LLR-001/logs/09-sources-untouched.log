@@ -1,0 +1,28 @@
+2026-11-28 07:12:37 +0100
+marker mtime: 2026-11-28 06:57:23.000000000 +0100
+== find newer than marker, pruning node_modules/target/.cache
+2026-11-28 07:04:24.342898532 +0100  directory  ../cl-lp-manager/.git
+2026-11-28 07:04:24.384899820 +0100  directory  ../sdex-orderbook/.git
+find_done
+== same, WITHOUT pruning, counting hits inside node_modules/target/.cache
+0
+== the .git dirs: contents newer than marker? (files inside .git)
+2
+== ctime of those .git dirs
+../cl-lp-manager/.git mtime=2026-11-28 07:04:24.342898532 +0100 ctime=2026-11-28 07:04:24.342898532 +0100
+../sdex-orderbook/.git mtime=2026-11-28 07:04:24.384899820 +0100 ctime=2026-11-28 07:04:24.384899820 +0100
+== contents of top-level .git dirs
+total 44
+drwxr-xr-x. 1 ezedikeevan ezedikeevan   148 2026-11-28 07:04:24.342898532 +0100 .
+drwxr-xr-x. 1 ezedikeevan ezedikeevan   544 2026-11-09 16:22:07.283610348 +0100 ..
+-rw-r--r--. 1 ezedikeevan ezedikeevan    54 2026-11-09 16:26:43.168350522 +0100 COMMIT_EDITMSG
+-rw-r--r--. 1 ezedikeevan ezedikeevan   392 2026-11-24 20:42:27.249384252 +0100 config
+-rw-r--r--. 1 ezedikeevan ezedikeevan    73 2026-11-09 16:22:07.288610488 +0100 description
+-rw-r--r--. 1 ezedikeevan ezedikeevan   109 2026-11-09 19:27:14.909081562 +0100 FETCH_HEAD
+-rw-r--r--. 1 ezedikeevan ezedikeevan    21 2026-11-09 16:22:07.295017594 +0100 HEAD
+drwxr-xr-x. 1 ezedikeevan ezedikeevan   556 2026-11-09 16:22:07.286610432 +0100 hooks
+-rw-r--r--. 1 ezedikeevan ezedikeevan 20636 2026-11-09 16:26:43.153350101 +0100 index
+drwxr-xr-x. 1 ezedikeevan ezedikeevan    14 2026-11-09 16:22:07.288081778 +0100 info
+drwxr-xr-x. 1 ezedikeevan ezedikeevan    16 2026-11-09 16:22:22.424047285 +0100 logs
+drwxr-xr-x. 1 ezedikeevan ezedikeevan   660 2026-11-09 19:27:14.927054049 +0100 objects
+drwxr-xr-x. 1 ezedikeevan ezedikeevan    32 2026-11-09 16:23:16.273545916 +0100 refs

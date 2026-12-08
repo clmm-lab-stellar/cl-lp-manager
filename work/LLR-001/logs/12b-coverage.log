@@ -1,0 +1,6 @@
+2026-11-28 07:13:21 +0100
+sdex fixtures: buckets diff lake probes runs 
+cl fixtures: aquarius sushi testnet 
+lrl out: report.json report.md 
+cl contracts: Cargo.lock Cargo.toml demo-oracle demo-pool rustfmt.toml rust-toolchain.toml target vault 
+dla fixtures: crosscheck-xlm-usdc-2026-11-03T2215 day-2026-11-07-soroban hour-2026-11-02T12 hour-2026-11-07T12 pool-registry soroban-2026-11-03T15-17 

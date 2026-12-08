@@ -1,0 +1,101 @@
+{
+  "pair": "XLM/USDC",
+  "stellarExpert": {
+    "fetchedAt": "2026-11-03T22:15:43.347Z",
+    "trades24h": 47211,
+    "base_volume24h": 40593725156402,
+    "counter_volume24h": 6637596537005
+  },
+  "window": {
+    "start": 1793657700,
+    "end": 1793744100,
+    "startIso": "2026-11-02T22:15:00.000Z",
+    "endIso": "2026-11-03T22:15:00.000Z",
+    "fromLedger": 65274333,
+    "toLedger": 65291613
+  },
+  "ours": {
+    "orderbook": {
+      "trades": 45308,
+      "pages": 227,
+      "xlmStroops": "29708324529334",
+      "usdcStroops": "4857766904490",
+      "issuerTrades": 0
+    },
+    "liquidity_pool": {
+      "trades": 1332,
+      "pages": 7,
+      "xlmStroops": "8073170685126",
+      "usdcStroops": "1320189867522",
+      "issuerTrades": 0
+    }
+  },
+  "horizonTradeAggregations": {
+    "buckets": 1416,
+    "trades": 46640,
+    "base_volume": 3778149.5214459985,
+    "counter_volume": 617795.6772012004
+  },
+  "comparisons": [
+    {
+      "what": "trades (order book + pools) vs Stellar Expert trades24h",
+      "ours": 46640,
+      "theirs": 47211,
+      "diffPct": -1.21
+    },
+    {
+      "what": "XLM volume (order book + pools) vs Stellar Expert base_volume24h",
+      "ours": 3778149.521446,
+      "theirs": 4059372.5156402,
+      "diffPct": -6.93
+    },
+    {
+      "what": "USDC volume (order book + pools) vs Stellar Expert counter_volume24h",
+      "ours": 617795.6772012,
+      "theirs": 663759.6537005,
+      "diffPct": -6.92
+    },
+    {
+      "what": "trades (order book + pools) vs Horizon trade_aggregations",
+      "ours": 46640,
+      "theirs": 46640,
+      "diffPct": 0
+    },
+    {
+      "what": "USDC volume (order book + pools) vs Horizon trade_aggregations counter_volume",
+      "ours": 617795.6772012,
+      "theirs": 617795.6772012004,
+      "diffPct": 0
+    },
+    {
+      "what": "trades (order book only) vs Stellar Expert trades24h",
+      "ours": 45308,
+      "theirs": 47211,
+      "diffPct": -4.03
+    },
+    {
+      "what": "XLM volume (order book only) vs Stellar Expert base_volume24h",
+      "ours": 2970832.4529334,
+      "theirs": 4059372.5156402,
+      "diffPct": -26.82
+    },
+    {
+      "what": "USDC volume (order book only) vs Stellar Expert counter_volume24h",
+      "ours": 485776.690449,
+      "theirs": 663759.6537005,
+      "diffPct": -26.81
+    },
+    {
+      "what": "trades (order book only) vs Horizon trade_aggregations",
+      "ours": 45308,
+      "theirs": 46640,
+      "diffPct": -2.86
+    },
+    {
+      "what": "USDC volume (order book only) vs Horizon trade_aggregations counter_volume",
+      "ours": 485776.690449,
+      "theirs": 617795.6772012004,
+      "diffPct": -21.37
+    }
+  ]
+}

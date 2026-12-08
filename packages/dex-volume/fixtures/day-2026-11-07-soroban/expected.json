@@ -1,0 +1,88 @@
+{
+  "sushi-stellar": {
+    "slug": "sushi-stellar",
+    "chain": "stellar",
+    "window": {
+      "start": "2026-11-07T00:00:00.000Z",
+      "end": "2026-11-08T00:00:00.000Z",
+      "startTimestamp": 1794009600,
+      "endTimestamp": 1794096000
+    },
+    "dailyVolume": {
+      "stellar:CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA": "844951823",
+      "stellar:CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75": "224197624606"
+    },
+    "diagnostics": {
+      "pools": 68,
+      "fromLedger": 65344712,
+      "toLedger": 65361992,
+      "rpcRequests": 27,
+      "swaps": 245,
+      "swapsCounted": 240,
+      "swapsNoCoreAsset": 5,
+      "poolSource": "registry-snapshot+rpc"
+    },
+    "localUsd": {
+      "usd": 22432.611443753325,
+      "byToken": {
+        "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA": {
+          "amount": "844951823",
+          "price": 0.15206764224384442,
+          "usd": 12.848983153324815
+        },
+        "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75": {
+          "amount": "224197624606",
+          "price": 1,
+          "usd": 22419.7624606
+        }
+      },
+      "unpriced": {}
+    }
+  },
+  "phoenix-defi-hub": {
+    "slug": "phoenix-defi-hub",
+    "chain": "stellar",
+    "window": {
+      "start": "2026-11-07T00:00:00.000Z",
+      "end": "2026-11-08T00:00:00.000Z",
+      "startTimestamp": 1794009600,
+      "endTimestamp": 1794096000
+    },
+    "dailyVolume": {
+      "stellar:CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA": "140474329",
+      "stellar:CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75": "210909057",
+      "stellar:CDTKPWPLOURQA2SGTKTUQOWRCBZEORB4BWBOMJ3D3ZTQQSGE5F6JBQLV": "355590916"
+    },
+    "diagnostics": {
+      "pools": 14,
+      "fromLedger": 65344712,
+      "toLedger": 65361992,
+      "rpcRequests": 9,
+      "swaps": 38,
+      "swapsCounted": 38,
+      "swapsNoCoreAsset": 0,
+      "poolSource": "registry-snapshot+rpc"
+    },
+    "localUsd": {
+      "usd": 62.392240679611675,
+      "byToken": {
+        "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA": {
+          "amount": "140474329",
+          "price": 0.15206764224384442,
+          "usd": 2.13616000068161
+        },
+        "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75": {
+          "amount": "210909057",
+          "price": 1,
+          "usd": 21.0909057
+        },
+        "CDTKPWPLOURQA2SGTKTUQOWRCBZEORB4BWBOMJ3D3ZTQQSGE5F6JBQLV": {
+          "amount": "355590916",
+          "price": 1.1014110095807415,
+          "usd": 39.16517497893007
+        }
+      },
+      "unpriced": {}
+    }
+  }
+}

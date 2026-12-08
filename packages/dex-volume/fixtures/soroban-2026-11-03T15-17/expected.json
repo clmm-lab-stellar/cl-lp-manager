@@ -1,0 +1,74 @@
+{
+  "phoenix-defi-hub": {
+    "slug": "phoenix-defi-hub",
+    "chain": "stellar",
+    "window": {
+      "start": "2026-11-03T15:00:00.000Z",
+      "end": "2026-11-03T17:00:00.000Z",
+      "startTimestamp": 1793718000,
+      "endTimestamp": 1793725200
+    },
+    "dailyVolume": {
+      "stellar:CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75": "74422424",
+      "stellar:CDTKPWPLOURQA2SGTKTUQOWRCBZEORB4BWBOMJ3D3ZTQQSGE5F6JBQLV": "47208085"
+    },
+    "diagnostics": {
+      "pools": 14,
+      "fromLedger": 65286393,
+      "toLedger": 65287833,
+      "rpcRequests": 1,
+      "swaps": 5,
+      "swapsCounted": 5,
+      "swapsNoCoreAsset": 0
+    },
+    "localUsd": {
+      "usd": 12.665652520623496,
+      "byToken": {
+        "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75": {
+          "amount": "74422424",
+          "price": 1,
+          "usd": 7.4422424
+        },
+        "CDTKPWPLOURQA2SGTKTUQOWRCBZEORB4BWBOMJ3D3ZTQQSGE5F6JBQLV": {
+          "amount": "47208085",
+          "price": 1.1064651575304305,
+          "usd": 5.2234101206234955
+        }
+      },
+      "unpriced": {}
+    }
+  },
+  "sushi-stellar": {
+    "slug": "sushi-stellar",
+    "chain": "stellar",
+    "window": {
+      "start": "2026-11-03T15:00:00.000Z",
+      "end": "2026-11-03T17:00:00.000Z",
+      "startTimestamp": 1793718000,
+      "endTimestamp": 1793725200
+    },
+    "dailyVolume": {
+      "stellar:CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75": "70313708281"
+    },
+    "diagnostics": {
+      "pools": 64,
+      "fromLedger": 65286393,
+      "toLedger": 65287833,
+      "rpcRequests": 3,
+      "swaps": 45,
+      "swapsCounted": 45,
+      "swapsNoCoreAsset": 0
+    },
+    "localUsd": {
+      "usd": 7031.3708281,
+      "byToken": {
+        "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75": {
+          "amount": "70313708281",
+          "price": 1,
+          "usd": 7031.3708281
+        }
+      },
+      "unpriced": {}
+    }
+  }
+}

@@ -1,0 +1,45 @@
+2026-11-28 07:12:31 +0100
+== Cargo.toml diff vs sdex-orderbook (whole file; expected: members, header comments, xdr comment, sdx-core path, profile blank line)
+0a1,7
+> # SPDX-License-Identifier: Apache-2.0
+> #
+> # liquidity-lending-risk: one Cargo workspace for the host crates (docs/adr/ADR-0001-monorepo.md).
+> # Prepared so sdex-orderbook's crates move in at M4 with no change to their own Cargo.toml files:
+> # same version (0.1.0: it is in sdx's User-Agent, API `version` and recorded provenance), edition,
+> # rust-version, workspace dependencies and pins, and the stellar-xdr dev profile.
+> # Kept OUT of this workspace: contracts/ (soroban-sdk 25, wasm32v1-none, own Cargo.lock), moved in at M3.
+3c10
+< members = ["crates/core", "crates/cli"]
+---
+> members = []
+19a27
+> # Protocol 30 status is checked first at M4 (SDX-018).
+27c35,36
+< sdx-core = { package = "sik-sdex-orderbook-core", path = "crates/core" }
+---
+> # Path changed from crates/core (sdex-orderbook) to crates/sdx-core; the crate name is unchanged.
+> sdx-core = { package = "sik-sdex-orderbook-core", path = "crates/sdx-core" }
+31a41
+> 
+diff_exit=1
+== section extract compare [workspace.package]+[workspace.dependencies], comments and blanks stripped
+20c20
+< sdx-core = { package = "sik-sdex-orderbook-core", path = "crates/core" }
+---
+> sdx-core = { package = "sik-sdex-orderbook-core", path = "crates/sdx-core" }
+section_diff_exit=1
+== profiles
+profile_diff_exit=0
+== tsconfig compilerOptions
+lending-risk-lab compilerOptions IDENTICAL
+defillama-adapters compilerOptions IDENTICAL
+cl-lp-manager compilerOptions IDENTICAL
+== cmp
+LICENSE vs lending-risk-lab exit=0
+LICENSE vs cl-lp-manager exit=0
+rustfmt.toml exit=0
+rust-toolchain.toml exit=0
+                                 Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+4

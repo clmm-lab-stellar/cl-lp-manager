@@ -1,0 +1,18 @@
+{
+  "fixture": "fixtures/backtest/yieldblox-2026-02-22.json",
+  "kind": "reconstruction from cited sources (not a live capture: Horizon 30 returns no result_meta_xdr and RPC history is ~7 days)",
+  "incidentLedgers": [61340263, 61340384, 61340408],
+  "incidentDate": "2026-02-22",
+  "sources": [
+    "https://github.com/DK27ss/YieldBlox-10M-PoC (on-chain diagnosticEventsXdr trace)",
+    "https://github.com/Keel-Official/keel-backend docs/evidences/2026-08-25-oracle-and-pool-config.md and 2026-08-31-ustry-reserve-config-history.md",
+    "https://rekt.news/yieldblox-rekt (<5 USTRY ask depth)",
+    "https://blockaid.io/blog/73-quarantined-how-blockaid-and-stellar-validators-contained-a-10m-price-manipulation-attack"
+  ],
+  "estimatedFields": {
+    "ustryReserve.cFactor": "0.95 [E] from Keel's inversion of Blockaid HF=1.0985 (0.95-0.98); LRL-016 to replace",
+    "ustryBook.askDepthBoundAsset": "5 USTRY [E]: Rekt reports 'fewer than 5 USTRY' of ask depth near $1.06; used as an upper bound, so the cost is an upper bound. No ask ladder is invented. No ledger holds this book (the ledger-61340262 snapshot already has the ask moved to 106.74).",
+    "poolBorrowableOtherUsd": "~$10.86M [E]: the reported total of ~1,000,197 USDC + 61,249,278 XLM borrowed. It is the value taken in the incident, a proxy for what was borrowable; no source cites the XLM/USD price behind the total"
+  },
+  "writtenDate": "2026-11-03"
+}

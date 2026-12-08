@@ -1,0 +1,174 @@
+{
+  "stellar-dex": {
+    "slug": "stellar-dex",
+    "chain": "stellar",
+    "window": {
+      "start": "2026-11-07T12:00:00.000Z",
+      "end": "2026-11-07T13:00:00.000Z",
+      "startTimestamp": 1794052800,
+      "endTimestamp": 1794056400
+    },
+    "dailyVolume": {
+      "stellar:CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA": "422021842583",
+      "stellar:CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75": "140484194290",
+      "stellar:CDTKPWPLOURQA2SGTKTUQOWRCBZEORB4BWBOMJ3D3ZTQQSGE5F6JBQLV": "13462493"
+    },
+    "diagnostics": {
+      "fromLedger": 65353352,
+      "toLedger": 65354072,
+      "pages": 51,
+      "trades": 10111,
+      "tradesCounted": 8599,
+      "tradesNoCoreAsset": 533,
+      "tradesIssuerExcluded": 979,
+      "issuerExcludedCoreLeg": "CAS3..=24363021"
+    },
+    "localUsd": {
+      "usd": 20470.99318013821,
+      "byToken": {
+        "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA": {
+          "amount": "422021842583",
+          "price": 0.15215075804562334,
+          "usd": 6421.094326081417
+        },
+        "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75": {
+          "amount": "140484194290",
+          "price": 1,
+          "usd": 14048.419429
+        },
+        "CDTKPWPLOURQA2SGTKTUQOWRCBZEORB4BWBOMJ3D3ZTQQSGE5F6JBQLV": {
+          "amount": "13462493",
+          "price": 1.09892354766298,
+          "usd": 1.4794250567948033
+        }
+      },
+      "unpriced": {}
+    }
+  },
+  "stellar-amm": {
+    "slug": "stellar-amm",
+    "chain": "stellar",
+    "window": {
+      "start": "2026-11-07T12:00:00.000Z",
+      "end": "2026-11-07T13:00:00.000Z",
+      "startTimestamp": 1794052800,
+      "endTimestamp": 1794056400
+    },
+    "dailyVolume": {
+      "stellar:CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA": "71417685143",
+      "stellar:CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75": "43803211139",
+      "stellar:CDTKPWPLOURQA2SGTKTUQOWRCBZEORB4BWBOMJ3D3ZTQQSGE5F6JBQLV": "38267527"
+    },
+    "diagnostics": {
+      "fromLedger": 65353352,
+      "toLedger": 65354072,
+      "pages": 469,
+      "trades": 93776,
+      "tradesCounted": 43699,
+      "tradesNoCoreAsset": 49761,
+      "tradesIssuerExcluded": 316,
+      "issuerExcludedCoreLeg": "CAS3..=11544 CCW6..=2885"
+    },
+    "localUsd": {
+      "usd": 5471.151915790223,
+      "byToken": {
+        "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA": {
+          "amount": "71417685143",
+          "price": 0.15215075804562334,
+          "usd": 1086.62549323711
+        },
+        "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75": {
+          "amount": "43803211139",
+          "price": 1,
+          "usd": 4380.3211139
+        },
+        "CDTKPWPLOURQA2SGTKTUQOWRCBZEORB4BWBOMJ3D3ZTQQSGE5F6JBQLV": {
+          "amount": "38267527",
+          "price": 1.09892354766298,
+          "usd": 4.205308653112887
+        }
+      },
+      "unpriced": {}
+    }
+  },
+  "sushi-stellar": {
+    "slug": "sushi-stellar",
+    "chain": "stellar",
+    "window": {
+      "start": "2026-11-07T12:00:00.000Z",
+      "end": "2026-11-07T13:00:00.000Z",
+      "startTimestamp": 1794052800,
+      "endTimestamp": 1794056400
+    },
+    "dailyVolume": {
+      "stellar:CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA": "42752420",
+      "stellar:CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75": "18020485461"
+    },
+    "diagnostics": {
+      "pools": 68,
+      "fromLedger": 65353352,
+      "toLedger": 65354072,
+      "rpcRequests": 3,
+      "swaps": 14,
+      "swapsCounted": 14,
+      "swapsNoCoreAsset": 0,
+      "poolSource": "registry-snapshot+rpc"
+    },
+    "localUsd": {
+      "usd": 1802.6990274111286,
+      "byToken": {
+        "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA": {
+          "amount": "42752420",
+          "price": 0.15215075804562334,
+          "usd": 0.6504813111284868
+        },
+        "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75": {
+          "amount": "18020485461",
+          "price": 1,
+          "usd": 1802.0485461
+        }
+      },
+      "unpriced": {}
+    }
+  },
+  "phoenix-defi-hub": {
+    "slug": "phoenix-defi-hub",
+    "chain": "stellar",
+    "window": {
+      "start": "2026-11-07T12:00:00.000Z",
+      "end": "2026-11-07T13:00:00.000Z",
+      "startTimestamp": 1794052800,
+      "endTimestamp": 1794056400
+    },
+    "dailyVolume": {
+      "stellar:CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75": "17981316",
+      "stellar:CDTKPWPLOURQA2SGTKTUQOWRCBZEORB4BWBOMJ3D3ZTQQSGE5F6JBQLV": "34659053"
+    },
+    "diagnostics": {
+      "pools": 14,
+      "fromLedger": 65353352,
+      "toLedger": 65354072,
+      "rpcRequests": 1,
+      "swaps": 3,
+      "swapsCounted": 3,
+      "swapsNoCoreAsset": 0,
+      "poolSource": "registry-snapshot+rpc"
+    },
+    "localUsd": {
+      "usd": 5.606896548139925,
+      "byToken": {
+        "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75": {
+          "amount": "17981316",
+          "price": 1,
+          "usd": 1.7981316
+        },
+        "CDTKPWPLOURQA2SGTKTUQOWRCBZEORB4BWBOMJ3D3ZTQQSGE5F6JBQLV": {
+          "amount": "34659053",
+          "price": 1.09892354766298,
+          "usd": 3.808764948139925
+        }
+      },
+      "unpriced": {}
+    }
+  }
+}

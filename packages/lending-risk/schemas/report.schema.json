@@ -1,0 +1,465 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sik/lending-risk-lab/report/v0",
+  "title": "Lending Risk Lab report",
+  "type": "object",
+  "required": [
+    "schema",
+    "generatedAt",
+    "network",
+    "mode",
+    "params",
+    "factories",
+    "poolCount",
+    "pools",
+    "warnings"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema": {
+      "const": "https://sik/lending-risk-lab/report/v0"
+    },
+    "generatedAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "network": {
+      "const": "public"
+    },
+    "mode": {
+      "type": "string",
+      "enum": [
+        "live",
+        "record",
+        "replay"
+      ]
+    },
+    "asOfLedger": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "params": {
+      "type": "object",
+      "required": [
+        "movePct",
+        "thinAskDepthUsd",
+        "cheapToMoveMaxUsd",
+        "wideStaleSeconds"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "movePct": {
+          "type": "number"
+        },
+        "thinAskDepthUsd": {
+          "type": "number"
+        },
+        "cheapToMoveMaxUsd": {
+          "type": "number"
+        },
+        "wideStaleSeconds": {
+          "type": "number"
+        }
+      }
+    },
+    "factories": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "poolCount": {
+      "type": "integer"
+    },
+    "warnings": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "pools": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "pool",
+          "version",
+          "statusName",
+          "borrowingEnabled",
+          "oracle",
+          "oracleResolution",
+          "reserves",
+          "flaggedReserves"
+        ],
+        "properties": {
+          "pool": {
+            "type": "string"
+          },
+          "version": {
+            "type": "string",
+            "enum": [
+              "v1",
+              "v2"
+            ]
+          },
+          "name": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "statusName": {
+            "type": "string"
+          },
+          "oracle": {
+            "type": "string"
+          },
+          "flaggedReserves": {
+            "type": "integer"
+          },
+          "worstRatio": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "oracleResolution": {
+            "type": "object",
+            "required": [
+              "oracle",
+              "kind",
+              "crossSourceMedian",
+              "perAsset"
+            ],
+            "properties": {
+              "oracle": {
+                "type": "string"
+              },
+              "kind": {
+                "type": "string",
+                "enum": [
+                  "blend-oracle-aggregator",
+                  "reflector-sep40",
+                  "sep40-other",
+                  "unknown"
+                ]
+              },
+              "wasmHash": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "baseAsset": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "decimals": {
+                "type": [
+                  "integer",
+                  "null"
+                ]
+              },
+              "maxAgeSeconds": {
+                "type": [
+                  "integer",
+                  "null"
+                ]
+              },
+              "resolutionSeconds": {
+                "type": [
+                  "integer",
+                  "null"
+                ]
+              },
+              "sourceCount": {
+                "type": [
+                  "integer",
+                  "null"
+                ]
+              },
+              "crossSourceMedian": {
+                "type": [
+                  "boolean",
+                  "null"
+                ],
+                "description": "true = median taken, false = contract read and takes none, null = oracle build not read (unknown)"
+              },
+              "perAsset": {
+                "type": "object"
+              },
+              "notes": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "reserves": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "asset",
+                "symbol",
+                "index",
+                "enabled",
+                "usableAsCollateral",
+                "cFactor",
+                "manipulable",
+                "flags"
+              ],
+              "properties": {
+                "asset": {
+                  "type": "string"
+                },
+                "index": {
+                  "type": "integer"
+                },
+                "enabled": {
+                  "type": "boolean"
+                },
+                "usableAsCollateral": {
+                  "type": "boolean"
+                },
+                "cFactor": {
+                  "type": "number"
+                },
+                "suppliedUsd": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "borrowedUsd": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "borrowableAgainstUsd": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "priceUsd": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "costToManipulateUsd": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "movePct": {
+                  "type": "number"
+                },
+                "manipulabilityRatio": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "manipulable": {
+                  "type": "boolean"
+                },
+                "flags": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "enum": [
+                      "NO_CROSS_SOURCE_MEDIAN",
+                      "DEVIATION_UNBOUNDED",
+                      "SINGLE_SOURCE",
+                      "THIN_ASK_DEPTH",
+                      "CHEAP_TO_MOVE",
+                      "STALE_WINDOW_WIDE",
+                      "ORACLE_NOT_LEGIBLE",
+                      "UNPRICEABLE"
+                    ]
+                  }
+                },
+                "estimates": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "depth": {
+                  "type": [
+                    "object",
+                    "null"
+                  ],
+                  "required": [
+                    "asset",
+                    "quote",
+                    "referencePrice",
+                    "askDepthAsset",
+                    "costToMoveUp",
+                    "sdexCostToMoveUp",
+                    "venues",
+                    "method",
+                    "source",
+                    "notes"
+                  ],
+                  "properties": {
+                    "asset": {
+                      "type": "string"
+                    },
+                    "quote": {
+                      "type": "string"
+                    },
+                    "referencePrice": {
+                      "type": [
+                        "number",
+                        "null"
+                      ]
+                    },
+                    "askDepthAsset": {
+                      "type": "number"
+                    },
+                    "bidDepthAsset": {
+                      "type": "number"
+                    },
+                    "costToMoveUp": {
+                      "type": [
+                        "number",
+                        "null"
+                      ],
+                      "description": "SDEX + modelled AMM venues, lower bound [E]"
+                    },
+                    "sdexCostToMoveUp": {
+                      "type": [
+                        "number",
+                        "null"
+                      ]
+                    },
+                    "costToMoveDown": {
+                      "type": [
+                        "number",
+                        "null"
+                      ]
+                    },
+                    "venues": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "required": [
+                          "venue",
+                          "id",
+                          "poolType",
+                          "modelled",
+                          "costToMoveUp",
+                          "depthAsset"
+                        ],
+                        "properties": {
+                          "venue": {
+                            "enum": [
+                              "sdex",
+                              "classic-amm",
+                              "aquarius"
+                            ]
+                          },
+                          "id": {
+                            "type": "string"
+                          },
+                          "poolType": {
+                            "enum": [
+                              "orderbook",
+                              "constant_product",
+                              "stable",
+                              "concentrated",
+                              "unknown"
+                            ]
+                          },
+                          "modelled": {
+                            "type": "boolean"
+                          },
+                          "feeFraction": {
+                            "type": [
+                              "number",
+                              "null"
+                            ]
+                          },
+                          "reserveAsset": {
+                            "type": [
+                              "number",
+                              "null"
+                            ]
+                          },
+                          "reserveQuote": {
+                            "type": [
+                              "number",
+                              "null"
+                            ]
+                          },
+                          "spotPrice": {
+                            "type": [
+                              "number",
+                              "null"
+                            ]
+                          },
+                          "costToMoveUp": {
+                            "type": [
+                              "number",
+                              "null"
+                            ]
+                          },
+                          "depthAsset": {
+                            "type": [
+                              "number",
+                              "null"
+                            ]
+                          },
+                          "note": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "method": {
+                      "type": "string"
+                    },
+                    "source": {
+                      "enum": [
+                        "horizon-orderbook",
+                        "sdex+amm",
+                        "amm-only",
+                        "none"
+                      ]
+                    },
+                    "notes": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                },
+                "symbol": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              }
+            }
+          },
+          "borrowingEnabled": {
+            "type": "boolean",
+            "description": "false when on ice, frozen or setup: new borrows blocked, exposure latent"
+          }
+        }
+      }
+    }
+  }
+}

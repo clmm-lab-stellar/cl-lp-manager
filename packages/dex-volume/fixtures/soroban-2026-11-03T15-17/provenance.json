@@ -1,0 +1,25 @@
+{
+  "capturedAt": "2026-11-03T21:59:29.954Z",
+  "script": "node src/cli.ts capture soroban-2026-11-03T15-17 --start 2026-11-03T15:00:00Z --end 2026-11-03T17:00:00Z phoenix-defi-hub sushi-stellar",
+  "window": {
+    "start": "2026-11-03T15:00:00.000Z",
+    "end": "2026-11-03T17:00:00.000Z"
+  },
+  "endpoints": {
+    "horizonUrl": "https://horizon.stellar.org",
+    "rpcUrl": "https://mainnet.sorobanrpc.com",
+    "stellarExpertUrl": "https://api.stellar.expert/explorer/public"
+  },
+  "ledgerRanges": {
+    "phoenix-defi-hub": {
+      "fromLedger": 65286393,
+      "toLedger": 65287833
+    },
+    "sushi-stellar": {
+      "fromLedger": 65286393,
+      "toLedger": 65287833
+    }
+  },
+  "liveRequests": 24,
+  "note": "Read-only GET/POST captures of public mainnet data. Each file under http/ stores request, fetch time, status and body (gzip JSON)."
+}
