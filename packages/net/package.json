@@ -1,0 +1,25 @@
+{
+  "name": "@sik/net",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "The read-only guard (JSON-RPC allowlist) and small helpers shared by every HTTP client in this repository. No I/O of its own.",
+  "license": "Apache-2.0",
+  "packageManager": "pnpm@10.22.0",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "node --test \"test/*.test.ts\"",
+    "lint": "node scripts/lint.ts",
+    "check": "pnpm lint && pnpm typecheck && pnpm test"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^7.0.2"
+  }
+}

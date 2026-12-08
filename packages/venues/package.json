@@ -1,0 +1,25 @@
+{
+  "name": "@sik/venues",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Venue constants and pure venue maths shared by the packages (Sushi Stellar factory, Aquarius API base, CAP-38 constant-product maths). No I/O.",
+  "license": "Apache-2.0",
+  "packageManager": "pnpm@10.22.0",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "node --test \"test/*.test.ts\"",
+    "lint": "node scripts/lint.ts",
+    "check": "pnpm lint && pnpm typecheck && pnpm test"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^7.0.2"
+  }
+}

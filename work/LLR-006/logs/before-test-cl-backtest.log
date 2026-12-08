@@ -1,0 +1,39 @@
+
+> @sik/cl-backtest@0.0.0 test /home/ezedikeevan/Desktop/blockchain/stellar/stellar-institutional-kit/projects/cl-lp-manager/packages/cl-backtest
+> node --test test/*.test.ts
+
+✔ full-range impermanent loss matches 2*sqrt(r)/(1+r) - 1 (179.526257ms)
+✔ concentrated position that exits above holds L(sqrtB - sqrtA) of token1 (11.430608ms)
+✔ fees: share L/(L+Lpool) of fee on input, minus protocol share (27.990991ms)
+✔ LVR on an alternating path equals the closed form L*sqrtP*(sqrt r - 1)^2 per up-move plus mirror (6.181362ms)
+✔ out-of-range rebalance re-centres 50/50 and pays fee+slippage on half the value plus fixed (3.078875ms)
+✔ out-of-range delay waits until price has been outside for delaySec (3.7829ms)
+✔ constant price: no IL, no LVR, HODL equals initial (5.166951ms)
+✔ grid runs widths x rules and reports a walk-forward pick (207.652995ms)
+✔ trace (CLP-016): off by default; samples end at finalValue and track range bounds (18.953232ms)
+✔ full range holds L/sqrtP of token0 and L*sqrtP of token1; value 2L*sqrtP (32.03882ms)
+✔ symmetric multiplicative range splits value 50/50 at its centre (9.487429ms)
+✔ above the range the position is all token1: L(sqrtB - sqrtA) (6.323288ms)
+✔ inRangeFraction measures overlap in sqrtP (up) and 1/sqrtP (down) (7.428197ms)
+✔ tick <-> price round trip (1.0001^t) (7.937196ms)
+✔ priceFromSqrtX96 applies decimals (23.395376ms)
+✔ ledgerFromPagingToken reads the TOID ledger (3.367924ms)
+✔ decodeSushiSwap turns an event body into human units (126.097566ms)
+✔ geckoToSwaps recovers active liquidity from consecutive prices (6.128348ms)
+✔ PoolHistory file round trip (18.494315ms)
+✔ captured fixtures parse, are chronological, and carry provenance (2021.927769ms)
+✔ expertAquaToSwaps pairs trade with pool_state of the same operation (48.686067ms)
+✔ isqrt and sqrtPriceX96 (21.623823ms)
+✔ pool price from sqrt matches the vault's fixed point within 1 unit in 1e9 (2.109944ms)
+✔ contract error parsing (5.582251ms)
+✔ struct keys are sorted; Config encodes every field (1020.977078ms)
+✔ State is found in instance storage by its enum key (6.786226ms)
+✔ recorded testnet run (if present) is testnet-only, secret-free and matches the scenario (29.236111ms)
+ℹ tests 27
+ℹ suites 0
+ℹ pass 27
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 29157.862529

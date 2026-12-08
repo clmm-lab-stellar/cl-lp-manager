@@ -1,11 +1,12 @@
 // SPDX-License-Identifier: Apache-2.0
 // Read-only HTTP layer with record/replay. Every network answer the scanner uses passes through
 // here, so a run in `record` mode leaves a complete fixture set and a run in `replay` mode needs
-// no network at all. Only GET and JSON-RPC POSTs of read methods are allowed (see READ_ONLY_RPC).
+// no network at all. Only GET and JSON-RPC POSTs of read methods are allowed (READ_ONLY_RPC, guard in @sik/net).
 import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { setDefaultAutoSelectFamilyAttemptTimeout } from "node:net";
+import { READ_ONLY_RPC, assertReadOnlyRequest, assertReadOnlyRpcMethod, sleep } from "@sik/net";
 
 // On slow links Node's default 250 ms per-address attempt makes fetch fail with ETIMEDOUT where curl
 // succeeds (seen on this machine 2026-11-03). A longer attempt window fixes it.
@@ -13,15 +14,9 @@ setDefaultAutoSelectFamilyAttemptTimeout(5000);
 
 export type Mode = "live" | "record" | "replay";
 
-/** JSON-RPC methods this tool may call. Anything else (sendTransaction above all) is refused. */
-export const READ_ONLY_RPC = new Set([
-  "getHealth",
-  "getLatestLedger",
-  "getLedgerEntries",
-  "simulateTransaction",
-  "getNetwork",
-  "getVersionInfo",
-]);
+// The read-only allowlist and guard live in @sik/net (LLR-006), shared with dex-volume and cl-backtest.
+// READ_ONLY_RPC is re-exported so existing imports keep working.
+export { READ_ONLY_RPC, sleep };
 
 export interface FetcherOptions {
   mode: Mode;
@@ -91,7 +86,7 @@ export class Fetcher {
 
   /** POST a JSON-RPC request. The method must be in READ_ONLY_RPC. */
   async postJsonRpc(urls: readonly string[], method: string, params: unknown): Promise<unknown> {
-    if (!READ_ONLY_RPC.has(method)) throw new Error(`refusing non-read RPC method ${method}`);
+    assertReadOnlyRpcMethod(method);
     const body = { jsonrpc: "2.0", id: 1, method, params };
     // The cache key ignores which endpoint answered, so replay works whichever one was used.
     const key = requestKey("rpc:" + method, params);
@@ -152,6 +147,8 @@ export class Fetcher {
   }
 
   private async live(url: string, body: unknown): Promise<unknown> {
+    // Before any I/O, in every mode: GET, or a JSON-RPC POST of a read-only method (@sik/net).
+    assertReadOnlyRequest(body === undefined ? "GET" : "POST", url, body);
     if (this.mode === "replay") throw new FixtureMissing(requestKey(url, body), url);
     const host = new URL(url).host;
     let attempt = 0;
@@ -177,8 +174,4 @@ export class Fetcher {
       }
     }
   }
-}
-
-export function sleep(ms: number): Promise<void> {
-  return new Promise((r) => setTimeout(r, ms));
 }

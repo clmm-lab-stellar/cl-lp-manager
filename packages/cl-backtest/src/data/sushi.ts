@@ -3,9 +3,12 @@
 // projects/sushi-stellar/index.js (FACTORY constant), read 2026-11-03. Pools come from the
 // factory's `pool_created` events; swap history from each pool's `swap` events.
 import type { Swap, TokenInfo } from "../types.ts";
+import { SUSHI_FACTORY } from "@sik/venues";
 import { decodeBody, expertContractEvents, ledgerFromPagingToken, type ExpertEvent } from "./stellar.ts";
 
-export const SUSHI_FACTORY = "CD3KRKGDRVWPXVB3VXLUMQKMX6XZ6Q2H334IVZD4XXNAMKSRVQL5GLYF";
+// The factory address is shared with dex-volume through @sik/venues (LLR-006); the decoders below are not
+// (they read Stellar Expert events into human units; packages/venues/README.md says why).
+export { SUSHI_FACTORY };
 
 export interface SushiPoolCreated {
   pool: string;

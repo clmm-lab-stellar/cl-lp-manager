@@ -19,6 +19,8 @@
     "web:build": "pnpm demo:data && pnpm --dir web install --ignore-workspace --frozen-lockfile && pnpm --dir web build"
   },
   "dependencies": {
+    "@sik/net": "workspace:*",
+    "@sik/venues": "workspace:*",
     "@stellar/stellar-sdk": "^17.3.0"
   },
   "devDependencies": {

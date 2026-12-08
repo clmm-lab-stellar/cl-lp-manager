@@ -11,6 +11,7 @@ import {
   scValToNative,
   xdr,
 } from "@stellar/stellar-sdk";
+import { assertReadOnlyRpcMethod } from "@sik/net";
 import { fetchJson } from "../util/http.ts";
 
 export const MAINNET_RPC = "https://mainnet.sorobanrpc.com";
@@ -38,6 +39,9 @@ export async function simulateView(
     .addOperation(new Contract(contractId).call(method, ...args))
     .setTimeout(0)
     .build();
+  // This path talks to RPC through the SDK, not fetchJson, so it registers its one method with the shared
+  // read-only guard (@sik/net, LLR-006). The SDK builds the wire body; the guard sees only the method name.
+  assertReadOnlyRpcMethod("simulateTransaction");
   let res: Awaited<ReturnType<typeof server.simulateTransaction>> | undefined;
   for (let attempt = 0; ; attempt++) {
     try {

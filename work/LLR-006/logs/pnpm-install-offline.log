@@ -1,0 +1,11 @@
+Scope: all 6 workspace projects
+Progress: resolved 1, reused 0, downloaded 0, added 0
+Progress: resolved 2, reused 0, downloaded 0, added 0
+Progress: resolved 2, reused 2, downloaded 0, added 0
+Progress: resolved 2, reused 3, downloaded 0, added 0
+Progress: resolved 32, reused 11, downloaded 0, added 0
+Progress: resolved 64, reused 45, downloaded 0, added 0
+Already up to date
+Progress: resolved 64, reused 45, downloaded 0, added 0, done
+
+Done in 17.8s using pnpm v10.22.0

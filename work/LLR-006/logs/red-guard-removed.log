@@ -1,0 +1,16 @@
+✖ live mode: sendTransaction, an unlisted method and a write inside a batch are refused before fetch (403.469746ms)
+✖ live mode: a non-JSON-RPC POST (Horizon-style submit) is refused, also on the uncached client (18.593165ms)
+✔ live mode: getHealth still goes out (the guard does not block reads) (30.495689ms)
+ℹ pass 1
+ℹ fail 2
+✖ failing tests:
+✖ live mode: sendTransaction, an unlisted method and a write inside a batch are refused before fetch (403.469746ms)
+✖ live mode: a non-JSON-RPC POST (Horizon-style submit) is refused, also on the uncached client (18.593165ms)
+✖ sendTransaction, an unlisted method and a write inside a batch are refused before fetch (230.350652ms)
+✖ a non-JSON-RPC POST (Horizon-style submit) is refused before fetch (6.381077ms)
+✔ getHealth still goes out (the guard does not block reads) (7.455128ms)
+ℹ pass 1
+ℹ fail 2
+✖ failing tests:
+✖ sendTransaction, an unlisted method and a write inside a batch are refused before fetch (230.350652ms)
+✖ a non-JSON-RPC POST (Horizon-style submit) is refused before fetch (6.381077ms)

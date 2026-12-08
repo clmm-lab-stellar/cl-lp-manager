@@ -1,0 +1,41 @@
+
+> @sik/lending-risk@0.1.0 test /home/ezedikeevan/Desktop/blockchain/stellar/stellar-institutional-kit/projects/cl-lp-manager/packages/lending-risk
+> node --test "test/*.test.ts"
+
+✔ cpCostToMoveUp: hand-computed 1000/1000 pool, 30 bps fee, target 1.5 (8.819156ms)
+✔ cpCostToMoveUp: with no fee reduces to sqrt(k * target) - y (2.074743ms)
+✔ cpCostToMoveUp: a pool already at or above the target costs nothing to move (1.346812ms)
+✔ cpCostToMoveUp: an empty pool contributes nothing (1.35131ms)
+✔ cpSwapOut: x * a(1-f) / (y + a(1-f)) (1.628079ms)
+✔ combineVenues sums modelled venues only; unmodelled venues never add cost (4.101654ms)
+✔ cpCostToMoveUp matches the Aquarius pool's own estimate_swap (recorded mainnet simulation) (352.831424ms)
+✔ the February 2026 YieldBlox USTRY configuration is flagged manipulable (39.418202ms)
+✔ a well-configured version of the same pool (median + armed deviation) is NOT flagged (9.342942ms)
+✔ normaliseReserve scales 7-dec factors and applies the rate to b/d supply (v2, 12-dec rates) (9.894785ms)
+✔ normaliseReserve handles v1 9-decimal rates (1.682284ms)
+✔ pool status map matches Blend's PoolStatus enum (1.234252ms)
+✔ deviationArmed matches the aggregator's 0 < max_dev < 100 condition (1.739302ms)
+✔ borrowingEnabled: only active / admin_active pools accept new borrows (10.237016ms)
+✔ READ_ONLY_RPC excludes every write method (6.785614ms)
+✔ postJsonRpc refuses a non-read method without touching the network (4.748916ms)
+✔ requestKey is stable and depends on body (4.226971ms)
+✔ replay reads a recorded fixture and never hits the network (5.629976ms)
+✔ replay throws FixtureMissing for an unrecorded request (3.521688ms)
+✔ an identical request within one run is answered from memory (one read per key) (3.353704ms)
+✔ costToMoveUp consumes only asks below the target, cheapest first (35.566932ms)
+✔ costToMoveUp reports exhaustion when the book cannot reach the target (1.204785ms)
+✔ costToMoveUp on an empty book is free and exhausted (5.901836ms)
+✔ costToMoveUp is order-independent (sorts internally) (1.697394ms)
+✔ askDepthUpTo sums only within the price cap (2.580699ms)
+✔ scan reproduces a full report from fixtures with no network (5145.376827ms)
+✔ fleet replay: backstop discovery, AMM depth counted, unmodelled pools never priced (2067.535601ms)
+✔ renderMarkdown produces a summary, the per-pool table and the flagged reserve (448.2758ms)
+✔ out/report.json conforms to the schema's required keys and enums (172.225232ms)
+ℹ tests 29
+ℹ suites 0
+ℹ pass 29
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 35812.543633

@@ -23,5 +23,7 @@ Each project moved in as a whole unit under `packages/<module>/`, so every relat
 | `liquidity-lending-risk/{ENGINEERING,CLAUDE,AGENTS,MILESTONES,TASKS}.md`, `.claude/`, `research_notes/`, `docs/GATES.md`, `docs/adr/`, `scripts/check.sh`, `tsconfig.base.json`, `work/LLR-001/` | same paths here | copy; MILESTONES, TASKS, ADR, check.sh revised | done (M2) |
 | `liquidity-lending-risk/{Cargo.toml,rust-toolchain.toml,rustfmt.toml,NOTICE}` | not carried (no host crates; NOTICE rewritten) | dropped | done (M2) |
 | `sdex-orderbook/` | not moved; stays its own project in maintenance mode | — | decided 2026-12-08 |
+| read-only allowlist and guard (was only in `lending-risk/src/http.ts`), `sleep` (three copies) | `packages/net/` (`@sik/net`); all three HTTP clients call `assertReadOnlyRequest` before any live request; the allowlist is the union of what the packages call (adds `getEvents` for lending-risk) | moved, re-exported from the old paths | done (M4) |
+| `SUSHI_FACTORY`, `AQUA_API` (two identical copies each), constant-product maths from `lending-risk/src/amm.ts` | `packages/venues/` (`@sik/venues`); differing decoders and readers deliberately not merged (`packages/venues/README.md`) | moved, re-exported from the old paths | done (M4) |
 
 Old ticket prefixes stay as aliases in each package's `TASKS.md`: `CLP-`, `LRL-`, `DLA-`. New tickets use `LLR-NNN` in the root `TASKS.md`.

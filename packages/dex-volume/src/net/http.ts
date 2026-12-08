@@ -2,11 +2,15 @@
 // Polite, cache-first HTTP client. Every response is stored on disk with its request and fetch time, so
 // adapters can be re-run offline on the same bytes (fixtures). Live mode is read-only GET/POST (JSON-RPC
 // reads); requests are serialised and spaced at least `minIntervalMs` apart (default 550 ms, under 2 req/s).
+// Every live request passes the @sik/net read-only guard first (LLR-006).
 import { createHash } from "node:crypto";
 import { setDefaultAutoSelectFamilyAttemptTimeout } from "node:net";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { gunzipSync, gzipSync } from "node:zlib";
+import { assertReadOnlyRequest, sleep } from "@sik/net";
+
+export { sleep };
 
 // Slow links here: Node's default 250 ms per-address connect attempt (Happy Eyeballs) fails before IPv4 answers.
 setDefaultAutoSelectFamilyAttemptTimeout(10_000);
@@ -140,6 +144,8 @@ export class HttpClient {
   }
 
   private async liveFetch(method: "GET" | "POST", url: string, body?: unknown): Promise<CachedResponse> {
+    // Before any I/O: GET, or a JSON-RPC POST (single or batch) of read-only methods only (@sik/net).
+    assertReadOnlyRequest(method, url, body);
     let attempt = 0;
     for (;;) {
       await this.throttle();
@@ -165,8 +171,4 @@ export class HttpClient {
       }
     }
   }
-}
-
-export function sleep(ms: number): Promise<void> {
-  return new Promise((r) => setTimeout(r, ms));
 }

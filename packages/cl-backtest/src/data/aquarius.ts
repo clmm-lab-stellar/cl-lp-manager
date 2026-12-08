@@ -4,9 +4,11 @@
 //  - /statistics/pool/{address}/             hourly volume/liquidity, 720 hours retained
 //  - /api/external/gecko-terminal/events/    swap/join/exit events by ledger range
 import type { Swap } from "../types.ts";
+import { AQUA_API } from "@sik/venues";
 import { fetchJson } from "../util/http.ts";
 
-export const AQUA_API = "https://amm-api.aqua.network";
+// The API base is shared with lending-risk through @sik/venues (LLR-006); the readers are not.
+export { AQUA_API };
 
 export interface AquaPool {
   address: string;

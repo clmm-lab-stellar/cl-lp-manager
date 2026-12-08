@@ -2,9 +2,11 @@
 // Read-only HTTP helper: per-host minimum interval (session rule 7: <= 2 req/s on
 // public endpoints), retries with backoff on 429/5xx, and an optional on-disk cache
 // keyed by sha256(method + url + body) so captures can be re-run without re-fetching.
+// Every live request passes the @sik/net read-only guard first (LLR-006).
 import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
+import { assertReadOnlyRequest, sleep } from "@sik/net";
 
 export interface FetchOptions {
   method?: "GET" | "POST";
@@ -17,10 +19,6 @@ export interface FetchOptions {
 }
 
 const lastCall = new Map<string, number>();
-
-async function sleep(ms: number): Promise<void> {
-  await new Promise((r) => setTimeout(r, ms));
-}
 
 async function throttle(host: string, minIntervalMs: number): Promise<void> {
   const now = Date.now();
@@ -43,6 +41,8 @@ export async function fetchJson<T>(url: string, opts: FetchOptions = {}): Promis
     const p = join(opts.cacheDir, `${key}.json`);
     if (existsSync(p)) return (JSON.parse(readFileSync(p, "utf8")) as { response: T }).response;
   }
+  // Before any I/O: GET, or a JSON-RPC POST (single or batch) of read-only methods only (@sik/net, LLR-006).
+  assertReadOnlyRequest(method, url, opts.body);
   const host = new URL(url).host;
   const retries = opts.retries ?? 7;
   let lastErr: unknown;

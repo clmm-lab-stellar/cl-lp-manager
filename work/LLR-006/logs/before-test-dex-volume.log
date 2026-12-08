@@ -1,0 +1,62 @@
+
+> @sik/dex-volume@0.1.0 test /home/ezedikeevan/Desktop/blockchain/stellar/stellar-institutional-kit/projects/cl-lp-manager/packages/dex-volume
+> node --test "test/*.test.ts"
+
+✔ amountToStroops parses 7-decimal Horizon amounts exactly (15.279041ms)
+✔ paging token <-> ledger (11.646762ms)
+✔ addTrade counts one side, preferring USDC > EURC > XLM, and skips non-core pairs (4866.510267ms)
+✔ ledgerAtOrAfter returns the first ledger closing at or after t (2602.419085ms)
+✔ classicVolume pages trades in [fromLedger, toLedger) and fails when Horizon ends early (10276.031739ms)
+✔ toStroops matches Horizon amount parsing (11.533055ms)
+✔ browser classifier equals addTrade on every recorded trade (fixture hour-2026-11-02T12) (33800.630283ms)
+✔ summarize totals the core legs and the time span (41.940753ms)
+✔ demo data is deterministic (same inputs, same bytes) (2073.367216ms)
+✔ every window and figure points at a committed provenance file and a ledger range (311.020105ms)
+✔ the committed web/src/data/demo.json is up to date (run `pnpm demo:data`) (595.048096ms)
+✔ draft dexs/stellar-dex matches the local adapter on fixture hour-2026-11-02T12 (2785.620893ms)
+✔ draft dexs/stellar-dex matches the local adapter on fixture hour-2026-11-07T12 (4540.785748ms)
+✔ draft dexs/stellar-amm matches the local adapter on fixture hour-2026-11-02T12 (13024.125377ms)
+✔ draft dexs/stellar-amm matches the local adapter on fixture hour-2026-11-07T12 (25119.697819ms)
+✔ draft dexs/sushi-stellar loads, is a Dune version 1 adapter, and refuses to run without Dune (67.526588ms)
+✔ draft dexs/phoenix-defi-hub loads, is a Dune version 1 adapter, and refuses to run without Dune (29.392084ms)
+✔ at least one captured fixture set exists (102.095934ms)
+✔ fixture day-2026-11-07-soroban: sushi-stellar reproduces offline (3289.530706ms)
+✔ fixture day-2026-11-07-soroban: phoenix-defi-hub reproduces offline (371.057657ms)
+✔ fixture hour-2026-11-02T12: stellar-dex reproduces offline (2880.601409ms)
+✔ fixture hour-2026-11-02T12: stellar-amm reproduces offline (18830.419707ms)
+✔ fixture hour-2026-11-02T12: sushi-stellar reproduces offline (217.356407ms)
+✔ fixture hour-2026-11-02T12: phoenix-defi-hub reproduces offline (84.922162ms)
+✔ fixture hour-2026-11-07T12: stellar-dex reproduces offline (5075.042584ms)
+✔ fixture hour-2026-11-07T12: stellar-amm reproduces offline (27161.533367ms)
+✔ fixture hour-2026-11-07T12: sushi-stellar reproduces offline (157.450813ms)
+✔ fixture hour-2026-11-07T12: phoenix-defi-hub reproduces offline (70.358991ms)
+✔ fixture soroban-2026-11-03T15-17: phoenix-defi-hub reproduces offline (38.690113ms)
+✔ fixture soroban-2026-11-03T15-17: sushi-stellar reproduces offline (174.924724ms)
+✔ makeOptions mirrors upstream fields (18.072149ms)
+✔ version 1 adapters only accept one UTC day (9.087222ms)
+✔ all adapters declare methodology.Volume and the stellar chain (25.813535ms)
+✔ Balances: sums, skips zero, sorted chain-prefixed keys, clone is independent (153.901594ms)
+✔ valueUsd prices core tokens and reports the rest as unpriced (2.332323ms)
+✔ offline mode never touches the network (13.623539ms)
+✔ ledgerOfEventId reads the ledger from a TOID event id (Stellar Expert and RPC formats) (19.01691ms)
+✔ expertUnavailable: 401/402/403 and an offline cache miss on Stellar Expert fall back; other errors do not (9.068799ms)
+✔ loadPoolSnapshot returns undefined when no snapshot exists (7.395688ms)
+✔ snapshot only: window ends before the snapshot's coverage, no RPC call, events after untilTs dropped (192.381102ms)
+✔ snapshot + RPC delta: factory events after the snapshot come from getEvents; failed calls are dropped (183.181723ms)
+✔ Stellar Expert unavailable and no snapshot: throws naming DLA-019 (25.190176ms)
+✔ Stellar Expert reachable (cached): its events are used and no snapshot is needed (31.724614ms)
+✔ topic encodings: Sushi uses Symbol, Phoenix uses String (14.881298ms)
+✔ Sushi factory pool_created decodes to pool + tokens (52.911403ms)
+✔ Sushi swap: signed amounts, core leg absolute value (35.693899ms)
+✔ Phoenix swaps are re-assembled from per-field events, two swaps in one tx stay separate (91.646747ms)
+✔ Phoenix: an incomplete swap throws instead of being dropped (13.036306ms)
+✔ Phoenix factory create event (1.999555ms)
+✔ chunk (2.209925ms)
+ℹ tests 50
+ℹ suites 0
+ℹ pass 50
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 135096.241486

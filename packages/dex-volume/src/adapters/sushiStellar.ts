@@ -10,8 +10,11 @@ import { decodeScVal } from "../stellar/expert.ts";
 import { symbolXdr, type RpcEvent } from "../stellar/rpc.ts";
 import { CHAIN_STELLAR, type Balances, type SimpleAdapter } from "../harness/types.ts";
 import { factoryPools, poolEvents, poolSourceDiag, windowRange, type FactoryPool } from "./soroban.ts";
+import { SUSHI_FACTORY } from "@sik/venues";
 
-export const SUSHI_FACTORY = "CD3KRKGDRVWPXVB3VXLUMQKMX6XZ6Q2H334IVZD4XXNAMKSRVQL5GLYF";
+// The factory address is shared with cl-backtest through @sik/venues (LLR-006); the decoders below are not
+// (they read raw RPC events as bigint amounts; packages/venues/README.md says why).
+export { SUSHI_FACTORY };
 
 export function decodeSushiFactoryEvent(topics: unknown[], body: unknown): Omit<FactoryPool, "createdTs"> | undefined {
   if (topics[0] !== "pool_created") return undefined;
