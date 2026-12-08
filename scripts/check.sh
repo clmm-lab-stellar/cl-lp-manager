@@ -9,6 +9,9 @@ shopt -s nullglob
 echo "== shell syntax"
 for f in scripts/*.sh scripts/*/*.sh .claude/hooks/*.sh; do bash -n "$f"; done
 
+echo "== claims"
+bash scripts/check-claims.sh
+
 # Recorded demo data must regenerate byte-identical from fixtures (replay, no network).
 # Runs first: lending-risk's schema test reads the out/report.json this writes.
 echo "== Demo data regenerates unchanged"

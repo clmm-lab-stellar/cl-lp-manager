@@ -1,6 +1,8 @@
 # AGENTS (defillama-adapters)
 
-Follow `../../docs/AGENT_GUIDE.md`, `../../docs/GATES.md` and `../../docs/CONVENTIONS.md` first. Project specifics:
+> Module of the merged repository (2026-12-08). The root `CLAUDE.md`, `AGENTS.md`, `ENGINEERING.md` and `docs/GATES.md` come first and win on any conflict; the rules below add to them for this module. Paths below are relative to this folder (`packages/<module>/`).
+
+Follow the root rules first (above). Project specifics:
 
 1. **Never clone, install or run DefiLlama (or any third-party) repository code.** Read upstream files with `gh api repos/<owner>/<repo>/contents/<path>?ref=<sha>` only. Record the commit you read in SPEC.md.
 2. **No PRs, issues or comments.** Everything for upstream goes in `drafts/`. The user posts.

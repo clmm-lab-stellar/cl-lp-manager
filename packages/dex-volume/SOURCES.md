@@ -5,7 +5,7 @@ Trust tags: [P] primary, [S] secondary, [V] verified by running code here, [I] i
 ## Discovery notes
 
 - `../../../zero-to-one-discovery/research_notes/Stellar aggregator devtools infra ideas/data_aggregators.md`, candidate **C1** (DefiLlama gap-filler): only Aquarius, Soroswap, Scopuly and Defa report Stellar DEX volume; Stellar DEX, Sushi Stellar, Stellar AMM and Phoenix have TVL listings without volume. Re-verified: `api.llama.fi/overview/dexs/stellar` lists Allbridge Classic, LumenSwap, Scopuly, Soroswap AMM, Aquarius Stellar, Defa; protocols API shows `stellar-dex` $14.5M, `sushi-stellar` $15.6M, `stellar-amm` $8.3M, `phoenix-defi-hub` $47k TVL [P, 2026-11-03 ~21:10 UTC].
-- `../../docs/SESSION_BUILD_2026-11-03.md` rules 1-9.
+- the kit's `docs/SESSION_BUILD_2026-11-03.md` rules 1-9 (outside this repository).
 
 ## Upstream (read only, via GitHub API)
 

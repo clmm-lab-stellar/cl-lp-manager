@@ -1,7 +1,8 @@
 # AGENTS (lending-risk-lab)
 
-Follow `../../docs/AGENT_GUIDE.md`, `../../docs/GATES.md`, `../../docs/CONVENTIONS.md` and
-`../../docs/SESSION_BUILD_2026-11-03.md` first. Project specifics:
+> Module of the merged repository (2026-12-08). The root `CLAUDE.md`, `AGENTS.md`, `ENGINEERING.md` and `docs/GATES.md` come first and win on any conflict; the rules below add to them for this module. Paths below are relative to this folder (`packages/<module>/`).
+
+Follow the root rules first (above). Project specifics:
 
 1. **Read-only, always.** Never build, sign, simulate-for-submission, or submit a transaction; never
    place/cancel an offer. Only the methods in `src/http.ts::READ_ONLY_RPC` may be called; `postJsonRpc`
@@ -24,7 +25,7 @@ Follow `../../docs/AGENT_GUIDE.md`, `../../docs/GATES.md`, `../../docs/CONVENTIO
 7. **No outreach, no commits.** Draft any message to pool admins/Script3 in `drafts/`. The user posts and
    commits.
 8. **Before finishing:** `pnpm check`, update `TASKS.md` with date + one line, and (if you may not edit
-   `../../docs/CHANGELOG.md`) put the changelog line in your report. Tag new doc facts [P][S][V][I][E][U]
+   the kit's `docs/CHANGELOG.md`, outside this repository) put the changelog line in your report. Tag new doc facts [P][S][V][I][E][U]
    with a date.
 
 Cross-project needs go under "Cross-project requests" in `TASKS.md`; stop rather than editing another

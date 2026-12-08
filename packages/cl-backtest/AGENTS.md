@@ -1,6 +1,8 @@
 # Agents: cl-lp-manager
 
-Read `../../docs/AGENT_GUIDE.md`, `../../docs/GATES.md`, `../../docs/CONVENTIONS.md` first. Then this project's `SPEC.md` and `TASKS.md`.
+> Module of the merged repository (2026-12-08). The root `CLAUDE.md`, `AGENTS.md`, `ENGINEERING.md` and `docs/GATES.md` come first and win on any conflict; the rules below add to them for this module. Paths below are relative to this folder (`packages/<module>/`).
+
+Read the root rules first (above). Then this project's `SPEC.md` and `TASKS.md`.
 
 Project rules:
 
